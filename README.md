@@ -1,7 +1,31 @@
 # 單字對決 Vocab Duel
 
-兩人同螢幕的英文單字搶答對戰（單一 HTML，無後端）。題目：英英解釋、中翻英、句子填空、詞性變化、一字多義、must / don't have to 句型。
+兩人同螢幕的英文單字搶答對戰（純靜態網頁，無後端）。
 
 - 玩家 1：A S D F　玩家 2：J K L ;（手機／平板直接點自己那一邊）
-- 模式：快速對戰、擂台賽（贏的留台上）
-- 面對面模式：平板放中間，兩人對坐
+- 模式：快速對戰、擂台賽（贏的留台上）；畫面：並排、面對面
+- 每題倒數 36 秒（`index.html` 內 `const LIMIT`）
+
+## 換課文＝新增一個題庫 JSON
+
+1. 複製 `sets/robots.json` 成 `sets/新名字.json`，改內容。
+2. 在 `sets/index.json` 加一行：`{"id":"新名字","title":"課文標題","file":"新名字.json"}`。
+3. push 到 `main`。有兩個以上題庫時，首頁會出現「課文」下拉選單；也可用網址 `?set=新名字` 直接開。
+
+## JSON 格式
+
+```json
+{
+  "title": "課文標題", "subtitle": "單字＋句型",
+  "words":  [{"w":"assist","pos":"v","zh":"協助","def":"to help someone do something"}],
+  "cloze":  [{"q":"Robots ___ users.","ans":"remind","wrong":["assist","admit","replace"],"note":"可省略，預設用答案填回句子"}],
+  "form":   [{"q":"…___…","ans":"proposed","wrong":["proposal","propose","proposing"],"note":"講解"}],
+  "poly":   [{"word":"line","q":"Please wait in line.","ans":"排隊","wrong":["界線","一行字","電線"]}],
+  "modal":  [{"q":"You ___ bring lunch.","ans":"don't have to","wrong":["must","must not","are required to"],"note":"講解"}]
+}
+```
+
+- `words` 會自動產生「英英解釋」和「中翻英」兩種題；`pos` 用來挑同詞性的干擾選項（adj／v／n）。
+- 其他題型每題固定 1 個正解＋3 個 `wrong`。
+- 某一類題型是空陣列，首頁會自動隱藏該題型。
+- 本機測試要用伺服器開（`python -m http.server`），直接點開 html 讀不到 JSON。

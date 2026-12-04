@@ -1,0 +1,434 @@
+{
+ "title": "Can You Fall in Love with a Robot?",
+ "subtitle": "單字＋句型",
+ "words": [
+  {
+   "w": "humanoid",
+   "pos": "adj",
+   "zh": "人形的",
+   "def": "looking or acting like a human"
+  },
+  {
+   "w": "assist",
+   "pos": "v",
+   "zh": "協助",
+   "def": "to help someone do something"
+  },
+  {
+   "w": "emotional",
+   "pos": "adj",
+   "zh": "情緒的",
+   "def": "connected with feelings"
+  },
+  {
+   "w": "excessive",
+   "pos": "adj",
+   "zh": "過度的",
+   "def": "more than is necessary or reasonable"
+  },
+  {
+   "w": "companionship",
+   "pos": "n",
+   "zh": "陪伴",
+   "def": "being with someone so you do not feel lonely"
+  },
+  {
+   "w": "dependent",
+   "pos": "adj",
+   "zh": "依賴的",
+   "def": "needing someone or something to live or work well"
+  },
+  {
+   "w": "remind",
+   "pos": "v",
+   "zh": "提醒",
+   "def": "to help someone remember something"
+  },
+  {
+   "w": "permission",
+   "pos": "n",
+   "zh": "許可",
+   "def": "the act of allowing someone to do something"
+  },
+  {
+   "w": "proposal",
+   "pos": "n",
+   "zh": "提案",
+   "def": "a plan offered for others to consider"
+  },
+  {
+   "w": "function",
+   "pos": "n",
+   "zh": "功能",
+   "def": "a purpose or feature of something"
+  },
+  {
+   "w": "admit",
+   "pos": "v",
+   "zh": "承認",
+   "def": "to agree that something is true"
+  },
+  {
+   "w": "replace",
+   "pos": "v",
+   "zh": "取代",
+   "def": "to take the place of someone or something"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "China makes more ___ robots than any other country.",
+   "ans": "humanoid",
+   "wrong": [
+    "emotional",
+    "excessive",
+    "dependent"
+   ]
+  },
+  {
+   "q": "Robots help look after old people and ___ with medical needs.",
+   "ans": "assist",
+   "wrong": [
+    "admit",
+    "remind",
+    "replace"
+   ]
+  },
+  {
+   "q": "Some robots have more than 20 different ___ states.",
+   "ans": "emotional",
+   "wrong": [
+    "humanoid",
+    "excessive",
+    "dependent"
+   ]
+  },
+  {
+   "q": "The rules are meant to stop ___ emotional companionship.",
+   "ans": "excessive",
+   "wrong": [
+    "humanoid",
+    "dependent",
+    "emotional"
+   ]
+  },
+  {
+   "q": "A robot can offer ___ to lonely old people.",
+   "ans": "companionship",
+   "wrong": [
+    "permission",
+    "proposal",
+    "function"
+   ]
+  },
+  {
+   "q": "Users should not become emotionally ___ on robots.",
+   "ans": "dependent",
+   "wrong": [
+    "humanoid",
+    "excessive",
+    "emotional"
+   ]
+  },
+  {
+   "q": "Robots must ___ users that they are not human.",
+   "ans": "remind",
+   "wrong": [
+    "assist",
+    "admit",
+    "replace"
+   ]
+  },
+  {
+   "q": "Users must give ___ before a robot can touch them.",
+   "ans": "permission",
+   "wrong": [
+    "companionship",
+    "proposal",
+    "function"
+   ]
+  },
+  {
+   "q": "China made a ___ for new rules about robots.",
+   "ans": "proposal",
+   "wrong": [
+    "permission",
+    "companionship",
+    "function"
+   ]
+  },
+  {
+   "q": "A one-click button turns off the robot's emotional ___.",
+   "ans": "function",
+   "wrong": [
+    "permission",
+    "proposal",
+    "companionship"
+   ]
+  },
+  {
+   "q": "The government ___ that robot companions can be helpful.",
+   "ans": "admits",
+   "wrong": [
+    "assists",
+    "reminds",
+    "replaces"
+   ]
+  },
+  {
+   "q": "Many people worry that robots might ___ real relationships.",
+   "ans": "replace",
+   "wrong": [
+    "assist",
+    "remind",
+    "admit"
+   ]
+  }
+ ],
+ "form": [
+  {
+   "q": "With the ___ of a robot, Grandma can get out of bed.",
+   "ans": "assistance",
+   "wrong": [
+    "assist",
+    "assistant",
+    "assisting"
+   ],
+   "note": "assist → assistance（n.）；assistant 是「助理（人）」"
+  },
+  {
+   "q": "He worries ___ about small things.",
+   "ans": "excessively",
+   "wrong": [
+    "excessive",
+    "excess",
+    "exceed"
+   ],
+   "note": "動詞 worries 要用副詞修飾：excessively"
+  },
+  {
+   "q": "Teenagers can become emotionally ___ on chatbots.",
+   "ans": "dependent",
+   "wrong": [
+    "dependence",
+    "depend",
+    "depending"
+   ],
+   "note": "become emotionally ＋形容詞；depend on → dependent on"
+  },
+  {
+   "q": "The government ___ new rules last week.",
+   "ans": "proposed",
+   "wrong": [
+    "proposal",
+    "proposing",
+    "propose"
+   ],
+   "note": "last week → 過去式 proposed"
+  },
+  {
+   "q": "You need your parents' ___ to join the trip.",
+   "ans": "permission",
+   "wrong": [
+    "permit",
+    "permitted",
+    "permissive"
+   ],
+   "note": "permit（v.）→ permission（n.）"
+  },
+  {
+   "q": "She became very ___ and began to cry.",
+   "ans": "emotional",
+   "wrong": [
+    "emotion",
+    "emotionally",
+    "emotions"
+   ],
+   "note": "became ＋形容詞 emotional"
+  },
+  {
+   "q": "Please send me a ___ about the meeting.",
+   "ans": "reminder",
+   "wrong": [
+    "remind",
+    "reminded",
+    "reminding"
+   ],
+   "note": "remind（v.）→ reminder（n.）"
+  },
+  {
+   "q": "The ___ of old robots with new ones is expensive.",
+   "ans": "replacement",
+   "wrong": [
+    "replace",
+    "replaced",
+    "replacing"
+   ],
+   "note": "replace → replacement（n.）"
+  }
+ ],
+ "poly": [
+  {
+   "word": "line",
+   "q": "Please wait in line.",
+   "ans": "排隊",
+   "wrong": [
+    "界線",
+    "一行字",
+    "電線"
+   ]
+  },
+  {
+   "word": "line",
+   "q": "Where should we draw the line?",
+   "ans": "界線",
+   "wrong": [
+    "排隊",
+    "一行字",
+    "電線"
+   ]
+  },
+  {
+   "word": "touch",
+   "q": "Her story really touched me.",
+   "ans": "使感動",
+   "wrong": [
+    "碰觸",
+    "聯繫",
+    "觸覺"
+   ]
+  },
+  {
+   "word": "touch",
+   "q": "Let's keep in touch.",
+   "ans": "聯繫",
+   "wrong": [
+    "碰觸",
+    "使感動",
+    "觸覺"
+   ]
+  },
+  {
+   "word": "function",
+   "q": "The old factory functions as a museum.",
+   "ans": "充當／運作",
+   "wrong": [
+    "功能（名詞）",
+    "函數",
+    "活動"
+   ]
+  },
+  {
+   "word": "admit",
+   "q": "This ticket admits two people.",
+   "ans": "准許進入",
+   "wrong": [
+    "承認",
+    "拒絕",
+    "邀請"
+   ]
+  },
+  {
+   "word": "cover",
+   "q": "New rules have covered AI apps.",
+   "ans": "涵蓋",
+   "wrong": [
+    "封面",
+    "蓋住",
+    "掩飾"
+   ]
+  },
+  {
+   "word": "free",
+   "q": "Basic functions must stay free.",
+   "ans": "免費的",
+   "wrong": [
+    "自由的",
+    "空閒的",
+    "獨立的"
+   ]
+  }
+ ],
+ "modal": [
+  {
+   "q": "You ___ wear a helmet when you ride a motorcycle. It's the law.",
+   "ans": "must",
+   "wrong": [
+    "must not",
+    "don't have to",
+    "have to not"
+   ],
+   "note": "must＝必須"
+  },
+  {
+   "q": "You ___ talk on the phone in the library.",
+   "ans": "must not",
+   "wrong": [
+    "must",
+    "don't have to",
+    "have to"
+   ],
+   "note": "must not＝禁止"
+  },
+  {
+   "q": "Tomorrow is a holiday, so you ___ get up early.",
+   "ans": "don't have to",
+   "wrong": [
+    "must",
+    "must not",
+    "need to"
+   ],
+   "note": "don't have to＝不必"
+  },
+  {
+   "q": "Students ___ wear uniforms. It's a school rule.",
+   "ans": "are required to",
+   "wrong": [
+    "are not allowed to",
+    "don't have to",
+    "must not"
+   ],
+   "note": "be required to＝被規定必須"
+  },
+  {
+   "q": "People under 18 ___ have a virtual boyfriend or girlfriend.",
+   "ans": "are not allowed to",
+   "wrong": [
+    "are required to",
+    "must",
+    "need to"
+   ],
+   "note": "be not allowed to＝不被允許"
+  },
+  {
+   "q": "You ___ bring lunch because the school provides it.",
+   "ans": "don't have to",
+   "wrong": [
+    "must",
+    "must not",
+    "are required to"
+   ],
+   "note": "學校有提供 → 不必帶：don't have to（不是 must not！）"
+  },
+  {
+   "q": "Children under 14 ___ their parents' permission.",
+   "ans": "need",
+   "wrong": [
+    "need to",
+    "must",
+    "needing"
+   ],
+   "note": "need ＋名詞（permission），不是 need to"
+  },
+  {
+   "q": "Yesterday I ___ finish my homework before dinner.",
+   "ans": "had to",
+   "wrong": [
+    "must",
+    "have to",
+    "musted"
+   ],
+   "note": "must 沒有過去式，用 had to"
+  }
+ ]
+}

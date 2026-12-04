@@ -77,7 +77,8 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
 
 <div id="start" class="screen on">
   <h1>單字對決　Vocab Duel</h1>
-  <div class="sub">Can You Fall in Love with a Robot? ・ 單字＋句型</div>
+  <div class="sub" id="sub"></div>
+  <div class="panel" id="setBox" style="display:none"><h3>課文</h3><select id="setSel" style="font:inherit;font-size:18px;padding:6px;border:1.5px solid var(--rule);background:#fff;color:var(--ink);width:100%"></select></div>
 
   <div class="panel">
     <h3>玩法</h3>
@@ -145,64 +146,7 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
 
 <script>
 /* ============ 題庫（對應講義 Part 1–2 單字與文法） ============ */
-const W=[
- {w:"humanoid",pos:"adj",zh:"人形的",def:"looking or acting like a human"},
- {w:"assist",pos:"v",zh:"協助",def:"to help someone do something"},
- {w:"emotional",pos:"adj",zh:"情緒的",def:"connected with feelings"},
- {w:"excessive",pos:"adj",zh:"過度的",def:"more than is necessary or reasonable"},
- {w:"companionship",pos:"n",zh:"陪伴",def:"being with someone so you do not feel lonely"},
- {w:"dependent",pos:"adj",zh:"依賴的",def:"needing someone or something to live or work well"},
- {w:"remind",pos:"v",zh:"提醒",def:"to help someone remember something"},
- {w:"permission",pos:"n",zh:"許可",def:"the act of allowing someone to do something"},
- {w:"proposal",pos:"n",zh:"提案",def:"a plan offered for others to consider"},
- {w:"function",pos:"n",zh:"功能",def:"a purpose or feature of something"},
- {w:"admit",pos:"v",zh:"承認",def:"to agree that something is true"},
- {w:"replace",pos:"v",zh:"取代",def:"to take the place of someone or something"}
-];
-const CLOZE=[
- ["China makes more ___ robots than any other country.","humanoid",["emotional","excessive","dependent"]],
- ["Robots help look after old people and ___ with medical needs.","assist",["admit","remind","replace"]],
- ["Some robots have more than 20 different ___ states.","emotional",["humanoid","excessive","dependent"]],
- ["The rules are meant to stop ___ emotional companionship.","excessive",["humanoid","dependent","emotional"]],
- ["A robot can offer ___ to lonely old people.","companionship",["permission","proposal","function"]],
- ["Users should not become emotionally ___ on robots.","dependent",["humanoid","excessive","emotional"]],
- ["Robots must ___ users that they are not human.","remind",["assist","admit","replace"]],
- ["Users must give ___ before a robot can touch them.","permission",["companionship","proposal","function"]],
- ["China made a ___ for new rules about robots.","proposal",["permission","companionship","function"]],
- ["A one-click button turns off the robot's emotional ___.","function",["permission","proposal","companionship"]],
- ["The government ___ that robot companions can be helpful.","admits",["assists","reminds","replaces"]],
- ["Many people worry that robots might ___ real relationships.","replace",["assist","remind","admit"]]
-];
-const FORM=[
- ["With the ___ of a robot, Grandma can get out of bed.","assistance",["assist","assistant","assisting"],"assist → assistance（n.）；assistant 是「助理（人）」"],
- ["He worries ___ about small things.","excessively",["excessive","excess","exceed"],"動詞 worries 要用副詞修飾：excessively"],
- ["Teenagers can become emotionally ___ on chatbots.","dependent",["dependence","depend","depending"],"become emotionally ＋形容詞；depend on → dependent on"],
- ["The government ___ new rules last week.","proposed",["proposal","proposing","propose"],"last week → 過去式 proposed"],
- ["You need your parents' ___ to join the trip.","permission",["permit","permitted","permissive"],"permit（v.）→ permission（n.）"],
- ["She became very ___ and began to cry.","emotional",["emotion","emotionally","emotions"],"became ＋形容詞 emotional"],
- ["Please send me a ___ about the meeting.","reminder",["remind","reminded","reminding"],"remind（v.）→ reminder（n.）"],
- ["The ___ of old robots with new ones is expensive.","replacement",["replace","replaced","replacing"],"replace → replacement（n.）"]
-];
-const POLY=[
- ["line","Please wait in line.","排隊",["界線","一行字","電線"]],
- ["line","Where should we draw the line?","界線",["排隊","一行字","電線"]],
- ["touch","Her story really touched me.","使感動",["碰觸","聯繫","觸覺"]],
- ["touch","Let's keep in touch.","聯繫",["碰觸","使感動","觸覺"]],
- ["function","The old factory functions as a museum.","充當／運作",["功能（名詞）","函數","活動"]],
- ["admit","This ticket admits two people.","准許進入",["承認","拒絕","邀請"]],
- ["cover","New rules have covered AI apps.","涵蓋",["封面","蓋住","掩飾"]],
- ["free","Basic functions must stay free.","免費的",["自由的","空閒的","獨立的"]]
-];
-const MODAL=[
- ["You ___ wear a helmet when you ride a motorcycle. It's the law.","must",["must not","don't have to","have to not"],"must＝必須"],
- ["You ___ talk on the phone in the library.","must not",["must","don't have to","have to"],"must not＝禁止"],
- ["Tomorrow is a holiday, so you ___ get up early.","don't have to",["must","must not","need to"],"don't have to＝不必"],
- ["Students ___ wear uniforms. It's a school rule.","are required to",["are not allowed to","don't have to","must not"],"be required to＝被規定必須"],
- ["People under 18 ___ have a virtual boyfriend or girlfriend.","are not allowed to",["are required to","must","need to"],"be not allowed to＝不被允許"],
- ["You ___ bring lunch because the school provides it.","don't have to",["must","must not","are required to"],"學校有提供 → 不必帶：don't have to（不是 must not！）"],
- ["Children under 14 ___ their parents' permission.","need",["need to","must","needing"],"need ＋名詞（permission），不是 need to"],
- ["Yesterday I ___ finish my homework before dinner.","had to",["must","have to","musted"],"must 沒有過去式，用 had to"]
-];
+let W=[],CLOZE=[],FORM=[],POLY=[],MODAL=[];
 /* ============ 工具 ============ */
 const $=id=>document.getElementById(id);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -216,16 +160,36 @@ function buildBank(cats){
   const bank=[];
   if(cats.has("def")) W.forEach(x=>bank.push({tag:"英英解釋",q:'Which word means:\n"'+x.def+'"',ans:x.w,opts:wordOpts(x,"w"),note:x.w+"（"+x.zh+"）＝"+x.def}));
   if(cats.has("zh")) W.forEach(x=>bank.push({tag:"中翻英",q:"「"+x.zh+"」的英文是？",ans:x.w,opts:wordOpts(x,"w"),note:x.w+"＝"+x.zh}));
-  if(cats.has("cloze")) CLOZE.forEach(c=>bank.push({tag:"句子填空",q:c[0],ans:c[1],opts:c[2],note:c[0].replace("___",c[1])}));
-  if(cats.has("form")) FORM.forEach(c=>bank.push({tag:"詞性變化",q:c[0],ans:c[1],opts:c[2],note:c[3]}));
-  if(cats.has("poly")) POLY.forEach(c=>bank.push({tag:"一字多義："+c[0],q:'"'+c[1]+'"\n'+c[0]+" 在這句的意思是？",ans:c[2],opts:c[3],note:c[1]+"＝"+c[2]}));
-  if(cats.has("modal")) MODAL.forEach(c=>bank.push({tag:"句型",q:c[0],ans:c[1],opts:c[2],note:c[3]}));
+  if(cats.has("cloze")) CLOZE.forEach(c=>bank.push({tag:"句子填空",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||c.q.replace("___",c.ans)}));
+  if(cats.has("form")) FORM.forEach(c=>bank.push({tag:"詞性變化",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
+  if(cats.has("poly")) POLY.forEach(c=>bank.push({tag:"一字多義："+c.word,q:'"'+c.q+'"\n'+c.word+" 在這句的意思是？",ans:c.ans,opts:c.wrong,note:c.note||(c.q+"＝"+c.ans)}));
+  if(cats.has("modal")) MODAL.forEach(c=>bank.push({tag:"句型",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
   return bank;
 }
 /* ============ 音效 ============ */
 let AC; function beep(f,d=.12,t="sine",v=.15){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=t;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.stop(AC.currentTime+d)}catch(e){}}
 const sOK=()=>{beep(660,.1);setTimeout(()=>beep(880,.15),90)}, sBAD=()=>beep(160,.25,"sawtooth"), sWIN=()=>[523,659,784,1047].forEach((f,i)=>setTimeout(()=>beep(f,.2),i*130));
 /* ============ 設定畫面 ============ */
+/* ============ 載入題庫（sets/*.json） ============ */
+let SETS=[];
+async function loadSet(file){
+  const r=await fetch("sets/"+file+"?v="+Date.now());if(!r.ok)throw new Error(file);
+  const d=await r.json();W=d.words||[];CLOZE=d.cloze||[];FORM=d.form||[];POLY=d.poly||[];MODAL=d.modal||[];
+  $("sub").textContent=(d.title||"")+(d.subtitle?" ・ "+d.subtitle:"");
+  const has={def:W.length,zh:W.length,cloze:CLOZE.length,form:FORM.length,poly:POLY.length,modal:MODAL.length};
+  document.querySelectorAll("#cats .chip").forEach(b=>{const ok=has[b.dataset.c]>0;b.style.display=ok?"":"none";if(!ok)cfg.cats.delete(b.dataset.c);else if(b.classList.contains("on"))cfg.cats.add(b.dataset.c)});
+}
+async function initSets(){
+  try{
+    SETS=await (await fetch("sets/index.json?v="+Date.now())).json();
+    const want=new URLSearchParams(location.search).get("set");
+    let cur=SETS.find(x=>x.id===want)||SETS[0];
+    const sel=$("setSel");sel.innerHTML=SETS.map(x=>'<option value="'+x.id+'">'+x.title+'</option>').join("");sel.value=cur.id;
+    $("setBox").style.display=SETS.length>1?"block":"none";
+    sel.onchange=()=>loadSet(SETS.find(x=>x.id===sel.value).file);
+    await loadSet(cur.file);
+  }catch(e){$("sub").innerHTML='<b style="color:#cf2a2a">讀不到題庫（sets/）。請用網址開啟，或在資料夾執行 python -m http.server 後再開。</b>'}
+}
 const cfg={mode:"quick",n:12,cats:new Set(["def","zh","cloze","form","poly","modal"]),layout:"side"};
 function single(boxId,attr,fn){$(boxId).onclick=e=>{const b=e.target.closest(".chip");if(!b)return;[...$(boxId).children].forEach(c=>c.classList.remove("on"));b.classList.add("on");fn(b.dataset[attr])}}
 single("modes","mode",v=>{cfg.mode=v;$("quickNames").style.display=v==="quick"?"flex":"none";$("arenaNames").style.display=v==="arena"?"block":"none"});
@@ -233,6 +197,7 @@ single("rounds","n",v=>cfg.n=+v); single("layout","l",v=>cfg.layout=v);
 $("cats").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const c=b.dataset.c;if(cfg.cats.has(c)&&cfg.cats.size>1){cfg.cats.delete(c);b.classList.remove("on")}else{cfg.cats.add(c);b.classList.add("on")}};
 /* ============ 對戰流程 ============ */
 let G,champ,queue,streak,names=["玩家 1","玩家 2"];
+initSets();
 function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id))}
 $("go").onclick=()=>{
   if(cfg.mode==="quick"){names=[$("n1").value.trim()||"玩家 1",$("n2").value.trim()||"玩家 2"];queue=null;}
@@ -250,7 +215,7 @@ function startMatch(){
   $("mode").textContent=queue?("擂台｜"+names[0]+" 連勝 "+streak):"快速對戰";
   show("game");nextRound();
 }
-const LIMIT=12;
+const LIMIT=36; // 每題倒數秒數（原 12 秒 ×3）
 function nextRound(){
   G.i++;
   if(G.i>=G.items.length){ // 平手加賽
