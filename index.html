@@ -4,49 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>單字對決 Vocab Duel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@400;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#10162b;--card:#1b2547;--ink:#f3f5ff;--soft:#9aa6cf;--p1:#ff5d73;--p2:#3fa8ff;--ok:#3ddc97;--bad:#ff5d73;--gold:#ffd166}
+:root{--ink:#1d2742;--soft:#55607a;--rule:#9fb3cc;--rule-soft:#d5e0ec;--red:#cf2a2a;--red-soft:#fbecec;--blue:#2f5d9f;--green:#2f7a4a;--paper:#fdfcf8;
+ --f-body:"Kalam","LXGW WenKai TC","Kaiti TC","DFKai-SB",serif;--f-pen:"Caveat","LXGW WenKai TC",cursive;--f-zh:"LXGW WenKai TC","Kaiti TC","DFKai-SB",serif;--f-ui:"Noto Sans TC","Microsoft JhengHei",sans-serif}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden;user-select:none}
+html,body{margin:0;height:100%;color:var(--ink);font-family:var(--f-body);overflow:hidden;user-select:none;
+ background:var(--paper) repeating-linear-gradient(to bottom,transparent 0,transparent 31px,var(--rule-soft) 31px,var(--rule-soft) 32px)}
 button{font:inherit;color:inherit;cursor:pointer}
-.screen{position:absolute;inset:0;display:none;flex-direction:column;padding:16px;overflow:auto}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;padding:18px;overflow:auto}
 .screen.on{display:flex}
-h1{margin:6px 0 2px;font-size:clamp(28px,6vw,48px);text-align:center;letter-spacing:.04em}
-.sub{text-align:center;color:var(--soft);margin-bottom:14px}
-.panel{background:var(--card);border-radius:16px;padding:14px 16px;margin:8px auto;width:100%;max-width:760px}
-.panel h3{margin:0 0 8px;font-size:15px;color:var(--gold)}
+h1{margin:6px auto 2px;font-family:var(--f-ui);font-weight:700;font-size:clamp(28px,6vw,46px);letter-spacing:.04em;padding:0 0 4px 16px;position:relative;border-bottom:3px double var(--rule);width:fit-content}
+h1::before{content:"";position:absolute;left:0;top:8px;bottom:12px;width:6px;background:var(--red);border-radius:3px}
+.sub{text-align:center;color:var(--soft);margin:6px 0 14px;font-family:var(--f-zh)}
+.panel{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:12px 18px;margin:9px auto;width:100%;max-width:760px;box-shadow:2px 3px 0 var(--rule-soft)}
+.panel h3{margin:0 0 8px;font-family:var(--f-ui);font-size:14px;font-weight:700;color:var(--ink);padding-left:10px;position:relative;border-bottom:2px solid var(--rule);padding-bottom:3px}
+.panel h3::before{content:"";position:absolute;left:0;top:2px;bottom:5px;width:4px;background:var(--red);border-radius:2px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-input[type=text],textarea{background:#0e1430;border:2px solid #2c3a6e;color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:16px}
-textarea{width:100%;height:96px;resize:vertical}
-.chip{padding:8px 14px;border-radius:999px;border:2px solid #2c3a6e;background:#0e1430}
-.chip.on{border-color:var(--gold);background:#2a2f55}
-.big{background:linear-gradient(90deg,var(--p1),var(--p2));border:0;border-radius:14px;padding:14px 28px;font-size:20px;font-weight:700;margin:12px auto 24px;display:block}
-.hint{font-size:13px;color:var(--soft);line-height:1.6}
+input[type=text],textarea{background:#fff;border:0;border-bottom:2px solid var(--rule);color:var(--ink);padding:6px 4px;font-family:var(--f-body);font-size:18px;outline:none;border-radius:0}
+input[type=text]:focus,textarea:focus{border-bottom-color:var(--red)}
+textarea{width:100%;height:96px;resize:vertical;border:1.5px solid var(--rule);border-radius:3px;padding:6px 8px;background:repeating-linear-gradient(to bottom,#fff 0,#fff 27px,var(--rule-soft) 27px,var(--rule-soft) 28px);line-height:28px}
+.chip{background:#fff;border:1.5px solid var(--rule);border-radius:3px;padding:5px 14px;font-family:var(--f-zh);font-size:16px}
+.chip.on{border-color:var(--red);color:var(--red);background:var(--red-soft);transform:rotate(-1deg);font-weight:700}
+.big{font-family:var(--f-ui);font-weight:700;font-size:20px;letter-spacing:.1em;background:#fff;color:var(--red);border:2.5px solid var(--red);border-radius:50px 40px 55px 38px/40px 55px 38px 50px;padding:10px 38px;margin:14px auto 26px;display:block;transform:rotate(-1.5deg);box-shadow:3px 4px 0 var(--red-soft)}
+.big:active{transform:rotate(-1.5deg) translateY(2px);box-shadow:none}
+.hint{font-size:15px;color:var(--soft);line-height:1.7;font-family:var(--f-zh)}
+.hint b{color:var(--red)}
 /* game */
 #game{padding:0}
-#hud{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;background:#0b1024;font-size:15px}
-#bar{height:8px;background:#0b1024}#bar i{display:block;height:100%;width:100%;background:var(--gold)}
+#hud{display:flex;align-items:center;justify-content:space-between;padding:8px 18px;font-family:var(--f-ui);font-size:14px;color:var(--soft);border-bottom:2px solid var(--rule);background:#fff}
+#bar{height:6px;background:var(--rule-soft)}#bar i{display:block;height:100%;width:100%;background:var(--red)}
 #arena{flex:1;display:flex;min-height:0}
-.side{flex:1;display:flex;flex-direction:column;padding:12px;min-width:0}
-.side.p1{background:linear-gradient(180deg,#2a1624,#10162b)}
-.side.p2{background:linear-gradient(180deg,#112340,#10162b)}
-.who{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;margin-bottom:8px}
-.p1 .who{color:var(--p1)}.p2 .who{color:var(--p2)}
-.score{font-size:34px}
+.side{flex:1;display:flex;flex-direction:column;padding:12px 16px;min-width:0}
+.side.p1{--c:var(--red)}.side.p2{--c:var(--blue)}
+.who{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--f-ui);font-weight:700;color:var(--c);border-bottom:2px solid var(--c);margin-bottom:10px;padding-bottom:2px}
+.score{font-family:var(--f-pen);font-size:44px;line-height:1}
 .opts{display:grid;grid-template-columns:1fr;gap:10px;flex:1;align-content:center}
-.opt{display:flex;align-items:center;gap:10px;text-align:left;background:var(--card);border:3px solid transparent;border-radius:14px;padding:12px 12px;font-size:clamp(15px,2.4vw,22px);min-height:56px}
-.opt kbd{background:#0e1430;border-radius:6px;padding:2px 8px;font-size:14px;color:var(--soft)}
-.p1 .opt:active{border-color:var(--p1)}.p2 .opt:active{border-color:var(--p2)}
-.opt.right{background:#145a3d;border-color:var(--ok)}
-.opt.wrong{background:#5a1c28;border-color:var(--bad);opacity:.7}
-.opt.out{opacity:.45;pointer-events:none}
+.opt{position:relative;display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:1.5px solid var(--rule);border-radius:3px;padding:10px 12px;font-family:var(--f-body);font-size:clamp(16px,2.4vw,23px);min-height:56px;box-shadow:2px 3px 0 var(--rule-soft)}
+.opt kbd{font-family:var(--f-pen);font-weight:700;font-size:22px;color:var(--c);border:1.6px solid var(--c);border-radius:50%;width:30px;height:30px;display:inline-grid;place-items:center;flex:none;transform:rotate(-4deg)}
+.opt:active{background:#f4f6f9;border-color:var(--c)}
+.opt.right{border:2px solid var(--green);background:#eef7f0}
+.opt.right::after{content:"✓";position:absolute;right:12px;font-family:var(--f-pen);font-size:34px;color:var(--green);font-weight:700}
+.opt.wrong{border-color:var(--red);background:var(--red-soft)}
+.opt.wrong span{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
+.opt.out{opacity:.55;pointer-events:none}
+.opt.right.out{opacity:1}
 #center{width:min(46%,520px);display:flex;flex-direction:column;justify-content:center;padding:10px;text-align:center}
-#qtype{color:var(--gold);font-size:14px;margin-bottom:6px}
-#qtext{font-size:clamp(18px,3vw,30px);line-height:1.5;background:var(--card);border-radius:16px;padding:18px 14px;white-space:pre-line}
-#note{min-height:52px;margin-top:10px;font-size:15px;color:var(--soft);line-height:1.5}
-#flash{font-size:22px;font-weight:700;min-height:30px;margin-top:6px}
-.double{color:var(--gold)}
-/* face to face */
+#qtype{display:inline-block;align-self:center;font-family:var(--f-ui);font-size:13px;font-weight:500;background:var(--red-soft);color:var(--red);border-radius:3px;padding:1px 10px;margin-bottom:8px}
+#qtext{font-size:clamp(19px,3vw,31px);line-height:1.6;background:#fff;border:1.5px solid var(--rule);border-radius:4px;padding:18px 14px;white-space:pre-line;box-shadow:3px 4px 0 var(--rule-soft)}
+#note{min-height:56px;margin-top:10px;font-size:16px;color:var(--red);line-height:1.5;font-family:var(--f-zh)}
+#flash{font-family:var(--f-pen);font-size:40px;font-weight:700;min-height:44px;margin-top:6px;line-height:1}
+.double{color:var(--red);font-weight:700}
 body.face #arena{flex-direction:column}
 body.face #center{order:0;width:100%;flex:0 0 auto}
 body.face .side.p2{order:-1;transform:rotate(180deg)}
@@ -54,27 +63,27 @@ body.face .side{padding:6px 12px}
 body.face .opts{grid-template-columns:1fr 1fr}
 body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
 @media (max-width:700px){body:not(.face) #arena{flex-direction:column}body:not(.face) #center{order:-1;width:100%}body:not(.face) .opts{grid-template-columns:1fr 1fr}}
-/* result */
 #res{align-items:center;text-align:center}
-#win{font-size:clamp(30px,7vw,56px);margin:16px 0 4px}
-.sc{font-size:22px;margin:4px 0 14px}
+#win{font-family:var(--f-ui);font-weight:700;font-size:clamp(28px,6vw,48px);margin:16px 0 4px;color:var(--ink);border-bottom:3px double var(--rule);padding:0 14px 4px}
+#win b{color:var(--red)}
+.sc{font-family:var(--f-pen);font-size:36px;margin:6px 0 14px;color:var(--red)}
 .miss{max-width:760px;width:100%;text-align:left}
-.miss div{padding:6px 0;border-bottom:1px solid #2c3a6e;line-height:1.5}
-.conf{position:fixed;top:-30px;font-size:26px;animation:fall 3s linear forwards;pointer-events:none}
+.miss div{padding:7px 0;border-bottom:1px solid var(--rule-soft);line-height:1.6;font-size:17px}
+.conf{position:fixed;top:-30px;font-family:var(--f-pen);font-size:34px;font-weight:700;animation:fall 3s linear forwards;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 </style>
 </head>
 <body>
 
 <div id="start" class="screen on">
-  <h1>⚔️ 單字對決</h1>
+  <h1>單字對決　Vocab Duel</h1>
   <div class="sub">Can You Fall in Love with a Robot? ・ 單字＋句型</div>
 
   <div class="panel">
     <h3>玩法</h3>
     <div class="row" id="modes">
-      <button class="chip on" data-mode="quick">⚡ 快速對戰（2 人）</button>
-      <button class="chip" data-mode="arena">🏆 擂台賽（輪流挑戰）</button>
+      <button class="chip on" data-mode="quick">快速對戰（2 人）</button>
+      <button class="chip" data-mode="arena">擂台賽（輪流挑戰）</button>
     </div>
     <div id="quickNames" class="row" style="margin-top:10px">
       <input type="text" id="n1" placeholder="玩家 1（紅）" maxlength="12">
@@ -109,7 +118,7 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
       <button class="chip" data-l="face">面對面（平板放中間）</button>
     </div>
     <p class="hint">鍵盤：玩家 1 用 <b>A S D F</b>，玩家 2 用 <b>J K L ;</b>（對應選項 1–4）。手機／平板直接點自己那一邊。<br>
-    規則：題目一出現，<b>第一個答對的人得分</b>（越快分數越高）。答錯就本題出局，對手可以繼續答。每 5 題是 ⚡雙倍分。</p>
+    規則：題目一出現，<b>第一個答對的人得分</b>（越快分數越高）。答錯就本題出局，對手可以繼續答。每 5 題是「雙倍分」。</p>
   </div>
   <button class="big" id="go">開始！</button>
 </div>
@@ -238,7 +247,7 @@ function startMatch(){
   const items=pick(bank,Math.min(cfg.n,bank.length));
   G={items,i:-1,score:[0,0],miss:[],extra:0,cats:cfg.cats};
   $("name1").textContent=names[0];$("name2").textContent=names[1];
-  $("mode").textContent=queue?("🏆 擂台｜"+names[0]+" 連勝 "+streak):"⚡ 快速對戰";
+  $("mode").textContent=queue?("擂台｜"+names[0]+" 連勝 "+streak):"快速對戰";
   show("game");nextRound();
 }
 const LIMIT=12;
@@ -252,7 +261,7 @@ function nextRound(){
   G.opts=shuffle(it.opts.concat(it.ans)); G.locked=[false,false]; G.over=false; G.t0=performance.now();
   G.dbl=((G.i+1)%5===0)||G.i>=G.items.length-1&&G.extra>0;
   $("rn").textContent="第 "+(G.i+1)+" / "+G.items.length+" 題"+(G.extra&&G.i>=G.items.length-G.extra?"（加賽）":"");
-  $("mid").innerHTML=G.dbl?'<span class="double">⚡ 雙倍分</span>':"";
+  $("mid").innerHTML=G.dbl?'<span class="double">★ 雙倍分</span>':"";
   $("qtype").textContent=it.tag;$("qtext").textContent=it.q;$("flash").textContent="";$("note").textContent="";
   [1,2].forEach(p=>{const box=$("o"+p);box.innerHTML="";G.opts.forEach((o,k)=>{const b=document.createElement("button");b.className="opt";b.innerHTML="<kbd>"+(p===1?"ASDF":"JKL;")[k]+"</kbd><span></span>";b.lastChild.textContent=o;b.onpointerdown=ev=>{ev.preventDefault();choose(p-1,k)};box.appendChild(b)})});
   tick();
@@ -288,16 +297,16 @@ document.addEventListener("keydown",e=>{
 });
 function endMatch(){
   const [a,b]=G.score;let w=a>b?0:b>a?1:-1; sWIN();
-  $("win").textContent=w<0?"🤝 平手！":"🏆 "+names[w]+" 獲勝！";
+  $("win").innerHTML=w<0?"平手！":"<b>"+names[w]+"</b> 獲勝！";
   $("fin").textContent=names[0]+" "+a+"　:　"+b+" "+names[1];
-  const seen=new Set();$("missList").innerHTML=G.miss.filter(m=>!seen.has(m.q)&&seen.add(m.q)).map(m=>"<div><b>"+m.tag+"</b>　"+m.q.replace(/\n/g," ")+"<br>→ "+m.ans+"　<span style='color:var(--soft)'>"+m.note+"</span></div>").join("")||"<div>全部答對，太強了！🎉</div>";
+  const seen=new Set();$("missList").innerHTML=G.miss.filter(m=>!seen.has(m.q)&&seen.add(m.q)).map(m=>"<div><b>"+m.tag+"</b>　"+m.q.replace(/\n/g," ")+"<br>→ "+m.ans+"　<span style='color:var(--soft)'>"+m.note+"</span></div>").join("")||"<div>全部答對，太強了！</div>";
   if(queue){ // 擂台：贏的留下
     const champIdx=w<0?0:w, loser=names[1-champIdx];
     const champName=names[champIdx]; if(w<0)streak=streak; else streak=(champIdx===0?streak:0)+1;
     queue.push(loser);G.next=[champName,queue.shift()];
     $("again").textContent="下一場："+G.next[0]+" vs "+G.next[1];names=G.next;
   }else $("again").textContent="再來一場";
-  for(let i=0;i<40;i++){const c=document.createElement("div");c.className="conf";c.textContent=["🎉","⭐","✨","🤖","💖"][i%5];c.style.left=Math.random()*100+"vw";c.style.animationDelay=Math.random()*1.5+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}
+  for(let i=0;i<40;i++){const c=document.createElement("div");c.className="conf";c.textContent=["✓","★","♥","✎","!"][i%5];c.style.left=Math.random()*100+"vw";c.style.color=i%2?"#cf2a2a":"#2f5d9f";c.style.animationDelay=Math.random()*1.5+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}
   show("res");
 }
 function nextArena(){startMatch()}
