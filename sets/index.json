@@ -1,7 +1,9 @@
 [
  {
   "id": "robots",
-  "title": "Can You Fall in Love with a Robot?（2026-12）",
+  "title": "Can You Fall in Love with a Robot?",
+  "desc": "機器人與感情・must／be required to／don't have to",
+  "date": "2026-12",
   "file": "robots.json"
  }
 ]

@@ -6,7 +6,15 @@
 - 模式：快速對戰、擂台賽（贏的留台上）；畫面：並排、面對面
 - 每題倒數 36 秒（`index.html` 內 `const LIMIT`）
 
-## 換課文＝新增一個題庫 JSON
+## 新增一份講義（最快做法）
+
+```
+python tools/add_set.py 新講義.json --id lesson2 --desc "簡述" --date 2027-01
+git add -A && git commit -m "add lesson2" && git push
+```
+`add_set.py` 會檢查格式（每題 1 正解＋3 個不同的錯誤選項、填空題要有 ___）、複製到 `sets/`、更新 `sets/index.json`。首頁的「選擇講義」會出現新卡片，上次選的講義會記在瀏覽器裡。
+
+## 換課文＝新增一個題庫 JSON（手動）
 
 1. 複製 `sets/robots.json` 成 `sets/新名字.json`，改內容。
 2. 在 `sets/index.json` 加一行：`{"id":"新名字","title":"課文標題","file":"新名字.json"}`。

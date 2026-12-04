@@ -31,6 +31,9 @@ textarea{width:100%;height:96px;resize:vertical;border:1.5px solid var(--rule);b
 .big:active{transform:rotate(-1.5deg) translateY(2px);box-shadow:none}
 .hint{font-size:15px;color:var(--soft);line-height:1.7;font-family:var(--f-zh)}
 .hint b{color:var(--red)}
+.setcard{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--rule);border-radius:3px;padding:9px 12px;margin:6px 0;font-family:var(--f-body);font-size:18px}
+.setcard span{flex:1;color:var(--soft);font-family:var(--f-zh);font-size:14px}.setcard i{font-style:normal;color:var(--soft);font-family:var(--f-ui);font-size:12px}
+.setcard.on{border-color:var(--red);background:var(--red-soft);transform:rotate(-.6deg)}.setcard.on b::before{content:"✓ ";color:var(--red);font-family:var(--f-pen);font-size:22px}
 /* game */
 #game{padding:0}
 #hud{display:flex;align-items:center;justify-content:space-between;padding:8px 18px;font-family:var(--f-ui);font-size:14px;color:var(--soft);border-bottom:2px solid var(--rule);background:#fff}
@@ -78,7 +81,7 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
 <div id="start" class="screen on">
   <h1>單字對決　Vocab Duel</h1>
   <div class="sub" id="sub"></div>
-  <div class="panel" id="setBox" style="display:none"><h3>課文</h3><select id="setSel" style="font:inherit;font-size:18px;padding:6px;border:1.5px solid var(--rule);background:#fff;color:var(--ink);width:100%"></select></div>
+  <div class="panel" id="setBox"><h3>選擇講義</h3><div id="setList"></div></div>
 
   <div class="panel">
     <h3>玩法</h3>
@@ -182,12 +185,13 @@ async function loadSet(file){
 async function initSets(){
   try{
     SETS=await (await fetch("sets/index.json?v="+Date.now())).json();
-    const want=new URLSearchParams(location.search).get("set");
+    const want=new URLSearchParams(location.search).get("set")||localStorage.getItem("vd_set");
     let cur=SETS.find(x=>x.id===want)||SETS[0];
-    const sel=$("setSel");sel.innerHTML=SETS.map(x=>'<option value="'+x.id+'">'+x.title+'</option>').join("");sel.value=cur.id;
-    $("setBox").style.display=SETS.length>1?"block":"none";
-    sel.onchange=()=>loadSet(SETS.find(x=>x.id===sel.value).file);
-    await loadSet(cur.file);
+    const box=$("setList");
+    box.innerHTML=SETS.map(x=>'<button class="setcard" data-id="'+x.id+'"><b>'+x.title+'</b><span>'+(x.desc||"")+'</span><i>'+(x.date||"")+'</i></button>').join("");
+    const mark=id=>[...box.children].forEach(c=>c.classList.toggle("on",c.dataset.id===id));
+    box.onclick=async e=>{const c=e.target.closest(".setcard");if(!c)return;mark(c.dataset.id);localStorage.setItem("vd_set",c.dataset.id);await loadSet(SETS.find(x=>x.id===c.dataset.id).file)};
+    mark(cur.id);await loadSet(cur.file);
   }catch(e){$("sub").innerHTML='<b style="color:#cf2a2a">讀不到題庫（sets/）。請用網址開啟，或在資料夾執行 python -m http.server 後再開。</b>'}
 }
 const cfg={mode:"quick",n:12,cats:new Set(["def","zh","cloze","form","poly","modal"]),layout:"side"};
