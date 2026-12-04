@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>單字對決 Vocab Duel</title>
+<style>
+:root{--bg:#10162b;--card:#1b2547;--ink:#f3f5ff;--soft:#9aa6cf;--p1:#ff5d73;--p2:#3fa8ff;--ok:#3ddc97;--bad:#ff5d73;--gold:#ffd166}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden;user-select:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;padding:16px;overflow:auto}
+.screen.on{display:flex}
+h1{margin:6px 0 2px;font-size:clamp(28px,6vw,48px);text-align:center;letter-spacing:.04em}
+.sub{text-align:center;color:var(--soft);margin-bottom:14px}
+.panel{background:var(--card);border-radius:16px;padding:14px 16px;margin:8px auto;width:100%;max-width:760px}
+.panel h3{margin:0 0 8px;font-size:15px;color:var(--gold)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input[type=text],textarea{background:#0e1430;border:2px solid #2c3a6e;color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:16px}
+textarea{width:100%;height:96px;resize:vertical}
+.chip{padding:8px 14px;border-radius:999px;border:2px solid #2c3a6e;background:#0e1430}
+.chip.on{border-color:var(--gold);background:#2a2f55}
+.big{background:linear-gradient(90deg,var(--p1),var(--p2));border:0;border-radius:14px;padding:14px 28px;font-size:20px;font-weight:700;margin:12px auto 24px;display:block}
+.hint{font-size:13px;color:var(--soft);line-height:1.6}
+/* game */
+#game{padding:0}
+#hud{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;background:#0b1024;font-size:15px}
+#bar{height:8px;background:#0b1024}#bar i{display:block;height:100%;width:100%;background:var(--gold)}
+#arena{flex:1;display:flex;min-height:0}
+.side{flex:1;display:flex;flex-direction:column;padding:12px;min-width:0}
+.side.p1{background:linear-gradient(180deg,#2a1624,#10162b)}
+.side.p2{background:linear-gradient(180deg,#112340,#10162b)}
+.who{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;margin-bottom:8px}
+.p1 .who{color:var(--p1)}.p2 .who{color:var(--p2)}
+.score{font-size:34px}
+.opts{display:grid;grid-template-columns:1fr;gap:10px;flex:1;align-content:center}
+.opt{display:flex;align-items:center;gap:10px;text-align:left;background:var(--card);border:3px solid transparent;border-radius:14px;padding:12px 12px;font-size:clamp(15px,2.4vw,22px);min-height:56px}
+.opt kbd{background:#0e1430;border-radius:6px;padding:2px 8px;font-size:14px;color:var(--soft)}
+.p1 .opt:active{border-color:var(--p1)}.p2 .opt:active{border-color:var(--p2)}
+.opt.right{background:#145a3d;border-color:var(--ok)}
+.opt.wrong{background:#5a1c28;border-color:var(--bad);opacity:.7}
+.opt.out{opacity:.45;pointer-events:none}
+#center{width:min(46%,520px);display:flex;flex-direction:column;justify-content:center;padding:10px;text-align:center}
+#qtype{color:var(--gold);font-size:14px;margin-bottom:6px}
+#qtext{font-size:clamp(18px,3vw,30px);line-height:1.5;background:var(--card);border-radius:16px;padding:18px 14px;white-space:pre-line}
+#note{min-height:52px;margin-top:10px;font-size:15px;color:var(--soft);line-height:1.5}
+#flash{font-size:22px;font-weight:700;min-height:30px;margin-top:6px}
+.double{color:var(--gold)}
+/* face to face */
+body.face #arena{flex-direction:column}
+body.face #center{order:0;width:100%;flex:0 0 auto}
+body.face .side.p2{order:-1;transform:rotate(180deg)}
+body.face .side{padding:6px 12px}
+body.face .opts{grid-template-columns:1fr 1fr}
+body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
+@media (max-width:700px){body:not(.face) #arena{flex-direction:column}body:not(.face) #center{order:-1;width:100%}body:not(.face) .opts{grid-template-columns:1fr 1fr}}
+/* result */
+#res{align-items:center;text-align:center}
+#win{font-size:clamp(30px,7vw,56px);margin:16px 0 4px}
+.sc{font-size:22px;margin:4px 0 14px}
+.miss{max-width:760px;width:100%;text-align:left}
+.miss div{padding:6px 0;border-bottom:1px solid #2c3a6e;line-height:1.5}
+.conf{position:fixed;top:-30px;font-size:26px;animation:fall 3s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+
+<div id="start" class="screen on">
+  <h1>⚔️ 單字對決</h1>
+  <div class="sub">Can You Fall in Love with a Robot? ・ 單字＋句型</div>
+
+  <div class="panel">
+    <h3>玩法</h3>
+    <div class="row" id="modes">
+      <button class="chip on" data-mode="quick">⚡ 快速對戰（2 人）</button>
+      <button class="chip" data-mode="arena">🏆 擂台賽（輪流挑戰）</button>
+    </div>
+    <div id="quickNames" class="row" style="margin-top:10px">
+      <input type="text" id="n1" placeholder="玩家 1（紅）" maxlength="12">
+      <input type="text" id="n2" placeholder="玩家 2（藍）" maxlength="12">
+    </div>
+    <div id="arenaNames" style="display:none;margin-top:10px">
+      <textarea id="queue" placeholder="一行一個名字（2–8 人）。贏的留台上，輸的排到隊尾。"></textarea>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>題數與題型</h3>
+    <div class="row" id="rounds">
+      <button class="chip" data-n="8">8 題</button>
+      <button class="chip on" data-n="12">12 題</button>
+      <button class="chip" data-n="20">20 題</button>
+    </div>
+    <div class="row" id="cats" style="margin-top:10px">
+      <button class="chip on" data-c="def">英英解釋</button>
+      <button class="chip on" data-c="zh">中翻英</button>
+      <button class="chip on" data-c="cloze">句子填空</button>
+      <button class="chip on" data-c="form">詞性變化</button>
+      <button class="chip on" data-c="poly">一字多義</button>
+      <button class="chip on" data-c="modal">must／don't have to…</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>畫面</h3>
+    <div class="row" id="layout">
+      <button class="chip on" data-l="side">並排（電腦／投影）</button>
+      <button class="chip" data-l="face">面對面（平板放中間）</button>
+    </div>
+    <p class="hint">鍵盤：玩家 1 用 <b>A S D F</b>，玩家 2 用 <b>J K L ;</b>（對應選項 1–4）。手機／平板直接點自己那一邊。<br>
+    規則：題目一出現，<b>第一個答對的人得分</b>（越快分數越高）。答錯就本題出局，對手可以繼續答。每 5 題是 ⚡雙倍分。</p>
+  </div>
+  <button class="big" id="go">開始！</button>
+</div>
+
+<div id="game" class="screen">
+  <div id="hud"><span id="rn"></span><span id="mid"></span><span id="mode"></span></div>
+  <div id="bar"><i id="barfill"></i></div>
+  <div id="arena">
+    <div class="side p1"><div class="who"><span id="name1"></span><span class="score" id="s1">0</span></div><div class="opts" id="o1"></div></div>
+    <div id="center"><div id="qtype"></div><div id="qtext"></div><div id="flash"></div><div id="note"></div></div>
+    <div class="side p2"><div class="who"><span id="name2"></span><span class="score" id="s2">0</span></div><div class="opts" id="o2"></div></div>
+  </div>
+</div>
+
+<div id="res" class="screen">
+  <div id="win"></div>
+  <div class="sc" id="fin"></div>
+  <div class="panel miss"><h3>這場答錯或沒人答出的題目（回去複習）</h3><div id="missList"></div></div>
+  <div class="row" style="justify-content:center;margin:12px 0 30px">
+    <button class="big" id="again" style="margin:0">再來一場</button>
+    <button class="big" id="home" style="margin:0;background:#2a2f55">回首頁</button>
+  </div>
+</div>
+
+<script>
+/* ============ 題庫（對應講義 Part 1–2 單字與文法） ============ */
+const W=[
+ {w:"humanoid",pos:"adj",zh:"人形的",def:"looking or acting like a human"},
+ {w:"assist",pos:"v",zh:"協助",def:"to help someone do something"},
+ {w:"emotional",pos:"adj",zh:"情緒的",def:"connected with feelings"},
+ {w:"excessive",pos:"adj",zh:"過度的",def:"more than is necessary or reasonable"},
+ {w:"companionship",pos:"n",zh:"陪伴",def:"being with someone so you do not feel lonely"},
+ {w:"dependent",pos:"adj",zh:"依賴的",def:"needing someone or something to live or work well"},
+ {w:"remind",pos:"v",zh:"提醒",def:"to help someone remember something"},
+ {w:"permission",pos:"n",zh:"許可",def:"the act of allowing someone to do something"},
+ {w:"proposal",pos:"n",zh:"提案",def:"a plan offered for others to consider"},
+ {w:"function",pos:"n",zh:"功能",def:"a purpose or feature of something"},
+ {w:"admit",pos:"v",zh:"承認",def:"to agree that something is true"},
+ {w:"replace",pos:"v",zh:"取代",def:"to take the place of someone or something"}
+];
+const CLOZE=[
+ ["China makes more ___ robots than any other country.","humanoid",["emotional","excessive","dependent"]],
+ ["Robots help look after old people and ___ with medical needs.","assist",["admit","remind","replace"]],
+ ["Some robots have more than 20 different ___ states.","emotional",["humanoid","excessive","dependent"]],
+ ["The rules are meant to stop ___ emotional companionship.","excessive",["humanoid","dependent","emotional"]],
+ ["A robot can offer ___ to lonely old people.","companionship",["permission","proposal","function"]],
+ ["Users should not become emotionally ___ on robots.","dependent",["humanoid","excessive","emotional"]],
+ ["Robots must ___ users that they are not human.","remind",["assist","admit","replace"]],
+ ["Users must give ___ before a robot can touch them.","permission",["companionship","proposal","function"]],
+ ["China made a ___ for new rules about robots.","proposal",["permission","companionship","function"]],
+ ["A one-click button turns off the robot's emotional ___.","function",["permission","proposal","companionship"]],
+ ["The government ___ that robot companions can be helpful.","admits",["assists","reminds","replaces"]],
+ ["Many people worry that robots might ___ real relationships.","replace",["assist","remind","admit"]]
+];
+const FORM=[
+ ["With the ___ of a robot, Grandma can get out of bed.","assistance",["assist","assistant","assisting"],"assist → assistance（n.）；assistant 是「助理（人）」"],
+ ["He worries ___ about small things.","excessively",["excessive","excess","exceed"],"動詞 worries 要用副詞修飾：excessively"],
+ ["Teenagers can become emotionally ___ on chatbots.","dependent",["dependence","depend","depending"],"become emotionally ＋形容詞；depend on → dependent on"],
+ ["The government ___ new rules last week.","proposed",["proposal","proposing","propose"],"last week → 過去式 proposed"],
+ ["You need your parents' ___ to join the trip.","permission",["permit","permitted","permissive"],"permit（v.）→ permission（n.）"],
+ ["She became very ___ and began to cry.","emotional",["emotion","emotionally","emotions"],"became ＋形容詞 emotional"],
+ ["Please send me a ___ about the meeting.","reminder",["remind","reminded","reminding"],"remind（v.）→ reminder（n.）"],
+ ["The ___ of old robots with new ones is expensive.","replacement",["replace","replaced","replacing"],"replace → replacement（n.）"]
+];
+const POLY=[
+ ["line","Please wait in line.","排隊",["界線","一行字","電線"]],
+ ["line","Where should we draw the line?","界線",["排隊","一行字","電線"]],
+ ["touch","Her story really touched me.","使感動",["碰觸","聯繫","觸覺"]],
+ ["touch","Let's keep in touch.","聯繫",["碰觸","使感動","觸覺"]],
+ ["function","The old factory functions as a museum.","充當／運作",["功能（名詞）","函數","活動"]],
+ ["admit","This ticket admits two people.","准許進入",["承認","拒絕","邀請"]],
+ ["cover","New rules have covered AI apps.","涵蓋",["封面","蓋住","掩飾"]],
+ ["free","Basic functions must stay free.","免費的",["自由的","空閒的","獨立的"]]
+];
+const MODAL=[
+ ["You ___ wear a helmet when you ride a motorcycle. It's the law.","must",["must not","don't have to","have to not"],"must＝必須"],
+ ["You ___ talk on the phone in the library.","must not",["must","don't have to","have to"],"must not＝禁止"],
+ ["Tomorrow is a holiday, so you ___ get up early.","don't have to",["must","must not","need to"],"don't have to＝不必"],
+ ["Students ___ wear uniforms. It's a school rule.","are required to",["are not allowed to","don't have to","must not"],"be required to＝被規定必須"],
+ ["People under 18 ___ have a virtual boyfriend or girlfriend.","are not allowed to",["are required to","must","need to"],"be not allowed to＝不被允許"],
+ ["You ___ bring lunch because the school provides it.","don't have to",["must","must not","are required to"],"學校有提供 → 不必帶：don't have to（不是 must not！）"],
+ ["Children under 14 ___ their parents' permission.","need",["need to","must","needing"],"need ＋名詞（permission），不是 need to"],
+ ["Yesterday I ___ finish my homework before dinner.","had to",["must","have to","musted"],"must 沒有過去式，用 had to"]
+];
+/* ============ 工具 ============ */
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=(a,n)=>shuffle(a).slice(0,n);
+function wordOpts(word,key){ // 4 個單字選項，優先同詞性
+  const same=W.filter(x=>x.w!==word.w&&x.pos===word.pos), rest=W.filter(x=>x.w!==word.w&&x.pos!==word.pos);
+  const d=pick(same,3); if(d.length<3) d.push(...pick(rest,3-d.length));
+  return d.map(x=>x[key]);
+}
+function buildBank(cats){
+  const bank=[];
+  if(cats.has("def")) W.forEach(x=>bank.push({tag:"英英解釋",q:'Which word means:\n"'+x.def+'"',ans:x.w,opts:wordOpts(x,"w"),note:x.w+"（"+x.zh+"）＝"+x.def}));
+  if(cats.has("zh")) W.forEach(x=>bank.push({tag:"中翻英",q:"「"+x.zh+"」的英文是？",ans:x.w,opts:wordOpts(x,"w"),note:x.w+"＝"+x.zh}));
+  if(cats.has("cloze")) CLOZE.forEach(c=>bank.push({tag:"句子填空",q:c[0],ans:c[1],opts:c[2],note:c[0].replace("___",c[1])}));
+  if(cats.has("form")) FORM.forEach(c=>bank.push({tag:"詞性變化",q:c[0],ans:c[1],opts:c[2],note:c[3]}));
+  if(cats.has("poly")) POLY.forEach(c=>bank.push({tag:"一字多義："+c[0],q:'"'+c[1]+'"\n'+c[0]+" 在這句的意思是？",ans:c[2],opts:c[3],note:c[1]+"＝"+c[2]}));
+  if(cats.has("modal")) MODAL.forEach(c=>bank.push({tag:"句型",q:c[0],ans:c[1],opts:c[2],note:c[3]}));
+  return bank;
+}
+/* ============ 音效 ============ */
+let AC; function beep(f,d=.12,t="sine",v=.15){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=t;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.stop(AC.currentTime+d)}catch(e){}}
+const sOK=()=>{beep(660,.1);setTimeout(()=>beep(880,.15),90)}, sBAD=()=>beep(160,.25,"sawtooth"), sWIN=()=>[523,659,784,1047].forEach((f,i)=>setTimeout(()=>beep(f,.2),i*130));
+/* ============ 設定畫面 ============ */
+const cfg={mode:"quick",n:12,cats:new Set(["def","zh","cloze","form","poly","modal"]),layout:"side"};
+function single(boxId,attr,fn){$(boxId).onclick=e=>{const b=e.target.closest(".chip");if(!b)return;[...$(boxId).children].forEach(c=>c.classList.remove("on"));b.classList.add("on");fn(b.dataset[attr])}}
+single("modes","mode",v=>{cfg.mode=v;$("quickNames").style.display=v==="quick"?"flex":"none";$("arenaNames").style.display=v==="arena"?"block":"none"});
+single("rounds","n",v=>cfg.n=+v); single("layout","l",v=>cfg.layout=v);
+$("cats").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const c=b.dataset.c;if(cfg.cats.has(c)&&cfg.cats.size>1){cfg.cats.delete(c);b.classList.remove("on")}else{cfg.cats.add(c);b.classList.add("on")}};
+/* ============ 對戰流程 ============ */
+let G,champ,queue,streak,names=["玩家 1","玩家 2"];
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id))}
+$("go").onclick=()=>{
+  if(cfg.mode==="quick"){names=[$("n1").value.trim()||"玩家 1",$("n2").value.trim()||"玩家 2"];queue=null;}
+  else{const q=$("queue").value.split("\n").map(s=>s.trim()).filter(Boolean).slice(0,8);if(q.length<2){alert("擂台賽至少要 2 個名字");return}queue=q;streak=0;names=[queue.shift(),queue.shift()];}
+  startMatch();
+};
+$("again").onclick=()=>{if(queue){nextArena()}else startMatch()};
+$("home").onclick=()=>show("start");
+function startMatch(){
+  document.body.classList.toggle("face",cfg.layout==="face");
+  let bank=buildBank(cfg.cats); if(!bank.length)return;
+  const items=pick(bank,Math.min(cfg.n,bank.length));
+  G={items,i:-1,score:[0,0],miss:[],extra:0,cats:cfg.cats};
+  $("name1").textContent=names[0];$("name2").textContent=names[1];
+  $("mode").textContent=queue?("🏆 擂台｜"+names[0]+" 連勝 "+streak):"⚡ 快速對戰";
+  show("game");nextRound();
+}
+const LIMIT=12;
+function nextRound(){
+  G.i++;
+  if(G.i>=G.items.length){ // 平手加賽
+    if(G.score[0]===G.score[1]&&G.extra<3){G.extra++;const b=buildBank(G.cats);G.items.push(pick(b,1)[0])}
+    else return endMatch();
+  }
+  const it=G.items[G.i];
+  G.opts=shuffle(it.opts.concat(it.ans)); G.locked=[false,false]; G.over=false; G.t0=performance.now();
+  G.dbl=((G.i+1)%5===0)||G.i>=G.items.length-1&&G.extra>0;
+  $("rn").textContent="第 "+(G.i+1)+" / "+G.items.length+" 題"+(G.extra&&G.i>=G.items.length-G.extra?"（加賽）":"");
+  $("mid").innerHTML=G.dbl?'<span class="double">⚡ 雙倍分</span>':"";
+  $("qtype").textContent=it.tag;$("qtext").textContent=it.q;$("flash").textContent="";$("note").textContent="";
+  [1,2].forEach(p=>{const box=$("o"+p);box.innerHTML="";G.opts.forEach((o,k)=>{const b=document.createElement("button");b.className="opt";b.innerHTML="<kbd>"+(p===1?"ASDF":"JKL;")[k]+"</kbd><span></span>";b.lastChild.textContent=o;b.onpointerdown=ev=>{ev.preventDefault();choose(p-1,k)};box.appendChild(b)})});
+  tick();
+}
+function tick(){
+  cancelAnimationFrame(G.raf);
+  const loop=()=>{if(G.over)return;const left=LIMIT-(performance.now()-G.t0)/1000;$("barfill").style.width=Math.max(0,left/LIMIT*100)+"%";
+    if(left<=0){G.over=true;G.miss.push(G.items[G.i]);reveal(null)}else G.raf=requestAnimationFrame(loop)};loop();
+}
+function choose(p,k){
+  if(!G||G.over||G.locked[p]||!$("game").classList.contains("on"))return;
+  const it=G.items[G.i],btn=$("o"+(p+1)).children[k];
+  if(G.opts[k]===it.ans){
+    const left=Math.max(0,LIMIT-(performance.now()-G.t0)/1000), pts=(10+Math.ceil(10*left/LIMIT))*(G.dbl?2:1);
+    G.score[p]+=pts;G.over=true;sOK();$("flash").style.color=p?"var(--p2)":"var(--p1)";$("flash").textContent=names[p]+" +"+pts;reveal(p);
+  }else{
+    G.locked[p]=true;btn.classList.add("wrong");[...$("o"+(p+1)).children].forEach(c=>c.classList.add("out"));sBAD();
+    if(!G.miss.includes(it))G.miss.push(it);
+    if(G.locked[0]&&G.locked[1]){G.over=true;$("flash").style.color="var(--soft)";$("flash").textContent="兩個人都答錯！";reveal(null)}
+  }
+}
+function reveal(p){
+  cancelAnimationFrame(G.raf);const it=G.items[G.i];
+  [1,2].forEach(q=>[...$("o"+q).children].forEach((b,k)=>{b.classList.add("out");if(G.opts[k]===it.ans)b.classList.add("right")}));
+  if(p===null&&!$("flash").textContent){$("flash").style.color="var(--soft)";$("flash").textContent="時間到！"}
+  $("note").textContent="答案：「"+it.ans+"」　"+it.note;
+  $("s1").textContent=G.score[0];$("s2").textContent=G.score[1];
+  setTimeout(nextRound,p===null?3200:2800);
+}
+document.addEventListener("keydown",e=>{
+  const k1="asdf".indexOf(e.key.toLowerCase()),k2=["j","k","l",";"].indexOf(e.key.toLowerCase());
+  if(k1>=0&&$("game").classList.contains("on"))choose(0,k1); else if(k2>=0&&$("game").classList.contains("on"))choose(1,k2);
+});
+function endMatch(){
+  const [a,b]=G.score;let w=a>b?0:b>a?1:-1; sWIN();
+  $("win").textContent=w<0?"🤝 平手！":"🏆 "+names[w]+" 獲勝！";
+  $("fin").textContent=names[0]+" "+a+"　:　"+b+" "+names[1];
+  const seen=new Set();$("missList").innerHTML=G.miss.filter(m=>!seen.has(m.q)&&seen.add(m.q)).map(m=>"<div><b>"+m.tag+"</b>　"+m.q.replace(/\n/g," ")+"<br>→ "+m.ans+"　<span style='color:var(--soft)'>"+m.note+"</span></div>").join("")||"<div>全部答對，太強了！🎉</div>";
+  if(queue){ // 擂台：贏的留下
+    const champIdx=w<0?0:w, loser=names[1-champIdx];
+    const champName=names[champIdx]; if(w<0)streak=streak; else streak=(champIdx===0?streak:0)+1;
+    queue.push(loser);G.next=[champName,queue.shift()];
+    $("again").textContent="下一場："+G.next[0]+" vs "+G.next[1];names=G.next;
+  }else $("again").textContent="再來一場";
+  for(let i=0;i<40;i++){const c=document.createElement("div");c.className="conf";c.textContent=["🎉","⭐","✨","🤖","💖"][i%5];c.style.left=Math.random()*100+"vw";c.style.animationDelay=Math.random()*1.5+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}
+  show("res");
+}
+function nextArena(){startMatch()}
+</script>
+</body>
+</html>
