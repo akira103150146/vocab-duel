@@ -5,5 +5,61 @@
   "desc": "機器人與感情・must／be required to／don't have to",
   "date": "2026-12",
   "file": "robots.json"
+ },
+ {
+  "id": "w2-there",
+  "title": "第一版 W2 There is／There are",
+  "desc": "有什麼、有幾個・Is there／Are there・some／any",
+  "date": "2026-12",
+  "file": "w2-there.json"
+ },
+ {
+  "id": "w3-present",
+  "title": "第一版 W3 簡單現在式",
+  "desc": "三單 -s・don't／doesn't・Do／Does 問句・頻率副詞",
+  "date": "2026-12",
+  "file": "w3-present.json"
+ },
+ {
+  "id": "w4-past",
+  "title": "第一版 W4 簡單過去式",
+  "desc": "規則與不規則・was／were・didn't・Did 問句",
+  "date": "2026-12",
+  "file": "w4-past.json"
+ },
+ {
+  "id": "w5-progressive",
+  "title": "第一版 W5 現在進行式",
+  "desc": "am／is／are＋V-ing・和簡單現在式比較",
+  "date": "2026-12",
+  "file": "w5-progressive.json"
+ },
+ {
+  "id": "w2-dual",
+  "title": "W2（段考雙軌版）祈使句、can、Let's、時間介系詞",
+  "desc": "Please／Don't／Let's／can・at／on／in・單字與片語",
+  "date": "2026-12",
+  "file": "w2-dual.json"
+ },
+ {
+  "id": "w3-dual",
+  "title": "W3（段考雙軌版）疑問詞與 There is／are",
+  "desc": "What／Where／Who／When／How much／How many・There is／are",
+  "date": "2026-12",
+  "file": "w3-dual.json"
+ },
+ {
+  "id": "w4-dual",
+  "title": "W4（段考雙軌版）簡單現在式與頻率副詞",
+  "desc": "三單 -s・don't／doesn't・Do／Does 問句・頻率副詞",
+  "date": "2026-12",
+  "file": "w4-dual.json"
+ },
+ {
+  "id": "w5-dual",
+  "title": "W5（段考雙軌版）現在進行式、受格代名詞與連接詞",
+  "desc": "am／is／are＋V-ing・me／him／them・and／or／but／so",
+  "date": "2026-12",
+  "file": "w5-dual.json"
  }
 ]

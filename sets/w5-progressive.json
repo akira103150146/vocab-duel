@@ -1,0 +1,232 @@
+{
+ "title": "第一版 W5 現在進行式",
+ "subtitle": "單字＋句型",
+ "words": [],
+ "cloze": [
+  {
+   "q": "Look! It ___ now.",
+   "ans": "is raining",
+   "wrong": [
+    "rain",
+    "rained",
+    "will rain"
+   ],
+   "note": "Look! now → 進行式。"
+  },
+  {
+   "q": "What are you doing? — I ___ my homework.",
+   "ans": "am doing",
+   "wrong": [
+    "do",
+    "did",
+    "will do"
+   ],
+   "note": "回答 What are you doing? 用進行式。"
+  },
+  {
+   "q": "She ___ a blue jacket now.",
+   "ans": "is wearing",
+   "wrong": [
+    "wears",
+    "wear",
+    "wore"
+   ],
+   "note": "now → 進行式。"
+  },
+  {
+   "q": "I ___ some noodles. They look great.",
+   "ans": "want",
+   "wrong": [
+    "am wanting",
+    "wanting",
+    "is want"
+   ],
+   "note": "want 是狀態動詞，用簡單現在式。"
+  },
+  {
+   "q": "___ they waiting for the bus?",
+   "ans": "Are",
+   "wrong": [
+    "Do",
+    "Does",
+    "Is"
+   ],
+   "note": "they 配 Are。"
+  },
+  {
+   "q": "Look! The boy ___ the bus.",
+   "ans": "is running",
+   "wrong": [
+    "run",
+    "runs",
+    "ran"
+   ],
+   "note": "Look! → 進行式（run 雙寫 n）。"
+  },
+  {
+   "q": "What ___ you doing?",
+   "ans": "are",
+   "wrong": [
+    "do",
+    "is",
+    "does"
+   ],
+   "note": "you 配 are。"
+  },
+  {
+   "q": "She ___ wearing a hat. She doesn't like it.",
+   "ans": "isn't",
+   "wrong": [
+    "doesn't",
+    "aren't",
+    "don't"
+   ],
+   "note": "進行式否定 isn't。"
+  },
+  {
+   "q": "I ___ some water. I'm thirsty.",
+   "ans": "want",
+   "wrong": [
+    "am wanting",
+    "wanting",
+    "wants"
+   ],
+   "note": "want 不用進行式。"
+  },
+  {
+   "q": "Listen! Someone ___ in the next room.",
+   "ans": "is singing",
+   "wrong": [
+    "sing",
+    "sings",
+    "sang"
+   ],
+   "note": "Listen! → 進行式。"
+  },
+  {
+   "q": "___ it raining now? — No, it isn't.",
+   "ans": "Is",
+   "wrong": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "note": "it 配 Is。"
+  },
+  {
+   "q": "My mother ___ dinner every day.",
+   "ans": "cooks",
+   "wrong": [
+    "is cooking",
+    "cook",
+    "cooking"
+   ],
+   "note": "every day → 簡單現在式。"
+  },
+  {
+   "q": "They ___ running. They are walking.",
+   "ans": "aren't",
+   "wrong": [
+    "isn't",
+    "don't",
+    "doesn't"
+   ],
+   "note": "they 配 aren't。"
+  },
+  {
+   "q": "What is she ___ now?",
+   "ans": "doing",
+   "wrong": [
+    "do",
+    "does",
+    "did"
+   ],
+   "note": "is＋V-ing。"
+  },
+  {
+   "q": "We ___ to the night market yesterday.",
+   "ans": "went",
+   "wrong": [
+    "go",
+    "going",
+    "goes"
+   ],
+   "note": "yesterday → 過去式。"
+  },
+  {
+   "q": "She ___ nervous last night.",
+   "ans": "was",
+   "wrong": [
+    "were",
+    "is",
+    "did"
+   ],
+   "note": "she 配 was。"
+  },
+  {
+   "q": "___ you eat breakfast this morning?",
+   "ans": "Did",
+   "wrong": [
+    "Do",
+    "Are",
+    "Does"
+   ],
+   "note": "this morning（已過）→ Did。"
+  },
+  {
+   "q": "He didn't ___ the answer.",
+   "ans": "know",
+   "wrong": [
+    "knew",
+    "knows",
+    "knowing"
+   ],
+   "note": "didn't 後面用原形。"
+  },
+  {
+   "q": "Mina ___ many photos last night.",
+   "ans": "took",
+   "wrong": [
+    "take",
+    "takes",
+    "taking"
+   ],
+   "note": "last night → took。"
+  },
+  {
+   "q": "There ___ some old photos on the wall.",
+   "ans": "were",
+   "wrong": [
+    "was",
+    "is",
+    "are"
+   ],
+   "note": "photos 複數、過去 → were。"
+  }
+ ],
+ "form": [
+  {
+   "q": "I am ___ for you at the station.",
+   "ans": "waiting",
+   "wrong": [
+    "wait",
+    "waits",
+    "waited"
+   ],
+   "note": "am＋V-ing。"
+  }
+ ],
+ "poly": [],
+ "modal": [
+  {
+   "q": "Don't call him now. He ___ a shower.",
+   "ans": "is taking",
+   "wrong": [
+    "takes",
+    "take",
+    "took"
+   ],
+   "note": "now → 進行式。"
+  }
+ ]
+}

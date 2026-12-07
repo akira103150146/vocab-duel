@@ -1,0 +1,544 @@
+{
+ "title": "W3（段考雙軌版）疑問詞與 There is／are",
+ "subtitle": "單字＋句型",
+ "words": [
+  {
+   "w": "what",
+   "pos": "n",
+   "zh": "什麼",
+   "def": "a word used to ask about a thing"
+  },
+  {
+   "w": "where",
+   "pos": "adv",
+   "zh": "哪裡",
+   "def": "a word used to ask about a place"
+  },
+  {
+   "w": "who",
+   "pos": "n",
+   "zh": "誰",
+   "def": "a word used to ask about a person"
+  },
+  {
+   "w": "whose",
+   "pos": "n",
+   "zh": "誰的",
+   "def": "a word used to ask who owns something"
+  },
+  {
+   "w": "when",
+   "pos": "adv",
+   "zh": "什麼時候",
+   "def": "a word used to ask about a time"
+  },
+  {
+   "w": "why",
+   "pos": "adv",
+   "zh": "為什麼",
+   "def": "a word used to ask for a reason"
+  },
+  {
+   "w": "how",
+   "pos": "adv",
+   "zh": "如何",
+   "def": "a word used to ask about the way to do something"
+  },
+  {
+   "w": "which",
+   "pos": "n",
+   "zh": "哪一個",
+   "def": "a word used to ask about one choice from a group"
+  },
+  {
+   "w": "dollar",
+   "pos": "n",
+   "zh": "元（錢）",
+   "def": "a unit of money in many countries"
+  },
+  {
+   "w": "cost",
+   "pos": "v",
+   "zh": "花費、價錢",
+   "def": "to have a price of"
+  },
+  {
+   "w": "cheap",
+   "pos": "adj",
+   "zh": "便宜的",
+   "def": "not costing much money"
+  },
+  {
+   "w": "expensive",
+   "pos": "adj",
+   "zh": "貴的",
+   "def": "costing a lot of money"
+  },
+  {
+   "w": "much",
+   "pos": "adj",
+   "zh": "許多（不可數）",
+   "def": "a large amount of something you cannot count"
+  },
+  {
+   "w": "many",
+   "pos": "adj",
+   "zh": "許多（可數）",
+   "def": "a large number of things you can count"
+  },
+  {
+   "w": "enough",
+   "pos": "adj",
+   "zh": "足夠的",
+   "def": "as much as you need"
+  },
+  {
+   "w": "free",
+   "pos": "adj",
+   "zh": "免費的、自由的",
+   "def": "costing no money"
+  },
+  {
+   "w": "kitchen",
+   "pos": "n",
+   "zh": "廚房",
+   "def": "a room where people cook food"
+  },
+  {
+   "w": "room",
+   "pos": "n",
+   "zh": "房間",
+   "def": "a part of a house with walls and a door"
+  },
+  {
+   "w": "window",
+   "pos": "n",
+   "zh": "窗戶",
+   "def": "a glass part of a wall that lets light in"
+  },
+  {
+   "w": "door",
+   "pos": "n",
+   "zh": "門",
+   "def": "something you open to go into a room"
+  },
+  {
+   "w": "wall",
+   "pos": "n",
+   "zh": "牆",
+   "def": "one of the sides of a room"
+  },
+  {
+   "w": "floor",
+   "pos": "n",
+   "zh": "地板",
+   "def": "the flat surface you walk on inside a room"
+  },
+  {
+   "w": "table",
+   "pos": "n",
+   "zh": "桌子",
+   "def": "a piece of furniture with a flat top and legs"
+  },
+  {
+   "w": "chair",
+   "pos": "n",
+   "zh": "椅子",
+   "def": "a seat for one person"
+  },
+  {
+   "w": "lamp",
+   "pos": "n",
+   "zh": "檯燈",
+   "def": "a light you can put on a table"
+  },
+  {
+   "w": "shelf",
+   "pos": "n",
+   "zh": "架子",
+   "def": "a flat board on a wall for putting things on"
+  },
+  {
+   "w": "drawer",
+   "pos": "n",
+   "zh": "抽屜",
+   "def": "a box in a table that you can pull out"
+  },
+  {
+   "w": "bottle",
+   "pos": "n",
+   "zh": "瓶子",
+   "def": "a tall container for water or milk"
+  },
+  {
+   "w": "next to",
+   "pos": "phr",
+   "zh": "在…旁邊",
+   "def": "very close to the side of something"
+  },
+  {
+   "w": "in front of",
+   "pos": "phr",
+   "zh": "在…前面",
+   "def": "at the face side of something"
+  },
+  {
+   "w": "between … and …",
+   "pos": "phr",
+   "zh": "在…和…之間",
+   "def": "in the middle of two things"
+  },
+  {
+   "w": "a lot of",
+   "pos": "phr",
+   "zh": "很多",
+   "def": "a large number or amount of"
+  },
+  {
+   "w": "how much",
+   "pos": "phr",
+   "zh": "多少（錢、不可數）",
+   "def": "a question about price or an amount you cannot count"
+  },
+  {
+   "w": "how many",
+   "pos": "phr",
+   "zh": "多少（可數）",
+   "def": "a question about a number of things"
+  },
+  {
+   "w": "near the door",
+   "pos": "phr",
+   "zh": "靠近門",
+   "def": "close to where you go in or out"
+  },
+  {
+   "w": "on the floor",
+   "pos": "phr",
+   "zh": "在地板上",
+   "def": "touching the ground of a room"
+  },
+  {
+   "w": "in the box",
+   "pos": "phr",
+   "zh": "在盒子裡",
+   "def": "inside a container"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "___ is your birthday? — It's on May 5th.",
+   "ans": "When",
+   "wrong": [
+    "Where",
+    "Who",
+    "Why"
+   ],
+   "note": "回答日期 → When。"
+  },
+  {
+   "q": "___ bag is this? — It's Mina's.",
+   "ans": "Whose",
+   "wrong": [
+    "Who",
+    "What",
+    "Where"
+   ],
+   "note": "問「誰的」→ Whose。"
+  },
+  {
+   "q": "___ do you go to school? — By bus.",
+   "ans": "How",
+   "wrong": [
+    "Why",
+    "Who",
+    "Whose"
+   ],
+   "note": "問方式 → How。"
+  },
+  {
+   "q": "___ is the lamp? — It's on the wall.",
+   "ans": "Where",
+   "wrong": [
+    "When",
+    "Who",
+    "How old"
+   ],
+   "note": "問地點 → Where。"
+  },
+  {
+   "q": "There ___ a lot of water in the bottle.",
+   "ans": "is",
+   "wrong": [
+    "are",
+    "be",
+    "have"
+   ],
+   "note": "water 不可數，用 is。"
+  },
+  {
+   "q": "Is there ___ milk in the fridge? — No, there isn't.",
+   "ans": "any",
+   "wrong": [
+    "some",
+    "a",
+    "many"
+   ],
+   "note": "疑問、否定用 any。"
+  },
+  {
+   "q": "___ is your English teacher? — Mr. Lin.",
+   "ans": "Who",
+   "wrong": [
+    "What",
+    "Where",
+    "Why"
+   ],
+   "note": "問人 → Who。"
+  },
+  {
+   "q": "There ___ two lamps in the room.",
+   "ans": "are",
+   "wrong": [
+    "is",
+    "am",
+    "be"
+   ],
+   "note": "複數用 are。"
+  },
+  {
+   "q": "___ is the concert? — At 7:30.",
+   "ans": "What time",
+   "wrong": [
+    "What day",
+    "How much",
+    "How old"
+   ],
+   "note": "回答時刻 → What time。"
+  },
+  {
+   "q": "There aren't ___ chairs in the kitchen.",
+   "ans": "any",
+   "wrong": [
+    "some",
+    "a",
+    "an"
+   ],
+   "note": "否定句用 any。"
+  },
+  {
+   "q": "___ is your favorite color? — Blue.",
+   "ans": "What",
+   "wrong": [
+    "Who",
+    "Where",
+    "Why"
+   ],
+   "note": "問事物 → What。"
+  },
+  {
+   "q": "___ are you late? — Because the bus is late.",
+   "ans": "Why",
+   "wrong": [
+    "How",
+    "Who",
+    "Whose"
+   ],
+   "note": "回答 Because → Why。"
+  },
+  {
+   "q": "___ jacket is this? — It's Ken's.",
+   "ans": "Whose",
+   "wrong": [
+    "Who",
+    "What",
+    "Where"
+   ],
+   "note": "問「誰的」→ Whose。"
+  },
+  {
+   "q": "___ old is your brother? — He is 17.",
+   "ans": "How",
+   "wrong": [
+    "What",
+    "When",
+    "Where"
+   ],
+   "note": "問年齡 → How old。"
+  },
+  {
+   "q": "___ is the post office? — It's next to the bank.",
+   "ans": "Where",
+   "wrong": [
+    "When",
+    "Who",
+    "How"
+   ],
+   "note": "問地點 → Where。"
+  },
+  {
+   "q": "___ is the movie? — Two hours.",
+   "ans": "How long",
+   "wrong": [
+    "How much",
+    "How old",
+    "How many"
+   ],
+   "note": "問時間長度 → How long。"
+  },
+  {
+   "q": "How ___ water is there in the bottle?",
+   "ans": "much",
+   "wrong": [
+    "many",
+    "long",
+    "old"
+   ],
+   "note": "water 不可數 → much。"
+  },
+  {
+   "q": "How ___ chairs are there in the room?",
+   "ans": "many",
+   "wrong": [
+    "much",
+    "long",
+    "old"
+   ],
+   "note": "chairs 可數 → many。"
+  },
+  {
+   "q": "There ___ three bottles on the shelf.",
+   "ans": "are",
+   "wrong": [
+    "is",
+    "be",
+    "has"
+   ],
+   "note": "複數用 are。"
+  },
+  {
+   "q": "___ there a lamp in your room?",
+   "ans": "Is",
+   "wrong": [
+    "Are",
+    "Do",
+    "Does"
+   ],
+   "note": "單數 → Is there。"
+  },
+  {
+   "q": "There aren't ___ windows in the room.",
+   "ans": "any",
+   "wrong": [
+    "some",
+    "a",
+    "an"
+   ],
+   "note": "否定句用 any。"
+  },
+  {
+   "q": "Is there a drawer under the table? — Yes, ___.",
+   "ans": "there is",
+   "wrong": [
+    "there are",
+    "it is",
+    "there isn't"
+   ],
+   "note": "簡答：Yes, there is."
+  },
+  {
+   "q": "The lamp is ___ the wall.",
+   "ans": "on",
+   "wrong": [
+    "at",
+    "from",
+    "to"
+   ],
+   "note": "在牆上 → on the wall。"
+  },
+  {
+   "q": "___ is the girl next to Leo? — She is Amy.",
+   "ans": "Who",
+   "wrong": [
+    "Whose",
+    "What",
+    "Where"
+   ],
+   "note": "問人 → Who。"
+  },
+  {
+   "q": "___ do you live? — I live near the station.",
+   "ans": "Where",
+   "wrong": [
+    "Why",
+    "When",
+    "Who"
+   ],
+   "note": "問地點 → Where。"
+  },
+  {
+   "q": "The stall opens ___ 6 p.m.",
+   "ans": "at",
+   "wrong": [
+    "on",
+    "in",
+    "from"
+   ],
+   "note": "at＋時刻。"
+  },
+  {
+   "q": "We have English class ___ Friday.",
+   "ans": "on",
+   "wrong": [
+    "in",
+    "at",
+    "from"
+   ],
+   "note": "on＋星期。"
+  }
+ ],
+ "form": [],
+ "poly": [],
+ "modal": [
+  {
+   "q": "Please ___ quiet in the library.",
+   "ans": "be",
+   "wrong": [
+    "is",
+    "are",
+    "being"
+   ],
+   "note": "祈使句 be 動詞用 be。"
+  },
+  {
+   "q": "Don't ___ the box!",
+   "ans": "touch",
+   "wrong": [
+    "touching",
+    "touches",
+    "to touch"
+   ],
+   "note": "Don't＋原形。"
+  },
+  {
+   "q": "Let's ___ a photo.",
+   "ans": "take",
+   "wrong": [
+    "takes",
+    "taking",
+    "to take"
+   ],
+   "note": "Let's＋原形。"
+  },
+  {
+   "q": "___ you swim? — No, I can't.",
+   "ans": "Can",
+   "wrong": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "note": "回答 can't → 問 Can。"
+  }
+ ]
+}

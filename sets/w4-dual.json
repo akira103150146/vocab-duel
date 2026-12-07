@@ -1,0 +1,544 @@
+{
+ "title": "W4（段考雙軌版）簡單現在式與頻率副詞",
+ "subtitle": "單字＋句型",
+ "words": [
+  {
+   "w": "always",
+   "pos": "adv",
+   "zh": "總是",
+   "def": "every time"
+  },
+  {
+   "w": "usually",
+   "pos": "adv",
+   "zh": "通常",
+   "def": "most of the time"
+  },
+  {
+   "w": "often",
+   "pos": "adv",
+   "zh": "經常",
+   "def": "many times"
+  },
+  {
+   "w": "sometimes",
+   "pos": "adv",
+   "zh": "有時候",
+   "def": "not always, but at some times"
+  },
+  {
+   "w": "never",
+   "pos": "adv",
+   "zh": "從不",
+   "def": "not at any time"
+  },
+  {
+   "w": "every",
+   "pos": "adj",
+   "zh": "每一個",
+   "def": "each one of a group"
+  },
+  {
+   "w": "early",
+   "pos": "adj",
+   "zh": "早的",
+   "def": "before the usual time"
+  },
+  {
+   "w": "late",
+   "pos": "adj",
+   "zh": "晚的、遲到",
+   "def": "after the right or usual time"
+  },
+  {
+   "w": "breakfast",
+   "pos": "n",
+   "zh": "早餐",
+   "def": "the first meal of the day"
+  },
+  {
+   "w": "lunch",
+   "pos": "n",
+   "zh": "午餐",
+   "def": "the meal you eat in the middle of the day"
+  },
+  {
+   "w": "dinner",
+   "pos": "n",
+   "zh": "晚餐",
+   "def": "the main meal in the evening"
+  },
+  {
+   "w": "homework",
+   "pos": "n",
+   "zh": "作業",
+   "def": "school work you do at home"
+  },
+  {
+   "w": "shower",
+   "pos": "n",
+   "zh": "淋浴",
+   "def": "a way to wash your body under running water"
+  },
+  {
+   "w": "sleep",
+   "pos": "v",
+   "zh": "睡覺",
+   "def": "to rest with your eyes closed at night"
+  },
+  {
+   "w": "brush",
+   "pos": "v",
+   "zh": "刷",
+   "def": "to clean something with a brush"
+  },
+  {
+   "w": "clean",
+   "pos": "v",
+   "zh": "打掃、乾淨的",
+   "def": "to make a place or thing not dirty"
+  },
+  {
+   "w": "job",
+   "pos": "n",
+   "zh": "工作",
+   "def": "the work a person does to get money"
+  },
+  {
+   "w": "work",
+   "pos": "v",
+   "zh": "工作、上班",
+   "def": "to do a job"
+  },
+  {
+   "w": "boss",
+   "pos": "n",
+   "zh": "老闆",
+   "def": "the person who tells workers what to do"
+  },
+  {
+   "w": "customer",
+   "pos": "n",
+   "zh": "顧客",
+   "def": "a person who buys things in a shop"
+  },
+  {
+   "w": "cook",
+   "pos": "v",
+   "zh": "煮、廚師",
+   "def": "to make food hot and ready to eat"
+  },
+  {
+   "w": "open",
+   "pos": "v",
+   "zh": "開、營業",
+   "def": "to let customers come in to a shop"
+  },
+  {
+   "w": "close",
+   "pos": "v",
+   "zh": "關、打烊",
+   "def": "to stop being open for the day"
+  },
+  {
+   "w": "start",
+   "pos": "v",
+   "zh": "開始",
+   "def": "to begin to do something"
+  },
+  {
+   "w": "finish",
+   "pos": "v",
+   "zh": "完成",
+   "def": "to come to the end of something"
+  },
+  {
+   "w": "pay",
+   "pos": "v",
+   "zh": "付錢",
+   "def": "to give money for something"
+  },
+  {
+   "w": "buy",
+   "pos": "v",
+   "zh": "買",
+   "def": "to get something by paying money"
+  },
+  {
+   "w": "sell",
+   "pos": "v",
+   "zh": "賣",
+   "def": "to give something and get money"
+  },
+  {
+   "w": "get up",
+   "pos": "phr",
+   "zh": "起床",
+   "def": "to leave your bed"
+  },
+  {
+   "w": "go to bed",
+   "pos": "phr",
+   "zh": "上床睡覺",
+   "def": "to lie down to sleep"
+  },
+  {
+   "w": "take a bus",
+   "pos": "phr",
+   "zh": "搭公車",
+   "def": "to travel by bus"
+  },
+  {
+   "w": "have breakfast",
+   "pos": "phr",
+   "zh": "吃早餐",
+   "def": "to eat the first meal of the day"
+  },
+  {
+   "w": "do homework",
+   "pos": "phr",
+   "zh": "寫作業",
+   "def": "to finish school work at home"
+  },
+  {
+   "w": "go to work",
+   "pos": "phr",
+   "zh": "去上班",
+   "def": "to travel to your job"
+  },
+  {
+   "w": "after school",
+   "pos": "phr",
+   "zh": "放學後",
+   "def": "when classes are over"
+  },
+  {
+   "w": "every day",
+   "pos": "phr",
+   "zh": "每天",
+   "def": "on each day"
+  },
+  {
+   "w": "how often",
+   "pos": "phr",
+   "zh": "多常",
+   "def": "a question about how many times"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "My uncle ___ in a night market.",
+   "ans": "works",
+   "wrong": [
+    "work",
+    "working",
+    "is work"
+   ],
+   "note": "三單加 s。"
+  },
+  {
+   "q": "Mina ___ like spicy food.",
+   "ans": "doesn't",
+   "wrong": [
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "note": "三單否定 doesn't。"
+  },
+  {
+   "q": "___ your sister take the bus to school?",
+   "ans": "Does",
+   "wrong": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "note": "三單疑問 Does。"
+  },
+  {
+   "q": "Ken and Leo ___ eat breakfast at home.",
+   "ans": "don't",
+   "wrong": [
+    "doesn't",
+    "aren't",
+    "isn't"
+   ],
+   "note": "兩個人用 don't。"
+  },
+  {
+   "q": "She ___ goes to bed before ten. She does it every night.",
+   "ans": "always",
+   "wrong": [
+    "never",
+    "sometimes",
+    "rarely"
+   ],
+   "note": "every night → always。"
+  },
+  {
+   "q": "We ___ study on Sunday. It's our rest day.",
+   "ans": "don't",
+   "wrong": [
+    "doesn't",
+    "aren't",
+    "isn't"
+   ],
+   "note": "we 配 don't。"
+  },
+  {
+   "q": "My sister ___ to school by MRT.",
+   "ans": "goes",
+   "wrong": [
+    "go",
+    "going",
+    "is go"
+   ],
+   "note": "三單加 es。"
+  },
+  {
+   "q": "He ___ like coffee.",
+   "ans": "doesn't",
+   "wrong": [
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "note": "三單否定 doesn't。"
+  },
+  {
+   "q": "___ your father work on Sundays?",
+   "ans": "Does",
+   "wrong": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "note": "三單疑問 Does。"
+  },
+  {
+   "q": "We ___ eat breakfast at the stall.",
+   "ans": "don't",
+   "wrong": [
+    "doesn't",
+    "aren't",
+    "isn't"
+   ],
+   "note": "we 配 don't。"
+  },
+  {
+   "q": "My father ___ at a bank.",
+   "ans": "works",
+   "wrong": [
+    "work",
+    "working",
+    "is work"
+   ],
+   "note": "三單加 s。"
+  },
+  {
+   "q": "Do you have a part-time job? — Yes, I ___.",
+   "ans": "do",
+   "wrong": [
+    "does",
+    "am",
+    "can"
+   ],
+   "note": "簡答 Yes, I do."
+  },
+  {
+   "q": "The shop never ___ on Mondays.",
+   "ans": "opens",
+   "wrong": [
+    "open",
+    "is open",
+    "opening"
+   ],
+   "note": "never 後面第三人稱單數用 opens。"
+  },
+  {
+   "q": "___ your boss pay you every week?",
+   "ans": "Does",
+   "wrong": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "note": "三單疑問 Does。"
+  },
+  {
+   "q": "She ___ her homework before dinner.",
+   "ans": "does",
+   "wrong": [
+    "do",
+    "doing",
+    "is do"
+   ],
+   "note": "三單 does。"
+  },
+  {
+   "q": "We usually ___ lunch at noon.",
+   "ans": "have",
+   "wrong": [
+    "has",
+    "having",
+    "are have"
+   ],
+   "note": "we 配 have。"
+  },
+  {
+   "q": "He is ___ late. He always comes early.",
+   "ans": "never",
+   "wrong": [
+    "always",
+    "usually",
+    "often"
+   ],
+   "note": "always comes early → never late。"
+  },
+  {
+   "q": "___ do you get up? — At six thirty.",
+   "ans": "What time",
+   "wrong": [
+    "What day",
+    "How much",
+    "How old"
+   ],
+   "note": "回答時刻 → What time。"
+  },
+  {
+   "q": "How ___ do you play games? — Every day.",
+   "ans": "often",
+   "wrong": [
+    "much",
+    "long",
+    "many"
+   ],
+   "note": "問頻率用 How often。"
+  },
+  {
+   "q": "Mina ___ her friends after school.",
+   "ans": "meets",
+   "wrong": [
+    "meet",
+    "meeting",
+    "is meet"
+   ],
+   "note": "三單加 s。"
+  },
+  {
+   "q": "My parents ___ work on Sundays.",
+   "ans": "don't",
+   "wrong": [
+    "doesn't",
+    "aren't",
+    "isn't"
+   ],
+   "note": "複數主詞用 don't。"
+  },
+  {
+   "q": "Leo ___ breakfast at home. He eats at school.",
+   "ans": "doesn't have",
+   "wrong": [
+    "don't have",
+    "hasn't",
+    "isn't have"
+   ],
+   "note": "三單否定 doesn't＋原形。"
+  },
+  {
+   "q": "___ she always late for class?",
+   "ans": "Is",
+   "wrong": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "note": "late 是形容詞，用 be 動詞 Is。"
+  },
+  {
+   "q": "I go to school ___ bus.",
+   "ans": "by",
+   "wrong": [
+    "in",
+    "on",
+    "at"
+   ],
+   "note": "搭乘交通工具 by bus。"
+  },
+  {
+   "q": "___ is your English teacher? — Mr. Lin.",
+   "ans": "Who",
+   "wrong": [
+    "What",
+    "Where",
+    "Whose"
+   ],
+   "note": "問人用 Who。"
+  },
+  {
+   "q": "___ bag is this? — It's Mina's.",
+   "ans": "Whose",
+   "wrong": [
+    "Who",
+    "What",
+    "Where"
+   ],
+   "note": "問誰的用 Whose。"
+  },
+  {
+   "q": "___ people are there in your class? — Thirty.",
+   "ans": "How many",
+   "wrong": [
+    "How much",
+    "How old",
+    "How long"
+   ],
+   "note": "people 可數，用 How many。"
+  },
+  {
+   "q": "Is there a bank near here? — No, there ___.",
+   "ans": "isn't",
+   "wrong": [
+    "aren't",
+    "don't",
+    "not"
+   ],
+   "note": "簡答：No, there isn't."
+  },
+  {
+   "q": "There ___ some juice in the fridge.",
+   "ans": "is",
+   "wrong": [
+    "are",
+    "be",
+    "am"
+   ],
+   "note": "juice 不可數，用 is。"
+  },
+  {
+   "q": "___ is the concert? — On Saturday night.",
+   "ans": "What day",
+   "wrong": [
+    "How long",
+    "How old",
+    "How many"
+   ],
+   "note": "回答星期 → What day。"
+  }
+ ],
+ "form": [],
+ "poly": [],
+ "modal": [
+  {
+   "q": "Please ___ quiet in the library.",
+   "ans": "be",
+   "wrong": [
+    "is",
+    "are",
+    "being"
+   ],
+   "note": "祈使句 be 動詞用 be（舊課回收）。"
+  }
+ ]
+}

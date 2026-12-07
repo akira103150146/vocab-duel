@@ -1,0 +1,545 @@
+{
+ "title": "W5（段考雙軌版）現在進行式、受格代名詞與連接詞",
+ "subtitle": "單字＋句型",
+ "words": [
+  {
+   "w": "weather",
+   "pos": "n",
+   "zh": "天氣",
+   "def": "how hot, cold, wet or windy it is outside"
+  },
+  {
+   "w": "rain",
+   "pos": "n",
+   "zh": "下雨、雨",
+   "def": "water that falls from the sky"
+  },
+  {
+   "w": "wind",
+   "pos": "n",
+   "zh": "風",
+   "def": "air that moves outside"
+  },
+  {
+   "w": "cloudy",
+   "pos": "adj",
+   "zh": "多雲的",
+   "def": "full of clouds, with no sun"
+  },
+  {
+   "w": "wet",
+   "pos": "adj",
+   "zh": "濕的",
+   "def": "covered with water"
+  },
+  {
+   "w": "umbrella",
+   "pos": "n",
+   "zh": "雨傘",
+   "def": "something you hold over your head when it rains"
+  },
+  {
+   "w": "crowd",
+   "pos": "n",
+   "zh": "人群",
+   "def": "a large group of people in one place"
+  },
+  {
+   "w": "carry",
+   "pos": "v",
+   "zh": "攜帶、搬",
+   "def": "to hold something and take it somewhere"
+  },
+  {
+   "w": "hold",
+   "pos": "v",
+   "zh": "握、拿",
+   "def": "to keep something in your hand"
+  },
+  {
+   "w": "wear",
+   "pos": "v",
+   "zh": "穿、戴",
+   "def": "to have clothes or a hat on your body"
+  },
+  {
+   "w": "bring",
+   "pos": "v",
+   "zh": "帶來",
+   "def": "to take something with you to a place"
+  },
+  {
+   "w": "hurry",
+   "pos": "v",
+   "zh": "趕快",
+   "def": "to move or act fast because you have little time"
+  },
+  {
+   "w": "smile",
+   "pos": "v",
+   "zh": "微笑",
+   "def": "to look happy by turning up your mouth"
+  },
+  {
+   "w": "walk",
+   "pos": "v",
+   "zh": "走",
+   "def": "to move on foot"
+  },
+  {
+   "w": "run",
+   "pos": "v",
+   "zh": "跑",
+   "def": "to move on foot very fast"
+  },
+  {
+   "w": "ride",
+   "pos": "v",
+   "zh": "騎、搭乘",
+   "def": "to sit on a bike or a horse and go"
+  },
+  {
+   "w": "drive",
+   "pos": "v",
+   "zh": "開車",
+   "def": "to control a car"
+  },
+  {
+   "w": "sit",
+   "pos": "v",
+   "zh": "坐",
+   "def": "to rest on a chair"
+  },
+  {
+   "w": "stand",
+   "pos": "v",
+   "zh": "站",
+   "def": "to be on your feet"
+  },
+  {
+   "w": "sleep",
+   "pos": "v",
+   "zh": "睡",
+   "def": "to rest with your eyes closed at night"
+  },
+  {
+   "w": "dance",
+   "pos": "v",
+   "zh": "跳舞",
+   "def": "to move your body to music"
+  },
+  {
+   "w": "sing",
+   "pos": "v",
+   "zh": "唱歌",
+   "def": "to make music with your voice"
+  },
+  {
+   "w": "cook",
+   "pos": "v",
+   "zh": "煮",
+   "def": "to make food hot and ready to eat"
+  },
+  {
+   "w": "laugh",
+   "pos": "v",
+   "zh": "笑",
+   "def": "to make a happy sound when something is funny"
+  },
+  {
+   "w": "cry",
+   "pos": "v",
+   "zh": "哭",
+   "def": "to have tears come from your eyes"
+  },
+  {
+   "w": "listen",
+   "pos": "v",
+   "zh": "聽",
+   "def": "to pay attention to a sound"
+  },
+  {
+   "w": "watch",
+   "pos": "v",
+   "zh": "看、手錶",
+   "def": "to look at something for a time"
+  },
+  {
+   "w": "drink",
+   "pos": "v",
+   "zh": "喝",
+   "def": "to take water or tea into your mouth"
+  },
+  {
+   "w": "look for",
+   "pos": "phr",
+   "zh": "尋找",
+   "def": "to try to find something"
+  },
+  {
+   "w": "wait for",
+   "pos": "phr",
+   "zh": "等待",
+   "def": "to stay until someone or something comes"
+  },
+  {
+   "w": "get on",
+   "pos": "phr",
+   "zh": "上（車）",
+   "def": "to go onto a bus or a train"
+  },
+  {
+   "w": "get off",
+   "pos": "phr",
+   "zh": "下（車）",
+   "def": "to leave a bus or a train"
+  },
+  {
+   "w": "hurry up",
+   "pos": "phr",
+   "zh": "快一點",
+   "def": "to go faster because you are late"
+  },
+  {
+   "w": "look out",
+   "pos": "phr",
+   "zh": "小心",
+   "def": "a warning to be careful"
+  },
+  {
+   "w": "come in",
+   "pos": "phr",
+   "zh": "進來",
+   "def": "to enter a room or a house"
+  },
+  {
+   "w": "sit down",
+   "pos": "phr",
+   "zh": "坐下",
+   "def": "to move from standing to sitting"
+  },
+  {
+   "w": "stand up",
+   "pos": "phr",
+   "zh": "站起來",
+   "def": "to move from sitting to standing"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "Look! It ___ now.",
+   "ans": "is raining",
+   "wrong": [
+    "rain",
+    "rained",
+    "will rain"
+   ],
+   "note": "Look! now → 現在進行式。"
+  },
+  {
+   "q": "What are you doing? — I ___ my homework.",
+   "ans": "am doing",
+   "wrong": [
+    "do",
+    "did",
+    "will do"
+   ],
+   "note": "回答 What are you doing? 用進行式。"
+  },
+  {
+   "q": "She ___ a blue jacket now.",
+   "ans": "is wearing",
+   "wrong": [
+    "wears",
+    "wear",
+    "wore"
+   ],
+   "note": "now → 進行式。"
+  },
+  {
+   "q": "I ___ some noodles. They look great.",
+   "ans": "want",
+   "wrong": [
+    "am wanting",
+    "wanting",
+    "is want"
+   ],
+   "note": "want 是狀態動詞，用簡單現在式。"
+  },
+  {
+   "q": "Wait for ___! We are coming.",
+   "ans": "us",
+   "wrong": [
+    "we",
+    "our",
+    "they"
+   ],
+   "note": "介系詞 for 後面用受格 us。"
+  },
+  {
+   "q": "It is raining, ___ I am taking an umbrella.",
+   "ans": "so",
+   "wrong": [
+    "because",
+    "but",
+    "or"
+   ],
+   "note": "結果用 so。"
+  },
+  {
+   "q": "Look! The boy ___ the bus.",
+   "ans": "is running",
+   "wrong": [
+    "run",
+    "runs",
+    "ran"
+   ],
+   "note": "Look! → 進行式（run 雙寫 n）。"
+  },
+  {
+   "q": "What ___ you doing?",
+   "ans": "are",
+   "wrong": [
+    "do",
+    "is",
+    "does"
+   ],
+   "note": "you 配 are。"
+  },
+  {
+   "q": "She ___ wearing a hat. She doesn't like it.",
+   "ans": "isn't",
+   "wrong": [
+    "doesn't",
+    "aren't",
+    "don't"
+   ],
+   "note": "進行式否定 isn't。"
+  },
+  {
+   "q": "I like Ken, and I often call ___.",
+   "ans": "him",
+   "wrong": [
+    "he",
+    "his",
+    "they"
+   ],
+   "note": "動詞 call 後面用受格 him。"
+  },
+  {
+   "q": "Listen! Someone ___ in the next room.",
+   "ans": "is singing",
+   "wrong": [
+    "sing",
+    "sings",
+    "sang"
+   ],
+   "note": "Listen! → 進行式。"
+  },
+  {
+   "q": "___ it raining now? — No, it isn't.",
+   "ans": "Is",
+   "wrong": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "note": "it 配 Is。"
+  },
+  {
+   "q": "My mother ___ dinner every day.",
+   "ans": "cooks",
+   "wrong": [
+    "is cooking",
+    "cook",
+    "cooking"
+   ],
+   "note": "every day → 簡單現在式。"
+  },
+  {
+   "q": "They ___ running. They are walking.",
+   "ans": "aren't",
+   "wrong": [
+    "isn't",
+    "don't",
+    "doesn't"
+   ],
+   "note": "they 配 aren't。"
+  },
+  {
+   "q": "What is she ___ now?",
+   "ans": "doing",
+   "wrong": [
+    "do",
+    "does",
+    "did"
+   ],
+   "note": "is＋V-ing。"
+  },
+  {
+   "q": "This is ___ stall. We work here every weekend.",
+   "ans": "our",
+   "wrong": [
+    "we",
+    "us",
+    "ours"
+   ],
+   "note": "名詞前面用所有格 our。"
+  },
+  {
+   "q": "It is raining, ___ we are staying inside.",
+   "ans": "so",
+   "wrong": [
+    "but",
+    "or",
+    "because"
+   ],
+   "note": "結果用 so。"
+  },
+  {
+   "q": "She is wet ___ she has no umbrella.",
+   "ans": "because",
+   "wrong": [
+    "so",
+    "but",
+    "or"
+   ],
+   "note": "原因用 because。"
+  },
+  {
+   "q": "Do you want tea ___ coffee?",
+   "ans": "or",
+   "wrong": [
+    "and",
+    "but",
+    "so"
+   ],
+   "note": "二選一用 or。"
+  },
+  {
+   "q": "Look at Leo! He is ___ in the rain.",
+   "ans": "dancing",
+   "wrong": [
+    "dance",
+    "dances",
+    "is dancing"
+   ],
+   "note": "He is＋V-ing。"
+  },
+  {
+   "q": "I ___ a phone. It's in my bag.",
+   "ans": "have",
+   "wrong": [
+    "am having",
+    "having",
+    "is have"
+   ],
+   "note": "have（擁有）不用進行式。"
+  },
+  {
+   "q": "There ___ two chairs near the door.",
+   "ans": "are",
+   "wrong": [
+    "is",
+    "be",
+    "has"
+   ],
+   "note": "複數用 are。"
+  },
+  {
+   "q": "___ your brother get up early every day?",
+   "ans": "Does",
+   "wrong": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "note": "第三人稱單數疑問用 Does。"
+  },
+  {
+   "q": "We have class ___ Friday.",
+   "ans": "on",
+   "wrong": [
+    "in",
+    "at",
+    "from"
+   ],
+   "note": "on＋星期。"
+  },
+  {
+   "q": "She ___ like spicy food.",
+   "ans": "doesn't",
+   "wrong": [
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "note": "第三人稱單數否定 doesn't。"
+  }
+ ],
+ "form": [
+  {
+   "q": "I am ___ for you at the station.",
+   "ans": "waiting",
+   "wrong": [
+    "wait",
+    "waits",
+    "waited"
+   ],
+   "note": "am＋V-ing。"
+  }
+ ],
+ "poly": [],
+ "modal": [
+  {
+   "q": "I want to talk to Ken. Can you call ___?",
+   "ans": "him",
+   "wrong": [
+    "he",
+    "his",
+    "they"
+   ],
+   "note": "動詞後面用受格 him。"
+  },
+  {
+   "q": "Mina and I are late. Please wait for ___.",
+   "ans": "us",
+   "wrong": [
+    "we",
+    "our",
+    "they"
+   ],
+   "note": "介系詞後面用受格 us。"
+  },
+  {
+   "q": "Amy likes the blue box, ___ she can't open it.",
+   "ans": "but",
+   "wrong": [
+    "so",
+    "or",
+    "because"
+   ],
+   "note": "轉折用 but。"
+  },
+  {
+   "q": "Please ___ the window.",
+   "ans": "open",
+   "wrong": [
+    "opens",
+    "opening",
+    "to open"
+   ],
+   "note": "Please＋原形。"
+  },
+  {
+   "q": "___ you ride a bike? — Yes, I can.",
+   "ans": "Can",
+   "wrong": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "note": "回答 can → 問 Can。"
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "title": "W2（段考雙軌版）祈使句、can、Let's、時間介系詞",
+ "subtitle": "單字＋句型",
+ "words": [
+  {
+   "w": "touch",
+   "pos": "v",
+   "zh": "碰",
+   "def": "to put your hand on something"
+  },
+  {
+   "w": "keep",
+   "pos": "v",
+   "zh": "保持、保管",
+   "def": "to have something and not give it away"
+  },
+  {
+   "w": "throw",
+   "pos": "v",
+   "zh": "丟",
+   "def": "to send something through the air with your hand"
+  },
+  {
+   "w": "put",
+   "pos": "v",
+   "zh": "放",
+   "def": "to place something somewhere"
+  },
+  {
+   "w": "wait",
+   "pos": "v",
+   "zh": "等",
+   "def": "to stay until something happens"
+  },
+  {
+   "w": "wash",
+   "pos": "v",
+   "zh": "洗",
+   "def": "to clean something with water"
+  },
+  {
+   "w": "follow",
+   "pos": "v",
+   "zh": "跟隨、遵守",
+   "def": "to do what a rule or a person says"
+  },
+  {
+   "w": "ask",
+   "pos": "v",
+   "zh": "問",
+   "def": "to say a question to someone"
+  },
+  {
+   "w": "tell",
+   "pos": "v",
+   "zh": "告訴",
+   "def": "to give information to someone with words"
+  },
+  {
+   "w": "stop",
+   "pos": "v",
+   "zh": "停止",
+   "def": "to not move or do something any more"
+  },
+  {
+   "w": "morning",
+   "pos": "n",
+   "zh": "早上",
+   "def": "the early part of the day"
+  },
+  {
+   "w": "afternoon",
+   "pos": "n",
+   "zh": "下午",
+   "def": "the time between noon and evening"
+  },
+  {
+   "w": "evening",
+   "pos": "n",
+   "zh": "傍晚、晚上",
+   "def": "the time between afternoon and night"
+  },
+  {
+   "w": "night",
+   "pos": "n",
+   "zh": "夜晚",
+   "def": "the dark part of the day"
+  },
+  {
+   "w": "noon",
+   "pos": "n",
+   "zh": "中午",
+   "def": "twelve o'clock in the day"
+  },
+  {
+   "w": "Monday",
+   "pos": "n",
+   "zh": "星期一",
+   "def": "the first school day of the week"
+  },
+  {
+   "w": "Tuesday",
+   "pos": "n",
+   "zh": "星期二",
+   "def": "the day after Monday"
+  },
+  {
+   "w": "Wednesday",
+   "pos": "n",
+   "zh": "星期三",
+   "def": "the day after Tuesday"
+  },
+  {
+   "w": "Thursday",
+   "pos": "n",
+   "zh": "星期四",
+   "def": "the day after Wednesday"
+  },
+  {
+   "w": "Friday",
+   "pos": "n",
+   "zh": "星期五",
+   "def": "the day before Saturday"
+  },
+  {
+   "w": "Saturday",
+   "pos": "n",
+   "zh": "星期六",
+   "def": "the first day of the weekend"
+  },
+  {
+   "w": "Sunday",
+   "pos": "n",
+   "zh": "星期日",
+   "def": "the last day of the weekend"
+  },
+  {
+   "w": "office",
+   "pos": "n",
+   "zh": "辦公室",
+   "def": "a room or building where people work"
+  },
+  {
+   "w": "gift",
+   "pos": "n",
+   "zh": "禮物",
+   "def": "something you give to a person for free"
+  },
+  {
+   "w": "safe",
+   "pos": "adj",
+   "zh": "安全的",
+   "def": "not in danger"
+  },
+  {
+   "w": "important",
+   "pos": "adj",
+   "zh": "重要的",
+   "def": "very special or very necessary"
+  },
+  {
+   "w": "careful",
+   "pos": "adj",
+   "zh": "小心的",
+   "def": "thinking about what you do so nothing bad happens"
+  },
+  {
+   "w": "quiet",
+   "pos": "adj",
+   "zh": "安靜的",
+   "def": "making little or no sound"
+  },
+  {
+   "w": "please",
+   "pos": "adv",
+   "zh": "請",
+   "def": "a polite word when you ask for something"
+  },
+  {
+   "w": "until",
+   "pos": "prep",
+   "zh": "直到",
+   "def": "up to the time when something happens"
+  },
+  {
+   "w": "wake up",
+   "pos": "phr",
+   "zh": "醒來",
+   "def": "to stop sleeping"
+  },
+  {
+   "w": "turn off",
+   "pos": "phr",
+   "zh": "關掉",
+   "def": "to stop a machine or a light"
+  },
+  {
+   "w": "throw away",
+   "pos": "phr",
+   "zh": "丟掉",
+   "def": "to put something in the trash"
+  },
+  {
+   "w": "look at",
+   "pos": "phr",
+   "zh": "看著",
+   "def": "to turn your eyes to something"
+  },
+  {
+   "w": "listen to",
+   "pos": "phr",
+   "zh": "聽",
+   "def": "to pay attention to a sound"
+  },
+  {
+   "w": "put on",
+   "pos": "phr",
+   "zh": "穿上",
+   "def": "to wear clothes"
+  },
+  {
+   "w": "take a photo",
+   "pos": "phr",
+   "zh": "拍照",
+   "def": "to make a picture with a camera"
+  },
+  {
+   "w": "be careful",
+   "pos": "phr",
+   "zh": "小心",
+   "def": "to think about safety"
+  },
+  {
+   "w": "on time",
+   "pos": "phr",
+   "zh": "準時",
+   "def": "not late"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "___ quiet in the library, please.",
+   "ans": "Be",
+   "wrong": [
+    "Are",
+    "Is",
+    "Being"
+   ],
+   "note": "祈使句 be 動詞用 Be。"
+  },
+  {
+   "q": "The market closes ___ 11 p.m.",
+   "ans": "at",
+   "wrong": [
+    "in",
+    "on",
+    "from"
+   ],
+   "note": "at＋時刻。"
+  },
+  {
+   "q": "We have English class ___ Friday.",
+   "ans": "on",
+   "wrong": [
+    "in",
+    "at",
+    "from"
+   ],
+   "note": "on＋星期。"
+  },
+  {
+   "q": "We have English class ___ Monday morning.",
+   "ans": "on",
+   "wrong": [
+    "at",
+    "in",
+    "from"
+   ],
+   "note": "某天的早上用 on。"
+  },
+  {
+   "q": "___ is the party? — On Sunday.",
+   "ans": "What day",
+   "wrong": [
+    "What time",
+    "How much",
+    "How old"
+   ],
+   "note": "回答星期 → What day。"
+  },
+  {
+   "q": "___ is the movie? — At 7:30.",
+   "ans": "What time",
+   "wrong": [
+    "What day",
+    "How old",
+    "How much"
+   ],
+   "note": "回答時刻 → What time。"
+  },
+  {
+   "q": "These shoes are nice. ___ are they? — 900 dollars.",
+   "ans": "How much",
+   "wrong": [
+    "How many",
+    "How old",
+    "How long"
+   ],
+   "note": "問價錢 How much。"
+  },
+  {
+   "q": "Ken is my friend. I know ___ well.",
+   "ans": "him",
+   "wrong": [
+    "he",
+    "his",
+    "they"
+   ],
+   "note": "受格 him。"
+  },
+  {
+   "q": "Mina and I are friends. Our teacher likes ___.",
+   "ans": "us",
+   "wrong": [
+    "we",
+    "our",
+    "they"
+   ],
+   "note": "受格 us。"
+  },
+  {
+   "q": "Do you want rice ___ noodles?",
+   "ans": "or",
+   "wrong": [
+    "and",
+    "but",
+    "so"
+   ],
+   "note": "二選一用 or。"
+  },
+  {
+   "q": "Look! The boys ___ at the door.",
+   "ans": "are waiting",
+   "wrong": [
+    "wait",
+    "waits",
+    "is waiting"
+   ],
+   "note": "Look! → 現在進行式（舊課回收）。"
+  },
+  {
+   "q": "My brother ___ 17 years old.",
+   "ans": "is",
+   "wrong": [
+    "am",
+    "are",
+    "be"
+   ],
+   "note": "第三人稱單數用 is。"
+  },
+  {
+   "q": "___ your sister live in Taipei?",
+   "ans": "Does",
+   "wrong": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "note": "第三人稱單數疑問用 Does。"
+  },
+  {
+   "q": "Where ___ you from?",
+   "ans": "are",
+   "wrong": [
+    "is",
+    "am",
+    "do"
+   ],
+   "note": "you 配 are。"
+  },
+  {
+   "q": "___ is your name? — Amy.",
+   "ans": "What",
+   "wrong": [
+    "Where",
+    "Who",
+    "Why"
+   ],
+   "note": "問名字用 What。"
+  },
+  {
+   "q": "They ___ my friends.",
+   "ans": "are",
+   "wrong": [
+    "is",
+    "am",
+    "be"
+   ],
+   "note": "they 配 are。"
+  },
+  {
+   "q": "Do you have a phone? — No, I ___.",
+   "ans": "don't",
+   "wrong": [
+    "doesn't",
+    "isn't",
+    "am not"
+   ],
+   "note": "Do 問句簡答 don't。"
+  },
+  {
+   "q": "The stall opens ___ 6 p.m.",
+   "ans": "at",
+   "wrong": [
+    "on",
+    "in",
+    "from"
+   ],
+   "note": "at＋時刻"
+  },
+  {
+   "q": "We have English class ___ Friday.",
+   "ans": "on",
+   "wrong": [
+    "at",
+    "in",
+    "from"
+   ],
+   "note": "on＋星期"
+  },
+  {
+   "q": "I get up ___ the morning.",
+   "ans": "in",
+   "wrong": [
+    "at",
+    "on",
+    "from"
+   ],
+   "note": "in the morning"
+  },
+  {
+   "q": "The shop is open ___ 9 a.m. to 9 p.m.",
+   "ans": "from",
+   "wrong": [
+    "at",
+    "on",
+    "in"
+   ],
+   "note": "from…to…"
+  },
+  {
+   "q": "My birthday is ___ July.",
+   "ans": "in",
+   "wrong": [
+    "on",
+    "at",
+    "from"
+   ],
+   "note": "in＋月份"
+  },
+  {
+   "q": "The party is ___ Saturday night.",
+   "ans": "on",
+   "wrong": [
+    "at",
+    "in",
+    "from"
+   ],
+   "note": "on＋星期＋時段"
+  },
+  {
+   "q": "We go to bed ___ night.",
+   "ans": "at",
+   "wrong": [
+    "on",
+    "in",
+    "from"
+   ],
+   "note": "at night"
+  }
+ ],
+ "form": [],
+ "poly": [],
+ "modal": [
+  {
+   "q": "Don't ___ the blue box!",
+   "ans": "touch",
+   "wrong": [
+    "touches",
+    "touching",
+    "to touch"
+   ],
+   "note": "Don't＋原形。"
+  },
+  {
+   "q": "___ you swim? — No, I can't.",
+   "ans": "Can",
+   "wrong": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "note": "回答 can't → 問 Can。"
+  },
+  {
+   "q": "Let's ___ a photo.",
+   "ans": "take",
+   "wrong": [
+    "takes",
+    "taking",
+    "to take"
+   ],
+   "note": "Let's＋原形。"
+  },
+  {
+   "q": "We can't ___ the box. It isn't ours.",
+   "ans": "open",
+   "wrong": [
+    "opens",
+    "opening",
+    "to open"
+   ],
+   "note": "can't＋原形。"
+  },
+  {
+   "q": "Please ___ the window.",
+   "ans": "open",
+   "wrong": [
+    "opens",
+    "opening",
+    "to open"
+   ],
+   "note": "Please＋原形。"
+  },
+  {
+   "q": "Don't ___ late for class.",
+   "ans": "be",
+   "wrong": [
+    "is",
+    "am",
+    "are"
+   ],
+   "note": "Don't be late。"
+  },
+  {
+   "q": "Please ___ careful with the hot soup.",
+   "ans": "be",
+   "wrong": [
+    "is",
+    "are",
+    "being"
+   ],
+   "note": "祈使句 be 動詞用 be。"
+  },
+  {
+   "q": "Don't ___ your phone at the counter.",
+   "ans": "use",
+   "wrong": [
+    "uses",
+    "using",
+    "to use"
+   ],
+   "note": "Don't＋原形。"
+  },
+  {
+   "q": "Mina ___ speak Korean and Japanese.",
+   "ans": "can",
+   "wrong": [
+    "cans",
+    "is can",
+    "does can"
+   ],
+   "note": "can＋原形，不加 s。"
+  },
+  {
+   "q": "___ go to the night market on Saturday!",
+   "ans": "Let's",
+   "wrong": [
+    "Let",
+    "Lets",
+    "Let us to"
+   ],
+   "note": "Let's＋原形。"
+  },
+  {
+   "q": "I'm tired, ___ I can't play basketball.",
+   "ans": "so",
+   "wrong": [
+    "and",
+    "or",
+    "but"
+   ],
+   "note": "結果用 so。"
+  }
+ ]
+}
