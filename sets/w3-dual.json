@@ -183,9 +183,9 @@
    "def": "at the face side of something"
   },
   {
-   "w": "between … and …",
-   "pos": "phr",
-   "zh": "在…和…之間",
+   "w": "between",
+   "pos": "prep",
+   "zh": "在…和…之間（between A and B）",
    "def": "in the middle of two things"
   },
   {
