@@ -66,6 +66,14 @@ body.face .side{padding:6px 12px}
 body.face .opts{grid-template-columns:1fr 1fr}
 body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
 @media (max-width:700px){body:not(.face) #arena{flex-direction:column}body:not(.face) #center{order:-1;width:100%}body:not(.face) .opts{grid-template-columns:1fr 1fr}}
+/* 單人練習 */
+body.solo #arena{flex-direction:column;align-items:center}
+body.solo .side.p2{display:none}
+body.solo #center{order:0;width:100%;max-width:760px;flex:0 0 auto}
+body.solo .side.p1{order:1;width:100%;max-width:760px;flex:1}
+body.solo .opts{grid-template-columns:1fr 1fr;align-content:start}
+@media (max-width:560px){body.solo .opts{grid-template-columns:1fr}}
+#nextQ{display:none;margin:12px auto 0;padding:8px 30px;font-size:18px}
 #res{align-items:center;text-align:center}
 #win{font-family:var(--f-ui);font-weight:700;font-size:clamp(28px,6vw,48px);margin:16px 0 4px;color:var(--ink);border-bottom:3px double var(--rule);padding:0 14px 4px}
 #win b{color:var(--red)}
@@ -88,6 +96,10 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
     <div class="row" id="modes">
       <button class="chip on" data-mode="quick">快速對戰（2 人）</button>
       <button class="chip" data-mode="arena">擂台賽（輪流挑戰）</button>
+      <button class="chip" data-mode="solo">單人練習</button>
+    </div>
+    <div id="soloName" class="row" style="display:none;margin-top:10px">
+      <input type="text" id="n0" placeholder="你的名字（可不填）" maxlength="12">
     </div>
     <div id="quickNames" class="row" style="margin-top:10px">
       <input type="text" id="n1" placeholder="玩家 1（紅）" maxlength="12">
@@ -121,8 +133,10 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
       <button class="chip on" data-l="side">並排（電腦／投影）</button>
       <button class="chip" data-l="face">面對面（平板放中間）</button>
     </div>
-    <p class="hint">鍵盤：玩家 1 用 <b>A S D F</b>，玩家 2 用 <b>J K L ;</b>（對應選項 1–4）。手機／平板直接點自己那一邊。<br>
+    <p class="hint" id="hintDuel">鍵盤：玩家 1 用 <b>A S D F</b>，玩家 2 用 <b>J K L ;</b>（對應選項 1–4）。手機／平板直接點自己那一邊。<br>
     規則：題目一出現，<b>第一個答對的人得分</b>（越快分數越高）。答錯就本題出局，對手可以繼續答。每 5 題是「雙倍分」。</p>
+    <p class="hint" id="hintSolo" style="display:none">鍵盤：<b>1 2 3 4</b>（或 A S D F）選答案，答錯後按 <b>Enter</b> 看下一題。手機／平板直接點選項。<br>
+    規則：答對得分（越快分數越高），每 5 題是「雙倍分」。答錯或時間到會停下來給你看答案和說明；做完可以按「錯題再練」只練錯的題目。</p>
   </div>
   <button class="big" id="go">開始！</button>
 </div>
@@ -132,7 +146,7 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
   <div id="bar"><i id="barfill"></i></div>
   <div id="arena">
     <div class="side p1"><div class="who"><span id="name1"></span><span class="score" id="s1">0</span></div><div class="opts" id="o1"></div></div>
-    <div id="center"><div id="qtype"></div><div id="qtext"></div><div id="flash"></div><div id="note"></div></div>
+    <div id="center"><div id="qtype"></div><div id="qtext"></div><div id="flash"></div><div id="note"></div><button class="big" id="nextQ">下一題 ▶</button></div>
     <div class="side p2"><div class="who"><span id="name2"></span><span class="score" id="s2">0</span></div><div class="opts" id="o2"></div></div>
   </div>
 </div>
@@ -140,8 +154,9 @@ body.face .opt{min-height:44px;font-size:clamp(14px,3.6vw,20px)}
 <div id="res" class="screen">
   <div id="win"></div>
   <div class="sc" id="fin"></div>
-  <div class="panel miss"><h3>這場答錯或沒人答出的題目（回去複習）</h3><div id="missList"></div></div>
+  <div class="panel miss"><h3 id="missTitle">這場答錯或沒人答出的題目（回去複習）</h3><div id="missList"></div></div>
   <div class="row" style="justify-content:center;margin:12px 0 30px">
+    <button class="big" id="retry" style="margin:0;display:none">錯題再練</button>
     <button class="big" id="again" style="margin:0">再來一場</button>
     <button class="big" id="home" style="margin:0;background:#2a2f55">回首頁</button>
   </div>
@@ -174,7 +189,7 @@ let AC; function beep(f,d=.12,t="sine",v=.15){try{AC=AC||new (window.AudioContex
 const sOK=()=>{beep(660,.1);setTimeout(()=>beep(880,.15),90)}, sBAD=()=>beep(160,.25,"sawtooth"), sWIN=()=>[523,659,784,1047].forEach((f,i)=>setTimeout(()=>beep(f,.2),i*130));
 /* ============ 設定畫面 ============ */
 /* ============ 載入題庫（sets/*.json） ============ */
-let SETS=[];
+let SETS=[],curSet="";
 async function loadSet(file){
   const r=await fetch("sets/"+file+"?v="+Date.now());if(!r.ok)throw new Error(file);
   const d=await r.json();W=d.words||[];CLOZE=d.cloze||[];FORM=d.form||[];POLY=d.poly||[];MODAL=d.modal||[];
@@ -189,14 +204,16 @@ async function initSets(){
     let cur=SETS.find(x=>x.id===want)||SETS[0];
     const box=$("setList");
     box.innerHTML=SETS.map(x=>'<button class="setcard" data-id="'+x.id+'"><b>'+x.title+'</b><span>'+(x.desc||"")+'</span><i>'+(x.date||"")+'</i></button>').join("");
-    const mark=id=>[...box.children].forEach(c=>c.classList.toggle("on",c.dataset.id===id));
+    const mark=id=>{curSet=id;[...box.children].forEach(c=>c.classList.toggle("on",c.dataset.id===id))};
     box.onclick=async e=>{const c=e.target.closest(".setcard");if(!c)return;mark(c.dataset.id);localStorage.setItem("vd_set",c.dataset.id);await loadSet(SETS.find(x=>x.id===c.dataset.id).file)};
     mark(cur.id);await loadSet(cur.file);
   }catch(e){$("sub").innerHTML='<b style="color:#cf2a2a">讀不到題庫（sets/）。請用網址開啟，或在資料夾執行 python -m http.server 後再開。</b>'}
 }
 const cfg={mode:"quick",n:12,cats:new Set(["def","zh","cloze","form","poly","modal"]),layout:"side"};
 function single(boxId,attr,fn){$(boxId).onclick=e=>{const b=e.target.closest(".chip");if(!b)return;[...$(boxId).children].forEach(c=>c.classList.remove("on"));b.classList.add("on");fn(b.dataset[attr])}}
-single("modes","mode",v=>{cfg.mode=v;$("quickNames").style.display=v==="quick"?"flex":"none";$("arenaNames").style.display=v==="arena"?"block":"none"});
+single("modes","mode",v=>{cfg.mode=v;$("quickNames").style.display=v==="quick"?"flex":"none";$("arenaNames").style.display=v==="arena"?"block":"none";
+  const solo=v==="solo";$("soloName").style.display=solo?"flex":"none";$("layout").style.display=solo?"none":"flex";
+  $("hintDuel").style.display=solo?"none":"";$("hintSolo").style.display=solo?"":"none"});
 single("rounds","n",v=>cfg.n=+v); single("layout","l",v=>cfg.layout=v);
 $("cats").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const c=b.dataset.c;if(cfg.cats.has(c)&&cfg.cats.size>1){cfg.cats.delete(c);b.classList.remove("on")}else{cfg.cats.add(c);b.classList.add("on")}};
 /* ============ 對戰流程 ============ */
@@ -205,25 +222,32 @@ initSets();
 function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id))}
 $("go").onclick=()=>{
   if(cfg.mode==="quick"){names=[$("n1").value.trim()||"玩家 1",$("n2").value.trim()||"玩家 2"];queue=null;}
+  else if(cfg.mode==="solo"){names=[$("n0").value.trim()||"我",""];queue=null;}
   else{const q=$("queue").value.split("\n").map(s=>s.trim()).filter(Boolean).slice(0,8);if(q.length<2){alert("擂台賽至少要 2 個名字");return}queue=q;streak=0;names=[queue.shift(),queue.shift()];}
   startMatch();
 };
 $("again").onclick=()=>{if(queue){nextArena()}else startMatch()};
+$("retry").onclick=()=>{if(G&&G.missed&&G.missed.length)startMatch(G.missed)};
 $("home").onclick=()=>show("start");
-function startMatch(){
-  document.body.classList.toggle("face",cfg.layout==="face");
-  let bank=buildBank(cfg.cats); if(!bank.length)return;
-  const items=pick(bank,Math.min(cfg.n,bank.length));
-  G={items,i:-1,score:[0,0],miss:[],extra:0,cats:cfg.cats};
+$("nextQ").onclick=()=>goNext();
+function goNext(){if(G&&G.wait){G.wait=false;nextRound()}}
+function startMatch(retryItems){
+  const solo=cfg.mode==="solo";
+  document.body.classList.toggle("face",!solo&&cfg.layout==="face");
+  document.body.classList.toggle("solo",solo);
+  let items;
+  if(retryItems)items=shuffle(retryItems);
+  else{const bank=buildBank(cfg.cats); if(!bank.length)return; items=pick(bank,Math.min(cfg.n,bank.length));}
+  G={items,i:-1,score:[0,0],miss:[],extra:0,cats:cfg.cats,solo,right:0,combo:0,retry:!!retryItems};
   $("name1").textContent=names[0];$("name2").textContent=names[1];
-  $("mode").textContent=queue?("擂台｜"+names[0]+" 連勝 "+streak):"快速對戰";
+  $("mode").textContent=solo?(retryItems?"單人練習｜錯題再練":"單人練習"):queue?("擂台｜"+names[0]+" 連勝 "+streak):"快速對戰";
   show("game");nextRound();
 }
 const LIMIT=36; // 每題倒數秒數（原 12 秒 ×3）
 function nextRound(){
-  G.i++;
+  G.i++;G.wait=false;$("nextQ").style.display="none";
   if(G.i>=G.items.length){ // 平手加賽
-    if(G.score[0]===G.score[1]&&G.extra<3){G.extra++;const b=buildBank(G.cats);G.items.push(pick(b,1)[0])}
+    if(!G.solo&&G.score[0]===G.score[1]&&G.extra<3){G.extra++;const b=buildBank(G.cats);G.items.push(pick(b,1)[0])}
     else return endMatch();
   }
   const it=G.items[G.i];
@@ -232,24 +256,28 @@ function nextRound(){
   $("rn").textContent="第 "+(G.i+1)+" / "+G.items.length+" 題"+(G.extra&&G.i>=G.items.length-G.extra?"（加賽）":"");
   $("mid").innerHTML=G.dbl?'<span class="double">★ 雙倍分</span>':"";
   $("qtype").textContent=it.tag;$("qtext").textContent=it.q;$("flash").textContent="";$("note").textContent="";
-  [1,2].forEach(p=>{const box=$("o"+p);box.innerHTML="";G.opts.forEach((o,k)=>{const b=document.createElement("button");b.className="opt";b.innerHTML="<kbd>"+(p===1?"ASDF":"JKL;")[k]+"</kbd><span></span>";b.lastChild.textContent=o;b.onpointerdown=ev=>{ev.preventDefault();choose(p-1,k)};box.appendChild(b)})});
+  [1,2].forEach(p=>{const box=$("o"+p);box.innerHTML="";G.opts.forEach((o,k)=>{const b=document.createElement("button");b.className="opt";b.innerHTML="<kbd>"+(G.solo?"1234":p===1?"ASDF":"JKL;")[k]+"</kbd><span></span>";b.lastChild.textContent=o;b.onpointerdown=ev=>{ev.preventDefault();choose(p-1,k)};box.appendChild(b)})});
   tick();
 }
 function tick(){
   cancelAnimationFrame(G.raf);
   const loop=()=>{if(G.over)return;const left=LIMIT-(performance.now()-G.t0)/1000;$("barfill").style.width=Math.max(0,left/LIMIT*100)+"%";
-    if(left<=0){G.over=true;G.miss.push(G.items[G.i]);reveal(null)}else G.raf=requestAnimationFrame(loop)};loop();
+    if(left<=0){G.over=true;G.combo=0;G.miss.push(G.items[G.i]);reveal(null)}else G.raf=requestAnimationFrame(loop)};loop();
 }
 function choose(p,k){
   if(!G||G.over||G.locked[p]||!$("game").classList.contains("on"))return;
   const it=G.items[G.i],btn=$("o"+(p+1)).children[k];
   if(G.opts[k]===it.ans){
     const left=Math.max(0,LIMIT-(performance.now()-G.t0)/1000), pts=(10+Math.ceil(10*left/LIMIT))*(G.dbl?2:1);
-    G.score[p]+=pts;G.over=true;sOK();$("flash").style.color=p?"var(--p2)":"var(--p1)";$("flash").textContent=names[p]+" +"+pts;reveal(p);
+    G.score[p]+=pts;G.over=true;sOK();$("flash").style.color=p?"var(--blue)":"var(--red)";
+    if(G.solo){G.right++;G.combo++;$("flash").style.color="var(--green)";$("flash").textContent="答對！+"+pts+(G.combo>=3?"　連對 "+G.combo:"")}
+    else $("flash").textContent=names[p]+" +"+pts;
+    reveal(p);
   }else{
     G.locked[p]=true;btn.classList.add("wrong");[...$("o"+(p+1)).children].forEach(c=>c.classList.add("out"));sBAD();
     if(!G.miss.includes(it))G.miss.push(it);
-    if(G.locked[0]&&G.locked[1]){G.over=true;$("flash").style.color="var(--soft)";$("flash").textContent="兩個人都答錯！";reveal(null)}
+    if(G.solo){G.over=true;G.combo=0;$("flash").style.color="var(--red)";$("flash").textContent="答錯了，看一下正確答案";reveal(null)}
+    else if(G.locked[0]&&G.locked[1]){G.over=true;$("flash").style.color="var(--soft)";$("flash").textContent="兩個人都答錯！";reveal(null)}
   }
 }
 function reveal(p){
@@ -258,24 +286,46 @@ function reveal(p){
   if(p===null&&!$("flash").textContent){$("flash").style.color="var(--soft)";$("flash").textContent="時間到！"}
   $("note").textContent="答案：「"+it.ans+"」　"+it.note;
   $("s1").textContent=G.score[0];$("s2").textContent=G.score[1];
-  setTimeout(nextRound,p===null?3200:2800);
+  if(G.solo&&p===null){G.wait=true;$("nextQ").style.display="block"} // 答錯／時間到：停下來看答案
+  else setTimeout(nextRound,G.solo?1500:p===null?3200:2800);
 }
 document.addEventListener("keydown",e=>{
+  if(G&&G.solo&&$("game").classList.contains("on")){
+    const key=e.key.toLowerCase();
+    if(key==="enter"||key===" "){e.preventDefault();goNext();return}
+    if(key.length!==1)return;
+    let k="asdf".indexOf(key);if(k<0)k="jkl;".indexOf(key);if(k<0)k="1234".indexOf(key);
+    if(k>=0)choose(0,k);return;
+  }
   const k1="asdf".indexOf(e.key.toLowerCase()),k2=["j","k","l",";"].indexOf(e.key.toLowerCase());
   if(k1>=0&&$("game").classList.contains("on"))choose(0,k1); else if(k2>=0&&$("game").classList.contains("on"))choose(1,k2);
 });
 function endMatch(){
-  const [a,b]=G.score;let w=a>b?0:b>a?1:-1; sWIN();
-  $("win").innerHTML=w<0?"平手！":"<b>"+names[w]+"</b> 獲勝！";
-  $("fin").textContent=names[0]+" "+a+"　:　"+b+" "+names[1];
-  const seen=new Set();$("missList").innerHTML=G.miss.filter(m=>!seen.has(m.q)&&seen.add(m.q)).map(m=>"<div><b>"+m.tag+"</b>　"+m.q.replace(/\n/g," ")+"<br>→ "+m.ans+"　<span style='color:var(--soft)'>"+m.note+"</span></div>").join("")||"<div>全部答對，太強了！</div>";
+  const [a,b]=G.score;let w=a>b?0:b>a?1:-1;
+  const seen=new Set();G.missed=G.miss.filter(m=>!seen.has(m.q)&&seen.add(m.q));
+  $("retry").style.display=G.solo&&G.missed.length?"":"none";
+  $("missTitle").textContent=G.solo?"答錯或時間到的題目（回去複習）":"這場答錯或沒人答出的題目（回去複習）";
+  let party=true;
+  if(G.solo){
+    const n=G.items.length,r=G.right,pct=Math.round(r/n*100);
+    const key="vd_best_"+curSet+"_"+n,best=+localStorage.getItem(key)||0,isNew=!G.retry&&a>best;
+    if(isNew)localStorage.setItem(key,a);
+    $("win").innerHTML=pct===100?"<b>全部答對！</b>":pct>=80?"<b>很棒！</b>":pct>=60?"不錯，再加油":"多練幾次就會了";
+    $("fin").textContent=(names[0]==="我"?"":names[0]+"　")+"答對 "+r+" / "+n+"（"+pct+"%）・"+a+" 分"+(G.retry?"":isNew?"・新紀錄！":best?"・最佳 "+best+" 分":"");
+    party=pct>=60; if(party)sWIN(); else beep(330,.3);
+  }else{
+    sWIN();
+    $("win").innerHTML=w<0?"平手！":"<b>"+names[w]+"</b> 獲勝！";
+    $("fin").textContent=names[0]+" "+a+"　:　"+b+" "+names[1];
+  }
+  $("missList").innerHTML=G.missed.map(m=>"<div><b>"+m.tag+"</b>　"+m.q.replace(/\n/g," ")+"<br>→ "+m.ans+"　<span style='color:var(--soft)'>"+m.note+"</span></div>").join("")||"<div>全部答對，太強了！</div>";
   if(queue){ // 擂台：贏的留下
     const champIdx=w<0?0:w, loser=names[1-champIdx];
     const champName=names[champIdx]; if(w<0)streak=streak; else streak=(champIdx===0?streak:0)+1;
     queue.push(loser);G.next=[champName,queue.shift()];
     $("again").textContent="下一場："+G.next[0]+" vs "+G.next[1];names=G.next;
   }else $("again").textContent="再來一場";
-  for(let i=0;i<40;i++){const c=document.createElement("div");c.className="conf";c.textContent=["✓","★","♥","✎","!"][i%5];c.style.left=Math.random()*100+"vw";c.style.color=i%2?"#cf2a2a":"#2f5d9f";c.style.animationDelay=Math.random()*1.5+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}
+  if(party)for(let i=0;i<40;i++){const c=document.createElement("div");c.className="conf";c.textContent=["✓","★","♥","✎","!"][i%5];c.style.left=Math.random()*100+"vw";c.style.color=i%2?"#cf2a2a":"#2f5d9f";c.style.animationDelay=Math.random()*1.5+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}
   show("res");
 }
 function nextArena(){startMatch()}
