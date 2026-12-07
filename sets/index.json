@@ -7,34 +7,6 @@
   "file": "robots.json"
  },
  {
-  "id": "w2-there",
-  "title": "第一版 W2 There is／There are",
-  "desc": "有什麼、有幾個・Is there／Are there・some／any",
-  "date": "2026-12",
-  "file": "w2-there.json"
- },
- {
-  "id": "w3-present",
-  "title": "第一版 W3 簡單現在式",
-  "desc": "三單 -s・don't／doesn't・Do／Does 問句・頻率副詞",
-  "date": "2026-12",
-  "file": "w3-present.json"
- },
- {
-  "id": "w4-past",
-  "title": "第一版 W4 簡單過去式",
-  "desc": "規則與不規則・was／were・didn't・Did 問句",
-  "date": "2026-12",
-  "file": "w4-past.json"
- },
- {
-  "id": "w5-progressive",
-  "title": "第一版 W5 現在進行式",
-  "desc": "am／is／are＋V-ing・和簡單現在式比較",
-  "date": "2026-12",
-  "file": "w5-progressive.json"
- },
- {
   "id": "w2-dual",
   "title": "W2（段考雙軌版）祈使句、can、Let's、時間介系詞",
   "desc": "Please／Don't／Let's／can・at／on／in・單字與片語",
