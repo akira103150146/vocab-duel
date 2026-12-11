@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>單字對決 Vocab Duel</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#cf2a2a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@400;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -34,6 +35,8 @@ textarea{width:100%;height:96px;resize:vertical;border:1.5px solid var(--rule);b
 .setcard{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--rule);border-radius:3px;padding:9px 12px;margin:6px 0;font-family:var(--f-body);font-size:18px}
 .setcard span{flex:1;color:var(--soft);font-family:var(--f-zh);font-size:14px}.setcard i{font-style:normal;color:var(--soft);font-family:var(--f-ui);font-size:12px}
 .setcard.on{border-color:var(--red);background:var(--red-soft);transform:rotate(-.6deg)}.setcard.on b::before{content:"✓ ";color:var(--red);font-family:var(--f-pen);font-size:22px}
+#levels{margin-bottom:6px}#setQ{width:100%;font-size:16px;margin-bottom:4px;user-select:text}
+#setList{max-height:300px;overflow:auto;padding:0 4px}
 /* game */
 #game{padding:0}
 #hud{display:flex;align-items:center;justify-content:space-between;padding:8px 18px;font-family:var(--f-ui);font-size:14px;color:var(--soft);border-bottom:2px solid var(--rule);background:#fff}
@@ -89,7 +92,7 @@ body.solo .opts{grid-template-columns:1fr 1fr;align-content:start}
 <div id="start" class="screen on">
   <h1>單字對決　Vocab Duel</h1>
   <div class="sub" id="sub"></div>
-  <div class="panel" id="setBox"><h3>選擇講義</h3><div id="setList"></div></div>
+  <div class="panel" id="setBox"><h3>選擇講義</h3><div class="row" id="levels"></div><input type="text" id="setQ" placeholder="搜尋講義" autocomplete="off"><div id="setList"></div></div>
 
   <div class="panel">
     <h3>玩法</h3>
@@ -226,13 +229,28 @@ async function loadSet(file){
 async function initSets(){
   try{
     SETS=await (await fetch("sets/index.json?v="+Date.now())).json();
+    // 新的排最上面（同月份時，index.json 裡越後面越新）
+    SETS=SETS.map((x,i)=>[x,i]).sort((a,b)=>(b[0].date||"").localeCompare(a[0].date||"")||b[1]-a[1]).map(p=>p[0]);
     const want=new URLSearchParams(location.search).get("set")||localStorage.getItem("vd_set");
-    let cur=SETS.find(x=>x.id===want)||SETS[0];
-    const box=$("setList");
-    box.innerHTML=SETS.map(x=>'<button class="setcard" data-id="'+x.id+'"><b>'+x.title+'</b><span>'+(x.desc||"")+'</span><i>'+(x.date||"")+'</i></button>').join("");
-    const mark=id=>{curSet=id;[...box.children].forEach(c=>c.classList.toggle("on",c.dataset.id===id))};
+    const cur=SETS.find(x=>x.id===want)||SETS[0];
+    const box=$("setList"),ORDER=["英檢初級","A1-B1","A2-B2","B1","B2"];
+    const pos=l=>{const i=ORDER.indexOf(l);return i<0?ORDER.length:i};
+    const levels=[...new Set(SETS.map(x=>x.level).filter(Boolean))].sort((a,b)=>pos(a)-pos(b));
+    let level=localStorage.getItem("vd_level")||"";if(!levels.includes(level)||(cur.level!==level&&level))level="";
+    const mark=id=>{curSet=id;[...box.querySelectorAll(".setcard")].forEach(c=>c.classList.toggle("on",c.dataset.id===id))};
+    const render=()=>{
+      const q=$("setQ").value.trim().toLowerCase();
+      const list=SETS.filter(x=>(!level||x.level===level)&&(!q||[x.title,x.desc,x.level,x.date].join(" ").toLowerCase().includes(q)));
+      box.innerHTML=list.map(x=>'<button class="setcard" data-id="'+x.id+'"><b>'+x.title+'</b><span>'+(x.desc||"")+'</span><i>'+(x.level?x.level+"・":"")+(x.date||"")+'</i></button>').join("")||'<p class="hint">沒有符合的講義</p>';
+      $("levels").innerHTML=["",...levels].map(l=>'<button class="chip'+(l===level?" on":"")+'" data-lv="'+l+'">'+(l||"全部")+'</button>').join("");
+      mark(curSet);
+    };
+    $("levels").onclick=e=>{const c=e.target.closest(".chip");if(!c)return;level=c.dataset.lv;localStorage.setItem("vd_level",level);render()};
+    $("setQ").oninput=render;
     box.onclick=async e=>{const c=e.target.closest(".setcard");if(!c)return;mark(c.dataset.id);localStorage.setItem("vd_set",c.dataset.id);await loadSet(SETS.find(x=>x.id===c.dataset.id).file)};
-    mark(cur.id);await loadSet(cur.file);
+    curSet=cur.id;render();await loadSet(cur.file);
+    // 把所有題庫先抓下來，離線時也能換講義
+    if(navigator.serviceWorker&&navigator.serviceWorker.controller)SETS.forEach(x=>fetch("sets/"+x.file).catch(()=>{}));
   }catch(e){$("sub").innerHTML='<b style="color:#cf2a2a">讀不到題庫（sets/）。請用網址開啟，或在資料夾執行 python -m http.server 後再開。</b>'}
 }
 const cfg={mode:"quick",n:12,cats:new Set(["def","zh","cloze","form","poly","modal"]),layout:"side"};
@@ -245,6 +263,7 @@ $("cats").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const c=b.d
 /* ============ 對戰流程 ============ */
 let G,champ,queue,streak,names=["玩家 1","玩家 2"];
 initSets();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id))}
 $("go").onclick=()=>{
   if(cfg.mode==="quick"){names=[$("n1").value.trim()||"玩家 1",$("n2").value.trim()||"玩家 2"];queue=null;}

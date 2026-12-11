@@ -6,12 +6,14 @@
 - 模式：快速對戰、擂台賽（贏的留台上）、單人練習；畫面：並排、面對面
 - 單人練習：1 2 3 4（或 A S D F）作答；答錯／時間到會停下來看答案，按 Enter 或「下一題」繼續；結算顯示正確率，可按「錯題再練」只練錯的題；每份講義＋題數各記一個最佳分數（瀏覽器 localStorage）
 - 每題倒數 36 秒（`index.html` 內 `const LIMIT`）
+- 首頁講義依日期新到舊排，可用程度按鈕（`sets/index.json` 的 `level`）和搜尋框篩選
+- 離線可玩：開過一次後，沒網路也能開啟並使用所有題庫（`sw.js`）
 - 抽題像發牌：出過最少次的先出、各題型輪流抽、同一局不重複考同一個字；紀錄存在瀏覽器 localStorage（每份講義分開）
 
 ## 新增一份講義（最快做法）
 
 ```
-python tools/add_set.py 新講義.json --id lesson2 --desc "簡述" --date 2027-01
+python tools/add_set.py 新講義.json --id lesson2 --desc "簡述" --date 2027-01 --level B2
 git add -A && git commit -m "add lesson2" && git push
 ```
 `add_set.py` 會檢查格式（每題 1 正解＋3 個不同的錯誤選項、填空題要有 ___）、複製到 `sets/`、更新 `sets/index.json`。首頁的「選擇講義」會出現新卡片，上次選的講義會記在瀏覽器裡。

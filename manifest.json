@@ -1,0 +1,16 @@
+{
+ "name": "單字對決 Vocab Duel",
+ "short_name": "單字對決",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#fdfcf8",
+ "theme_color": "#cf2a2a",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
