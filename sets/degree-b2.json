@@ -1,0 +1,852 @@
+{
+ "title": "B2　Is a Degree Still Worth It?",
+ "subtitle": "單字＋句型",
+ "words": [
+  {
+   "w": "employment",
+   "pos": "n",
+   "zh": "就業",
+   "def": "the state of having a paid job"
+  },
+  {
+   "w": "unemployment",
+   "pos": "n",
+   "zh": "失業",
+   "def": "the state of not having a job"
+  },
+  {
+   "w": "opportunity",
+   "pos": "n",
+   "zh": "機會",
+   "def": "a chance to do something"
+  },
+  {
+   "w": "competition",
+   "pos": "n",
+   "zh": "競爭",
+   "def": "a situation where people try to win the same thing"
+  },
+  {
+   "w": "employer",
+   "pos": "n",
+   "zh": "雇主",
+   "def": "a person or company that pays people to work"
+  },
+  {
+   "w": "employee",
+   "pos": "n",
+   "zh": "員工",
+   "def": "a person who is paid to work for someone"
+  },
+  {
+   "w": "salary",
+   "pos": "n",
+   "zh": "薪水",
+   "def": "money you get every month for your job"
+  },
+  {
+   "w": "experience",
+   "pos": "n",
+   "zh": "經驗",
+   "def": "what you learn by doing something"
+  },
+  {
+   "w": "qualification",
+   "pos": "n",
+   "zh": "資格、學歷",
+   "def": "an exam or course that you have passed"
+  },
+  {
+   "w": "career",
+   "pos": "n",
+   "zh": "職涯",
+   "def": "the jobs you do during your life"
+  },
+  {
+   "w": "economy",
+   "pos": "n",
+   "zh": "經濟",
+   "def": "the money, trade and industry of a country"
+  },
+  {
+   "w": "industry",
+   "pos": "n",
+   "zh": "產業",
+   "def": "all the companies that make one kind of thing"
+  },
+  {
+   "w": "research",
+   "pos": "n",
+   "zh": "研究",
+   "def": "careful study to find new facts"
+  },
+  {
+   "w": "population",
+   "pos": "n",
+   "zh": "人口",
+   "def": "all the people who live in a place"
+  },
+  {
+   "w": "apply",
+   "pos": "v",
+   "zh": "申請、應徵",
+   "def": "to ask formally for a job or a place"
+  },
+  {
+   "w": "require",
+   "pos": "v",
+   "zh": "要求、需要",
+   "def": "to need something"
+  },
+  {
+   "w": "increase",
+   "pos": "v",
+   "zh": "增加",
+   "def": "to become larger in number"
+  },
+  {
+   "w": "reduce",
+   "pos": "v",
+   "zh": "減少",
+   "def": "to make something smaller"
+  },
+  {
+   "w": "develop",
+   "pos": "v",
+   "zh": "發展、培養",
+   "def": "to grow or make something better over time"
+  },
+  {
+   "w": "compete",
+   "pos": "v",
+   "zh": "競爭",
+   "def": "to try to be more successful than others"
+  },
+  {
+   "w": "recruit",
+   "pos": "v",
+   "zh": "招募",
+   "def": "to find new people to join a company"
+  },
+  {
+   "w": "achieve",
+   "pos": "v",
+   "zh": "達成",
+   "def": "to succeed in doing something"
+  },
+  {
+   "w": "afford",
+   "pos": "v",
+   "zh": "負擔得起",
+   "def": "to have enough money to pay for something"
+  },
+  {
+   "w": "replace",
+   "pos": "v",
+   "zh": "取代",
+   "def": "to take the place of someone or something"
+  },
+  {
+   "w": "practical",
+   "pos": "adj",
+   "zh": "實用的、實作的",
+   "def": "connected with doing things, not just ideas"
+  },
+  {
+   "w": "successful",
+   "pos": "adj",
+   "zh": "成功的",
+   "def": "getting the result you wanted"
+  },
+  {
+   "w": "available",
+   "pos": "adj",
+   "zh": "可取得的、有空缺的",
+   "def": "ready to be used or taken"
+  },
+  {
+   "w": "average",
+   "pos": "adj",
+   "zh": "平均的",
+   "def": "usual, or found by dividing a total"
+  },
+  {
+   "w": "pressure",
+   "pos": "n",
+   "zh": "壓力",
+   "def": "a feeling of worry because you must do something"
+  },
+  {
+   "w": "challenge",
+   "pos": "n",
+   "zh": "挑戰",
+   "def": "something difficult that tests you"
+  },
+  {
+   "w": "vacancy",
+   "pos": "n",
+   "zh": "職缺",
+   "def": "a job that no one is doing yet"
+  },
+  {
+   "w": "applicant",
+   "pos": "n",
+   "zh": "應徵者",
+   "def": "a person who asks for a job"
+  },
+  {
+   "w": "shortage",
+   "pos": "n",
+   "zh": "短缺",
+   "def": "not enough of something"
+  },
+  {
+   "w": "mismatch",
+   "pos": "n",
+   "zh": "不相符、落差",
+   "def": "a situation where two things do not fit"
+  },
+  {
+   "w": "credential",
+   "pos": "n",
+   "zh": "證照、資歷",
+   "def": "a paper that shows what you are able to do"
+  },
+  {
+   "w": "competence",
+   "pos": "n",
+   "zh": "能力",
+   "def": "the ability to do something well"
+  },
+  {
+   "w": "graduate",
+   "pos": "n",
+   "zh": "畢業生",
+   "def": "a person who has finished university"
+  },
+  {
+   "w": "apprenticeship",
+   "pos": "n",
+   "zh": "學徒訓練",
+   "def": "a period of learning a job while working"
+  },
+  {
+   "w": "vocational",
+   "pos": "adj",
+   "zh": "技職的",
+   "def": "teaching the skills for a particular job"
+  },
+  {
+   "w": "entry-level",
+   "pos": "adj",
+   "zh": "入門職位的",
+   "def": "suitable for people with no experience"
+  },
+  {
+   "w": "substantial",
+   "pos": "adj",
+   "zh": "相當大的",
+   "def": "large in amount"
+  },
+  {
+   "w": "persistent",
+   "pos": "adj",
+   "zh": "持續的",
+   "def": "continuing for a long time"
+  },
+  {
+   "w": "reliable",
+   "pos": "adj",
+   "zh": "可靠的",
+   "def": "that you can trust"
+  },
+  {
+   "w": "flexible",
+   "pos": "adj",
+   "zh": "有彈性的",
+   "def": "able to change easily"
+  },
+  {
+   "w": "worthwhile",
+   "pos": "adj",
+   "zh": "值得的",
+   "def": "good enough to spend time or money on"
+  },
+  {
+   "w": "automate",
+   "pos": "v",
+   "zh": "使自動化",
+   "def": "to use machines to do work that people did"
+  },
+  {
+   "w": "expand",
+   "pos": "v",
+   "zh": "擴大",
+   "def": "to become bigger"
+  },
+  {
+   "w": "adapt",
+   "pos": "v",
+   "zh": "適應、調整",
+   "def": "to change in order to fit a new situation"
+  },
+  {
+   "w": "prioritize",
+   "pos": "v",
+   "zh": "優先考慮",
+   "def": "to treat something as the most important"
+  },
+  {
+   "w": "guarantee",
+   "pos": "v",
+   "zh": "保證",
+   "def": "to promise that something will happen"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "Many small businesses rely ___ tourists for their income.",
+   "ans": "on",
+   "wrong": [
+    "at",
+    "with",
+    "of"
+   ]
+  },
+  {
+   "q": "Whether you get the job depends ___ how you do in the interview.",
+   "ans": "on",
+   "wrong": [
+    "at",
+    "with",
+    "to"
+   ]
+  },
+  {
+   "q": "More than two hundred people applied ___ the position.",
+   "ans": "for",
+   "wrong": [
+    "at",
+    "with",
+    "of"
+   ]
+  },
+  {
+   "q": "Poor sleep can lead ___ serious health problems.",
+   "ans": "to",
+   "wrong": [
+    "at",
+    "with",
+    "of"
+   ]
+  },
+  {
+   "q": "His success resulted ___ years of practice.",
+   "ans": "from",
+   "wrong": [
+    "to",
+    "at",
+    "with"
+   ]
+  },
+  {
+   "q": "New students often need time to adapt ___ college life.",
+   "ans": "to",
+   "wrong": [
+    "with",
+    "at",
+    "of"
+   ]
+  },
+  {
+   "q": "Today's meeting will focus ___ the safety of our workers.",
+   "ans": "on",
+   "wrong": [
+    "at",
+    "with",
+    "of"
+   ]
+  },
+  {
+   "q": "A good manager knows how to deal ___ angry customers.",
+   "ans": "with",
+   "wrong": [
+    "on",
+    "to",
+    "of"
+   ]
+  },
+  {
+   "q": "My parents decided to invest ___ my education.",
+   "ans": "in",
+   "wrong": [
+    "at",
+    "with",
+    "of"
+   ]
+  },
+  {
+   "q": "The phone changes so fast that I can't keep up ___ it.",
+   "ans": "with",
+   "wrong": [
+    "to",
+    "on",
+    "for"
+   ]
+  },
+  {
+   "q": "Are you aware ___ the risks of this plan?",
+   "ans": "of",
+   "wrong": [
+    "on",
+    "with",
+    "to"
+   ]
+  },
+  {
+   "q": "Our course combines classroom lessons ___ real work in a company.",
+   "ans": "with",
+   "wrong": [
+    "to",
+    "on",
+    "of"
+   ]
+  },
+  {
+   "q": "Heavy rain ___ serious flooding in the south last week.",
+   "ans": "led to",
+   "wrong": [
+    "stemmed from",
+    "put up with",
+    "took part in"
+   ]
+  },
+  {
+   "q": "The company's success ___ years of careful research.",
+   "ans": "stems from",
+   "wrong": [
+    "leads to",
+    "gives up",
+    "takes over"
+   ]
+  },
+  {
+   "q": "I can't ___ the noise any longer, so I'm moving out.",
+   "ans": "put up with",
+   "wrong": [
+    "take part in",
+    "make up for",
+    "give rise to"
+   ]
+  },
+  {
+   "q": "It took her months to ___ the sadness of losing her job.",
+   "ans": "get over",
+   "wrong": [
+    "engage in",
+    "result in",
+    "take over"
+   ]
+  },
+  {
+   "q": "When Mr. Chen retires, his daughter will ___ the family business.",
+   "ans": "take over",
+   "wrong": [
+    "put up with",
+    "stem from",
+    "account for"
+   ]
+  },
+  {
+   "q": "He worked extra hours to ___ the time he had lost.",
+   "ans": "make up for",
+   "wrong": [
+    "come across",
+    "give rise to",
+    "put up with"
+   ]
+  },
+  {
+   "q": "You should ___ this chance to practice your English with the visitors.",
+   "ans": "take advantage of",
+   "wrong": [
+    "get rid of",
+    "give up",
+    "put up with"
+   ]
+  },
+  {
+   "q": "___ the bad weather, the game was not canceled.",
+   "ans": "In spite of",
+   "wrong": [
+    "Due to",
+    "As a result of",
+    "Owing to"
+   ]
+  },
+  {
+   "q": "Everyone is welcome to join, ___ age or experience.",
+   "ans": "regardless of",
+   "wrong": [
+    "due to",
+    "instead of",
+    "in terms of"
+   ]
+  },
+  {
+   "q": "Before you choose a job, you should ___ the working hours.",
+   "ans": "take into account",
+   "wrong": [
+    "take part in",
+    "take over",
+    "put into practice"
+   ]
+  }
+ ],
+ "form": [
+  {
+   "q": "There is a lot of ___ for this job.",
+   "ans": "competition",
+   "wrong": [
+    "compete",
+    "competitive",
+    "competitor"
+   ],
+   "note": "of 後面要名詞"
+  },
+  {
+   "q": "The job market is very ___ these days.",
+   "ans": "competitive",
+   "wrong": [
+    "competition",
+    "compete",
+    "competitor"
+   ],
+   "note": "very 後面要形容詞"
+  },
+  {
+   "q": "Please send us your ___ before Friday.",
+   "ans": "application",
+   "wrong": [
+    "applicant",
+    "apply",
+    "applicable"
+   ],
+   "note": "your 後面要名詞；寄的是東西不是人"
+  },
+  {
+   "q": "She is well ___ for the position.",
+   "ans": "qualified",
+   "wrong": [
+    "qualify",
+    "qualification",
+    "qualifies"
+   ],
+   "note": "is well ＿＿ for 要形容詞"
+  },
+  {
+   "q": "He finished the project ___.",
+   "ans": "successfully",
+   "wrong": [
+    "success",
+    "successful",
+    "succeed"
+   ],
+   "note": "說明「怎麼完成」要副詞"
+  },
+  {
+   "q": "Winning the prize was a great ___.",
+   "ans": "achievement",
+   "wrong": [
+    "achieve",
+    "achievable",
+    "achieved"
+   ],
+   "note": "a great 後面要名詞"
+  },
+  {
+   "q": "What are the ___ for this job?",
+   "ans": "requirements",
+   "wrong": [
+    "require",
+    "required",
+    "requiring"
+   ],
+   "note": "are 配複數名詞"
+  },
+  {
+   "q": "A good worker must be ___ when plans change.",
+   "ans": "adaptable",
+   "wrong": [
+    "adapt",
+    "adaptation",
+    "adaptably"
+   ],
+   "note": "be 後面要形容詞"
+  },
+  {
+   "q": "The lights turn on ___ when you walk in.",
+   "ans": "automatically",
+   "wrong": [
+    "automatic",
+    "automate",
+    "automation"
+   ],
+   "note": "說明「怎麼亮」要副詞"
+  },
+  {
+   "q": "The ___ of the factory created 200 new jobs.",
+   "ans": "expansion",
+   "wrong": [
+    "expand",
+    "expanded",
+    "expansive"
+   ],
+   "note": "The ＿＿ of 要名詞"
+  },
+  {
+   "q": "At this school, safety is our first ___.",
+   "ans": "priority",
+   "wrong": [
+    "prioritize",
+    "prior",
+    "prioritized"
+   ],
+   "note": "our first 後面要名詞"
+  },
+  {
+   "q": "You can ___ on him. He never lets people down.",
+   "ans": "rely",
+   "wrong": [
+    "reliable",
+    "reliance",
+    "reliably"
+   ],
+   "note": "can 後面要原形動詞"
+  },
+  {
+   "q": "The country's ___ growth has slowed down.",
+   "ans": "economic",
+   "wrong": [
+    "economy",
+    "economics",
+    "economical"
+   ],
+   "note": "名詞 growth 前面要形容詞"
+  },
+  {
+   "q": "After ___, she moved to Taipei to find work.",
+   "ans": "graduation",
+   "wrong": [
+    "graduate",
+    "graduated",
+    "gradual"
+   ],
+   "note": "after 後面要名詞"
+  }
+ ],
+ "poly": [
+  {
+   "word": "degree",
+   "q": "She has a degree in business.",
+   "ans": "學位",
+   "wrong": [
+    "溫度的度數",
+    "程度",
+    "角度"
+   ]
+  },
+  {
+   "word": "position",
+   "q": "More than 200 people applied for the position.",
+   "ans": "職位",
+   "wrong": [
+    "位置",
+    "立場",
+    "姿勢"
+   ]
+  },
+  {
+   "word": "apply",
+   "q": "You should apply for the job today.",
+   "ans": "應徵、申請",
+   "wrong": [
+    "塗抹",
+    "適用",
+    "運用"
+   ]
+  },
+  {
+   "word": "firm",
+   "q": "He works for a law firm.",
+   "ans": "公司、事務所",
+   "wrong": [
+    "堅定的",
+    "結實的",
+    "穩固的"
+   ]
+  },
+  {
+   "word": "course",
+   "q": "I'm taking a cooking course.",
+   "ans": "課程",
+   "wrong": [
+    "一道菜",
+    "路線",
+    "過程"
+   ]
+  },
+  {
+   "word": "interest",
+   "q": "The bank pays two percent interest.",
+   "ans": "利息",
+   "wrong": [
+    "興趣",
+    "關心",
+    "嗜好"
+   ]
+  },
+  {
+   "word": "raise",
+   "q": "After one year, the company gave him a raise.",
+   "ans": "加薪",
+   "wrong": [
+    "舉手",
+    "撫養",
+    "募款"
+   ]
+  },
+  {
+   "word": "fire",
+   "q": "The company had to fire ten workers.",
+   "ans": "解僱",
+   "wrong": [
+    "開槍",
+    "火災",
+    "點燃"
+   ]
+  }
+ ],
+ "modal": [
+  {
+   "q": "___ Tom saves every dollar, his sister spends money as soon as she gets it.",
+   "ans": "While",
+   "wrong": [
+    "Because",
+    "So",
+    "During"
+   ],
+   "note": "While A, B：A 是這樣，B 卻是那樣"
+  },
+  {
+   "q": "City jobs often pay more, ___ country life is usually cheaper.",
+   "ans": "whereas",
+   "wrong": [
+    "because",
+    "unless",
+    "so that"
+   ],
+   "note": "A, whereas B：對比兩件事"
+  },
+  {
+   "q": "We should solve the problem now ___ wait until next year.",
+   "ans": "rather than",
+   "wrong": [
+    "more than that",
+    "instead",
+    "so that"
+   ],
+   "note": "A rather than B：要 A，不要 B"
+  },
+  {
+   "q": "She decided to walk ___ than take a crowded bus.",
+   "ans": "rather",
+   "wrong": [
+    "more",
+    "other",
+    "better"
+   ],
+   "note": "rather than＝而不是"
+  },
+  {
+   "q": "The harder you practice, ___ you become.",
+   "ans": "the better",
+   "wrong": [
+    "better",
+    "the best",
+    "the more good"
+   ],
+   "note": "The＋比較級, the＋比較級：越…就越…"
+  },
+  {
+   "q": "___ people apply, the fiercer the competition is.",
+   "ans": "The more",
+   "wrong": [
+    "More",
+    "The most",
+    "The many"
+   ],
+   "note": "The more…, the＋比較級…"
+  },
+  {
+   "q": "The storm cut the power, ___ the whole town in the dark.",
+   "ans": "leaving",
+   "wrong": [
+    "left",
+    "leaves",
+    "to leaving"
+   ],
+   "note": "…, leaving＋受詞：前面的事造成的結果"
+  },
+  {
+   "q": "The company raised salaries, ___ its workers very happy.",
+   "ans": "making",
+   "wrong": [
+    "made",
+    "makes",
+    "to making"
+   ],
+   "note": "…, making＋受詞＋形容詞"
+  },
+  {
+   "q": "What matters is not how long you study ___ how much you learn.",
+   "ans": "but",
+   "wrong": [
+    "than",
+    "or",
+    "and"
+   ],
+   "note": "not A but B：不是 A，而是 B"
+  },
+  {
+   "q": "The key to speaking well is not talent ___ practice.",
+   "ans": "but",
+   "wrong": [
+    "than",
+    "so",
+    "because"
+   ],
+   "note": "not A but B"
+  },
+  {
+   "q": "Our picnic depends ___ whether the weather is good.",
+   "ans": "on",
+   "wrong": [
+    "of",
+    "in",
+    "with"
+   ],
+   "note": "depend on whether…：取決於是否…"
+  },
+  {
+   "q": "Getting the job depends on ___ you can speak English well.",
+   "ans": "whether",
+   "wrong": [
+    "that",
+    "although",
+    "unless"
+   ],
+   "note": "on 後面接 whether 子句"
+  }
+ ]
+}
