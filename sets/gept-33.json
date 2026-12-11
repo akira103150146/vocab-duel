@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 33 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "develop",
+   "pos": "v",
+   "zh": "發展"
+  },
+  {
+   "w": "diamond",
+   "pos": "n",
+   "zh": "鑽石；菱形"
+  },
+  {
+   "w": "difference",
+   "pos": "n",
+   "zh": "差別"
+  },
+  {
+   "w": "different",
+   "pos": "adj",
+   "zh": "不同的"
+  },
+  {
+   "w": "difficult",
+   "pos": "adj",
+   "zh": "困難的"
+  },
+  {
+   "w": "difficulty",
+   "pos": "n",
+   "zh": "困難"
+  },
+  {
+   "w": "dining room",
+   "pos": "n",
+   "zh": "餐廳、飯廳"
+  },
+  {
+   "w": "direct",
+   "pos": "adj",
+   "zh": "直接的"
+  },
+  {
+   "w": "director",
+   "pos": "n",
+   "zh": "導演、主管"
+  },
+  {
+   "w": "disappear",
+   "pos": "v",
+   "zh": "消失"
+  },
+  {
+   "w": "discover",
+   "pos": "v",
+   "zh": "發現"
+  },
+  {
+   "w": "discuss",
+   "pos": "v",
+   "zh": "討論"
+  },
+  {
+   "w": "discussion",
+   "pos": "n",
+   "zh": "討論"
+  },
+  {
+   "w": "dishonest",
+   "pos": "adj",
+   "zh": "不誠實的"
+  },
+  {
+   "w": "distance",
+   "pos": "n",
+   "zh": "距離"
+  },
+  {
+   "w": "divide",
+   "pos": "v",
+   "zh": "分開、劃分"
+  },
+  {
+   "w": "division",
+   "pos": "n",
+   "zh": "分開；部門"
+  },
+  {
+   "w": "dodge ball",
+   "pos": "n",
+   "zh": "躲避球"
+  },
+  {
+   "w": "Double Tenth Day",
+   "pos": "n",
+   "zh": "雙十節"
+  },
+  {
+   "w": "download",
+   "pos": "v",
+   "zh": "下載"
+  },
+  {
+   "w": "dragon",
+   "pos": "n",
+   "zh": "龍"
+  },
+  {
+   "w": "Dragon Boat Festival",
+   "pos": "n",
+   "zh": "端午節"
+  },
+  {
+   "w": "drama",
+   "pos": "n",
+   "zh": "戲劇"
+  },
+  {
+   "w": "during",
+   "pos": "prep",
+   "zh": "在…期間"
+  },
+  {
+   "w": "eastern",
+   "pos": "adj",
+   "zh": "東方的"
+  },
+  {
+   "w": "education",
+   "pos": "n",
+   "zh": "教育"
+  },
+  {
+   "w": "effect",
+   "pos": "n",
+   "zh": "結果、效果；達到…的效果"
+  },
+  {
+   "w": "effective",
+   "pos": "adj",
+   "zh": "有效的"
+  },
+  {
+   "w": "effort",
+   "pos": "n",
+   "zh": "努力"
+  },
+  {
+   "w": "election",
+   "pos": "n",
+   "zh": "選舉"
+  },
+  {
+   "w": "electric",
+   "pos": "adj",
+   "zh": "電的"
+  },
+  {
+   "w": "element",
+   "pos": "n",
+   "zh": "元素、要素"
+  },
+  {
+   "w": "elementary school",
+   "pos": "n",
+   "zh": "小學"
+  },
+  {
+   "w": "embarrass",
+   "pos": "v",
+   "zh": "使尷尬"
+  },
+  {
+   "w": "emphasize",
+   "pos": "v",
+   "zh": "強調"
+  },
+  {
+   "w": "employ",
+   "pos": "v",
+   "zh": "雇用"
+  },
+  {
+   "w": "encourage",
+   "pos": "v",
+   "zh": "鼓勵"
+  },
+  {
+   "w": "energy",
+   "pos": "n",
+   "zh": "活力、精力；能源"
+  },
+  {
+   "w": "engine",
+   "pos": "n",
+   "zh": "引擎"
+  },
+  {
+   "w": "entire",
+   "pos": "adj",
+   "zh": "全部的"
+  },
+  {
+   "w": "entrance",
+   "pos": "n",
+   "zh": "入口"
+  },
+  {
+   "w": "environment",
+   "pos": "n",
+   "zh": "環境"
+  },
+  {
+   "w": "error",
+   "pos": "n",
+   "zh": "錯誤"
+  },
+  {
+   "w": "especially",
+   "pos": "adv",
+   "zh": "尤其"
+  },
+  {
+   "w": "everywhere",
+   "pos": "adv",
+   "zh": "到處"
+  },
+  {
+   "w": "examine",
+   "pos": "v",
+   "zh": "檢查"
+  },
+  {
+   "w": "example",
+   "pos": "n",
+   "zh": "例子"
+  },
+  {
+   "w": "excellent",
+   "pos": "adj",
+   "zh": "傑出的"
+  },
+  {
+   "w": "except",
+   "pos": "conj",
+   "zh": "除…之外"
+  },
+  {
+   "w": "excite",
+   "pos": "v",
+   "zh": "使興奮"
+  },
+  {
+   "w": "explain",
+   "pos": "v",
+   "zh": "解釋"
+  },
+  {
+   "w": "export",
+   "pos": "n",
+   "zh": "出口、輸出"
+  },
+  {
+   "w": "express",
+   "pos": "v",
+   "zh": "表達"
+  },
+  {
+   "w": "failure",
+   "pos": "n",
+   "zh": "失敗、故障"
+  },
+  {
+   "w": "famous",
+   "pos": "adj",
+   "zh": "著名的"
+  }
+ ]
+}

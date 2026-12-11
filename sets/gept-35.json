@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 35 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "Hong Kong",
+   "pos": "n",
+   "zh": "香港"
+  },
+  {
+   "w": "horrible",
+   "pos": "adj",
+   "zh": "可怕的"
+  },
+  {
+   "w": "hostess",
+   "pos": "n",
+   "zh": "女主人"
+  },
+  {
+   "w": "hot dog",
+   "pos": "n",
+   "zh": "熱狗"
+  },
+  {
+   "w": "Hualian",
+   "pos": "n",
+   "zh": "花蓮"
+  },
+  {
+   "w": "humble",
+   "pos": "adj",
+   "zh": "謙虛的"
+  },
+  {
+   "w": "humorous",
+   "pos": "adj",
+   "zh": "幽默的"
+  },
+  {
+   "w": "hunger",
+   "pos": "n",
+   "zh": "飢餓"
+  },
+  {
+   "w": "hungry",
+   "pos": "adj",
+   "zh": "飢餓的"
+  },
+  {
+   "w": "ice cream",
+   "pos": "n",
+   "zh": "冰淇淋"
+  },
+  {
+   "w": "ignore",
+   "pos": "v",
+   "zh": "忽視"
+  },
+  {
+   "w": "image",
+   "pos": "n",
+   "zh": "形象"
+  },
+  {
+   "w": "imagine",
+   "pos": "v",
+   "zh": "想像"
+  },
+  {
+   "w": "import",
+   "pos": "n",
+   "zh": "進口商品；進口、引進"
+  },
+  {
+   "w": "importance",
+   "pos": "n",
+   "zh": "重要(性)"
+  },
+  {
+   "w": "important",
+   "pos": "adj",
+   "zh": "重要的"
+  },
+  {
+   "w": "improve",
+   "pos": "v",
+   "zh": "改進"
+  },
+  {
+   "w": "include",
+   "pos": "v",
+   "zh": "包含"
+  },
+  {
+   "w": "including",
+   "pos": "prep",
+   "zh": "包含"
+  },
+  {
+   "w": "income",
+   "pos": "n",
+   "zh": "收入"
+  },
+  {
+   "w": "increase",
+   "pos": "v",
+   "zh": "增大、增加、增強；（數量或尺寸）增加、增長"
+  },
+  {
+   "w": "independent",
+   "pos": "adj",
+   "zh": "獨立的"
+  },
+  {
+   "w": "indicate",
+   "pos": "v",
+   "zh": "指示"
+  },
+  {
+   "w": "individual",
+   "pos": "adj",
+   "zh": "個人的；個體"
+  },
+  {
+   "w": "industry",
+   "pos": "n",
+   "zh": "產業"
+  },
+  {
+   "w": "influence",
+   "pos": "n",
+   "zh": "影響；影響、作用、有影響力的人或物"
+  },
+  {
+   "w": "insist",
+   "pos": "v",
+   "zh": "堅持"
+  },
+  {
+   "w": "inspire",
+   "pos": "v",
+   "zh": "給…靈感"
+  },
+  {
+   "w": "instance",
+   "pos": "n",
+   "zh": "例子"
+  },
+  {
+   "w": "instant",
+   "pos": "adj",
+   "zh": "立即的；剎那"
+  },
+  {
+   "w": "instrument",
+   "pos": "n",
+   "zh": "樂器"
+  },
+  {
+   "w": "intelligent",
+   "pos": "adj",
+   "zh": "有才智的"
+  },
+  {
+   "w": "international",
+   "pos": "adj",
+   "zh": "國際性的"
+  },
+  {
+   "w": "interrupt",
+   "pos": "v",
+   "zh": "打斷(說話)"
+  },
+  {
+   "w": "interview",
+   "pos": "n",
+   "zh": "面談"
+  },
+  {
+   "w": "introduce",
+   "pos": "v",
+   "zh": "介紹、引進"
+  },
+  {
+   "w": "investigate",
+   "pos": "v",
+   "zh": "調查"
+  },
+  {
+   "w": "item",
+   "pos": "n",
+   "zh": "項目"
+  },
+  {
+   "w": "junior high school",
+   "pos": "n",
+   "zh": "國中、國民中學"
+  },
+  {
+   "w": "Kaohsiung",
+   "pos": "n",
+   "zh": "高雄"
+  },
+  {
+   "w": "kilogram",
+   "pos": "n",
+   "zh": "公斤"
+  },
+  {
+   "w": "kilometer",
+   "pos": "n",
+   "zh": "公里"
+  },
+  {
+   "w": "kingdom",
+   "pos": "n",
+   "zh": "王國"
+  },
+  {
+   "w": "knowledge",
+   "pos": "n",
+   "zh": "知識"
+  },
+  {
+   "w": "language",
+   "pos": "n",
+   "zh": "語言"
+  },
+  {
+   "w": "Lantern Festival",
+   "pos": "n",
+   "zh": "元宵節"
+  },
+  {
+   "w": "latest",
+   "pos": "adj",
+   "zh": "最新的"
+  },
+  {
+   "w": "leadership",
+   "pos": "n",
+   "zh": "領導(能力)"
+  },
+  {
+   "w": "left-hand",
+   "pos": "adj",
+   "zh": "左手的、左邊的"
+  },
+  {
+   "w": "legal",
+   "pos": "adj",
+   "zh": "合法的"
+  },
+  {
+   "w": "length",
+   "pos": "n",
+   "zh": "長度"
+  },
+  {
+   "w": "likely",
+   "pos": "adj",
+   "zh": "很可能"
+  },
+  {
+   "w": "link",
+   "pos": "n",
+   "zh": "連結"
+  },
+  {
+   "w": "liquid",
+   "pos": "n",
+   "zh": "液體；液態的、流動的"
+  },
+  {
+   "w": "living room",
+   "pos": "n",
+   "zh": "客廳"
+  }
+ ]
+}

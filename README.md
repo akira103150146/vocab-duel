@@ -37,7 +37,7 @@ git add -A && git commit -m "add lesson2" && git push
 }
 ```
 
-- `words` 會自動產生「英英解釋」和「中翻英」兩種題；`pos` 用來挑同詞性的干擾選項（adj／v／n）。
+- `words` 會自動產生「英英解釋」和「中翻英」兩種題（沒寫 `def` 的字只出中翻英）；中文意思重疊的字不會互當干擾選項；`labels.form` 可改「詞性變化」按鈕的名稱；`pos` 用來挑同詞性的干擾選項（adj／v／n）。
 - 其他題型每題固定 1 個正解＋3 個 `wrong`。
 - 某一類題型是空陣列，首頁會自動隱藏該題型。
 - 本機測試要用伺服器開（`python -m http.server`），直接點開 html 讀不到 JSON。

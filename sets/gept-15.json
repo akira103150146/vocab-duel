@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 15 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "also",
+   "pos": "adv",
+   "zh": "也、此外"
+  },
+  {
+   "w": "although",
+   "pos": "conj",
+   "zh": "雖然"
+  },
+  {
+   "w": "and",
+   "pos": "conj",
+   "zh": "和、又、加上、接連"
+  },
+  {
+   "w": "as",
+   "pos": "conj",
+   "zh": "因為、當...時、以...的方式"
+  },
+  {
+   "w": "because",
+   "pos": "conj",
+   "zh": "因為"
+  },
+  {
+   "w": "both",
+   "pos": "adv",
+   "zh": "兩個、兩者、雙方"
+  },
+  {
+   "w": "but",
+   "pos": "adv",
+   "zh": "只有、僅僅；但是；除…以外"
+  },
+  {
+   "w": "camera",
+   "pos": "n",
+   "zh": "照相機"
+  },
+  {
+   "w": "cartoon",
+   "pos": "n",
+   "zh": "卡通"
+  },
+  {
+   "w": "comic",
+   "pos": "adj",
+   "zh": "滑稽的、好笑的"
+  },
+  {
+   "w": "drum",
+   "pos": "n",
+   "zh": "鼓"
+  },
+  {
+   "w": "either",
+   "pos": "adv",
+   "zh": "也(否定句)"
+  },
+  {
+   "w": "enjoy",
+   "pos": "v",
+   "zh": "享受"
+  },
+  {
+   "w": "flute",
+   "pos": "n",
+   "zh": "長笛"
+  },
+  {
+   "w": "fry",
+   "pos": "v",
+   "zh": "炒、炸；油炸物"
+  },
+  {
+   "w": "fun",
+   "pos": "n",
+   "zh": "樂趣；有趣的"
+  },
+  {
+   "w": "gas",
+   "pos": "n",
+   "zh": "瓦斯、氣體"
+  },
+  {
+   "w": "God",
+   "pos": "n",
+   "zh": "神、上帝"
+  },
+  {
+   "w": "guitar",
+   "pos": "n",
+   "zh": "吉他"
+  },
+  {
+   "w": "gun",
+   "pos": "n",
+   "zh": "槍"
+  },
+  {
+   "w": "hate",
+   "pos": "v",
+   "zh": "厭惡"
+  },
+  {
+   "w": "hobby",
+   "pos": "n",
+   "zh": "啫好"
+  },
+  {
+   "w": "however",
+   "pos": "adv",
+   "zh": "然而、但是；不管怎樣、無論如何"
+  },
+  {
+   "w": "if",
+   "pos": "conj",
+   "zh": "如果"
+  },
+  {
+   "w": "interest",
+   "pos": "n",
+   "zh": "興趣；使感興趣"
+  },
+  {
+   "w": "jazz",
+   "pos": "n",
+   "zh": "爵士樂"
+  },
+  {
+   "w": "least",
+   "pos": "adv",
+   "zh": "最少、最小"
+  },
+  {
+   "w": "less",
+   "pos": "adv",
+   "zh": "較少(地)"
+  },
+  {
+   "w": "like",
+   "pos": "prep",
+   "zh": "像、如"
+  },
+  {
+   "w": "love",
+   "pos": "v",
+   "zh": "愛"
+  },
+  {
+   "w": "magazine",
+   "pos": "n",
+   "zh": "雜誌"
+  },
+  {
+   "w": "many",
+   "pos": "adj",
+   "zh": "許多（的）"
+  },
+  {
+   "w": "more",
+   "pos": "adv",
+   "zh": "更；更多(的)"
+  },
+  {
+   "w": "most",
+   "pos": "adv",
+   "zh": "最"
+  },
+  {
+   "w": "much",
+   "pos": "pron",
+   "zh": "很多"
+  },
+  {
+   "w": "music",
+   "pos": "n",
+   "zh": "音樂"
+  },
+  {
+   "w": "neither",
+   "pos": "adv",
+   "zh": "兩者皆不"
+  },
+  {
+   "w": "or",
+   "pos": "conj",
+   "zh": "或、否則"
+  },
+  {
+   "w": "piano",
+   "pos": "n",
+   "zh": "鋼琴"
+  },
+  {
+   "w": "prefer",
+   "pos": "v",
+   "zh": "較喜歡、偏好"
+  },
+  {
+   "w": "puzzle",
+   "pos": "n",
+   "zh": "拼圖"
+  },
+  {
+   "w": "radio",
+   "pos": "n",
+   "zh": "收音機、廣播節目"
+  },
+  {
+   "w": "since",
+   "pos": "conj",
+   "zh": "從...以來；自從；從此、此後"
+  },
+  {
+   "w": "so",
+   "pos": "adv",
+   "zh": "如此"
+  },
+  {
+   "w": "song",
+   "pos": "n",
+   "zh": "歌曲"
+  },
+  {
+   "w": "than",
+   "pos": "conj",
+   "zh": "比"
+  },
+  {
+   "w": "though",
+   "pos": "conj",
+   "zh": "雖然；還是"
+  },
+  {
+   "w": "too",
+   "pos": "adv",
+   "zh": "也"
+  },
+  {
+   "w": "trumpet",
+   "pos": "n",
+   "zh": "小號"
+  },
+  {
+   "w": "TV",
+   "pos": "n",
+   "zh": "電視"
+  },
+  {
+   "w": "until",
+   "pos": "conj",
+   "zh": "直到"
+  },
+  {
+   "w": "video",
+   "pos": "n",
+   "zh": "錄影帶、錄影；錄影"
+  },
+  {
+   "w": "violin",
+   "pos": "n",
+   "zh": "小提琴"
+  },
+  {
+   "w": "while",
+   "pos": "conj",
+   "zh": "當...時候、然而"
+  },
+  {
+   "w": "worst",
+   "pos": "adj",
+   "zh": "最差的；最差地"
+  }
+ ]
+}

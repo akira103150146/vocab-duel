@@ -1,0 +1,306 @@
+{
+ "title": "英檢初級單字　第 01 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "actor",
+   "pos": "n",
+   "zh": "演員"
+  },
+  {
+   "w": "actress",
+   "pos": "n",
+   "zh": "女演員"
+  },
+  {
+   "w": "am",
+   "pos": "v",
+   "zh": "(主語為第一人稱單數)是"
+  },
+  {
+   "w": "America",
+   "pos": "n",
+   "zh": "美國、美洲"
+  },
+  {
+   "w": "American",
+   "pos": "adj",
+   "zh": "美國的、美洲的；美國人"
+  },
+  {
+   "w": "are",
+   "pos": "v",
+   "zh": "(主詞為we、you、they的現在式)是"
+  },
+  {
+   "w": "artist",
+   "pos": "n",
+   "zh": "藝術家、畫家"
+  },
+  {
+   "w": "Asia",
+   "pos": "n",
+   "zh": "亞洲"
+  },
+  {
+   "w": "Asian",
+   "pos": "adj",
+   "zh": "亞洲的、亞洲人的；亞洲人"
+  },
+  {
+   "w": "Australia",
+   "pos": "n",
+   "zh": "澳洲"
+  },
+  {
+   "w": "banker",
+   "pos": "n",
+   "zh": "銀行家、莊家"
+  },
+  {
+   "w": "barber",
+   "pos": "n",
+   "zh": "理髮師"
+  },
+  {
+   "w": "be",
+   "pos": "v",
+   "zh": "是(助動詞)"
+  },
+  {
+   "w": "Britain",
+   "pos": "n",
+   "zh": "英國"
+  },
+  {
+   "w": "Canada",
+   "pos": "n",
+   "zh": "加拿大"
+  },
+  {
+   "w": "China",
+   "pos": "n",
+   "zh": "中國"
+  },
+  {
+   "w": "Chinese",
+   "pos": "n",
+   "zh": "中文、中國人；中國的、中國人的"
+  },
+  {
+   "w": "England",
+   "pos": "n",
+   "zh": "英格蘭"
+  },
+  {
+   "w": "English",
+   "pos": "adj",
+   "zh": "英語的、英格蘭的；英語"
+  },
+  {
+   "w": "Europe",
+   "pos": "n",
+   "zh": "歐洲"
+  },
+  {
+   "w": "European",
+   "pos": "adj",
+   "zh": "歐洲(人)的；歐洲人"
+  },
+  {
+   "w": "France",
+   "pos": "n",
+   "zh": "法國"
+  },
+  {
+   "w": "Germany",
+   "pos": "n",
+   "zh": "德國"
+  },
+  {
+   "w": "he",
+   "pos": "pron",
+   "zh": "他"
+  },
+  {
+   "w": "hello",
+   "pos": "n",
+   "zh": "哈囉(問候語)"
+  },
+  {
+   "w": "her",
+   "pos": "determiner",
+   "zh": "她、她的"
+  },
+  {
+   "w": "hers",
+   "pos": "pron",
+   "zh": "她的"
+  },
+  {
+   "w": "hey",
+   "pos": "interj",
+   "zh": "喂"
+  },
+  {
+   "w": "hi",
+   "pos": "interj",
+   "zh": "嗨(問候語)"
+  },
+  {
+   "w": "him",
+   "pos": "pron",
+   "zh": "他"
+  },
+  {
+   "w": "his",
+   "pos": "determiner",
+   "zh": "他的"
+  },
+  {
+   "w": "I",
+   "pos": "pron",
+   "zh": "我"
+  },
+  {
+   "w": "is",
+   "pos": "v",
+   "zh": "(Be動詞)是"
+  },
+  {
+   "w": "it",
+   "pos": "pron",
+   "zh": "它"
+  },
+  {
+   "w": "its",
+   "pos": "determiner",
+   "zh": "它的"
+  },
+  {
+   "w": "Japan",
+   "pos": "n",
+   "zh": "日本"
+  },
+  {
+   "w": "Japanese",
+   "pos": "adj",
+   "zh": "日本的；日本人、日語"
+  },
+  {
+   "w": "Korea",
+   "pos": "n",
+   "zh": "韓國"
+  },
+  {
+   "w": "Korean",
+   "pos": "adj",
+   "zh": "韓國的；韓國人"
+  },
+  {
+   "w": "ma'am",
+   "pos": "n",
+   "zh": "夫人"
+  },
+  {
+   "w": "me",
+   "pos": "pron",
+   "zh": "我"
+  },
+  {
+   "w": "my",
+   "pos": "determiner",
+   "zh": "我的"
+  },
+  {
+   "w": "our",
+   "pos": "determiner",
+   "zh": "我們的"
+  },
+  {
+   "w": "ours",
+   "pos": "pron",
+   "zh": "我們的"
+  },
+  {
+   "w": "Philippines",
+   "pos": "n",
+   "zh": "菲律賓"
+  },
+  {
+   "w": "Russia",
+   "pos": "n",
+   "zh": "俄國"
+  },
+  {
+   "w": "she",
+   "pos": "pron",
+   "zh": "她"
+  },
+  {
+   "w": "Singapore",
+   "pos": "n",
+   "zh": "新加坡"
+  },
+  {
+   "w": "sir",
+   "pos": "n",
+   "zh": "先生"
+  },
+  {
+   "w": "Taiwan",
+   "pos": "n",
+   "zh": "臺灣"
+  },
+  {
+   "w": "Taiwanese",
+   "pos": "adj",
+   "zh": "臺灣(人)的；臺灣人"
+  },
+  {
+   "w": "their",
+   "pos": "determiner",
+   "zh": "他們的"
+  },
+  {
+   "w": "them",
+   "pos": "pron",
+   "zh": "他們"
+  },
+  {
+   "w": "they",
+   "pos": "pron",
+   "zh": "他們"
+  },
+  {
+   "w": "us",
+   "pos": "pron",
+   "zh": "我們"
+  },
+  {
+   "w": "USA",
+   "pos": "n",
+   "zh": "美國"
+  },
+  {
+   "w": "we",
+   "pos": "pron",
+   "zh": "我們"
+  },
+  {
+   "w": "you",
+   "pos": "pron",
+   "zh": "你"
+  },
+  {
+   "w": "your",
+   "pos": "determiner",
+   "zh": "你的"
+  },
+  {
+   "w": "yours",
+   "pos": "pron",
+   "zh": "你的"
+  }
+ ]
+}

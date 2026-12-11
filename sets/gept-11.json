@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 11 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "abroad",
+   "pos": "adv",
+   "zh": "在國外、到國外"
+  },
+  {
+   "w": "airplane",
+   "pos": "n",
+   "zh": "飛機"
+  },
+  {
+   "w": "always",
+   "pos": "adv",
+   "zh": "總是、一直"
+  },
+  {
+   "w": "arrive",
+   "pos": "v",
+   "zh": "到達、來臨"
+  },
+  {
+   "w": "beach",
+   "pos": "n",
+   "zh": "海灘、湖濱"
+  },
+  {
+   "w": "boat",
+   "pos": "n",
+   "zh": "船"
+  },
+  {
+   "w": "bus",
+   "pos": "n",
+   "zh": "公車、大客車"
+  },
+  {
+   "w": "camp",
+   "pos": "n",
+   "zh": "營地、兵營、陣營；露營、紮營"
+  },
+  {
+   "w": "eighteen",
+   "pos": "number",
+   "zh": "十八"
+  },
+  {
+   "w": "eighty",
+   "pos": "number",
+   "zh": "八十"
+  },
+  {
+   "w": "fifty",
+   "pos": "number",
+   "zh": "五十"
+  },
+  {
+   "w": "first",
+   "pos": "adj",
+   "zh": "首先"
+  },
+  {
+   "w": "flight",
+   "pos": "n",
+   "zh": "航程、班機"
+  },
+  {
+   "w": "fly",
+   "pos": "v",
+   "zh": "飛"
+  },
+  {
+   "w": "foreign",
+   "pos": "adj",
+   "zh": "外國的"
+  },
+  {
+   "w": "foreigner",
+   "pos": "n",
+   "zh": "外國人"
+  },
+  {
+   "w": "forty",
+   "pos": "number",
+   "zh": "四十"
+  },
+  {
+   "w": "guide",
+   "pos": "n",
+   "zh": "嚮導；引導"
+  },
+  {
+   "w": "holiday",
+   "pos": "n",
+   "zh": "假日"
+  },
+  {
+   "w": "hundred",
+   "pos": "number",
+   "zh": "一百"
+  },
+  {
+   "w": "island",
+   "pos": "n",
+   "zh": "島嶼"
+  },
+  {
+   "w": "lake",
+   "pos": "n",
+   "zh": "湖"
+  },
+  {
+   "w": "leave",
+   "pos": "v",
+   "zh": "離開；假期"
+  },
+  {
+   "w": "million",
+   "pos": "number",
+   "zh": "百萬"
+  },
+  {
+   "w": "mountain",
+   "pos": "n",
+   "zh": "山"
+  },
+  {
+   "w": "MRT",
+   "pos": "n",
+   "zh": "捷運"
+  },
+  {
+   "w": "nineteen",
+   "pos": "number",
+   "zh": "十九"
+  },
+  {
+   "w": "ninety",
+   "pos": "number",
+   "zh": "九十"
+  },
+  {
+   "w": "ocean",
+   "pos": "n",
+   "zh": "海洋"
+  },
+  {
+   "w": "often",
+   "pos": "adv",
+   "zh": "時常"
+  },
+  {
+   "w": "overseas",
+   "pos": "adj",
+   "zh": "在國外"
+  },
+  {
+   "w": "picnic",
+   "pos": "n",
+   "zh": "野餐；去野餐"
+  },
+  {
+   "w": "plane",
+   "pos": "n",
+   "zh": "飛機"
+  },
+  {
+   "w": "river",
+   "pos": "n",
+   "zh": "河"
+  },
+  {
+   "w": "sail",
+   "pos": "v",
+   "zh": "航行"
+  },
+  {
+   "w": "sea",
+   "pos": "n",
+   "zh": "海洋"
+  },
+  {
+   "w": "seldom",
+   "pos": "adv",
+   "zh": "不常、很少"
+  },
+  {
+   "w": "seventy",
+   "pos": "number",
+   "zh": "七十"
+  },
+  {
+   "w": "ship",
+   "pos": "n",
+   "zh": "(航海的)大船、艦"
+  },
+  {
+   "w": "sixty",
+   "pos": "number",
+   "zh": "六十"
+  },
+  {
+   "w": "sometimes",
+   "pos": "adv",
+   "zh": "有時候"
+  },
+  {
+   "w": "subway",
+   "pos": "n",
+   "zh": "地下鐵"
+  },
+  {
+   "w": "taxi",
+   "pos": "n",
+   "zh": "計程車"
+  },
+  {
+   "w": "tent",
+   "pos": "n",
+   "zh": "帳篷"
+  },
+  {
+   "w": "third",
+   "pos": "adj",
+   "zh": "第三的；居第三位；第三位"
+  },
+  {
+   "w": "thirty",
+   "pos": "number",
+   "zh": "三十"
+  },
+  {
+   "w": "thousand",
+   "pos": "number",
+   "zh": "千"
+  },
+  {
+   "w": "ticket",
+   "pos": "n",
+   "zh": "票、罰單"
+  },
+  {
+   "w": "train",
+   "pos": "n",
+   "zh": "火車"
+  },
+  {
+   "w": "travel",
+   "pos": "v",
+   "zh": "旅行"
+  },
+  {
+   "w": "trip",
+   "pos": "n",
+   "zh": "旅行"
+  },
+  {
+   "w": "twenty",
+   "pos": "number",
+   "zh": "二十"
+  },
+  {
+   "w": "usually",
+   "pos": "adv",
+   "zh": "通常"
+  },
+  {
+   "w": "vacation",
+   "pos": "n",
+   "zh": "假期；度假"
+  },
+  {
+   "w": "visit",
+   "pos": "v",
+   "zh": "拜訪"
+  }
+ ]
+}

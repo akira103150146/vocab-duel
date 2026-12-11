@@ -1,0 +1,306 @@
+{
+ "title": "英檢初級單字　第 06 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "beard",
+   "pos": "n",
+   "zh": "鬍鬚"
+  },
+  {
+   "w": "beautiful",
+   "pos": "adj",
+   "zh": "美麗的、極好的"
+  },
+  {
+   "w": "belt",
+   "pos": "n",
+   "zh": "腰帶"
+  },
+  {
+   "w": "big",
+   "pos": "adj",
+   "zh": "大的、年齡較大的、重大的"
+  },
+  {
+   "w": "black",
+   "pos": "adj",
+   "zh": "黑色的；黑色"
+  },
+  {
+   "w": "blouse",
+   "pos": "n",
+   "zh": "女襯衫"
+  },
+  {
+   "w": "blue",
+   "pos": "adj",
+   "zh": "藍色的；藍色"
+  },
+  {
+   "w": "brown",
+   "pos": "adj",
+   "zh": "棕褐色的；棕褐色；(把食物)炒成褐色"
+  },
+  {
+   "w": "cap",
+   "pos": "n",
+   "zh": "便帽、蓋；用...覆蓋頂部"
+  },
+  {
+   "w": "chubby",
+   "pos": "adj",
+   "zh": "圓胖的"
+  },
+  {
+   "w": "coat",
+   "pos": "n",
+   "zh": "外套、大衣"
+  },
+  {
+   "w": "cute",
+   "pos": "adj",
+   "zh": "可愛的"
+  },
+  {
+   "w": "ear",
+   "pos": "n",
+   "zh": "耳"
+  },
+  {
+   "w": "eye",
+   "pos": "n",
+   "zh": "眼睛"
+  },
+  {
+   "w": "face",
+   "pos": "n",
+   "zh": "臉；面對"
+  },
+  {
+   "w": "fat",
+   "pos": "adj",
+   "zh": "肥胖的；脂肪"
+  },
+  {
+   "w": "glove",
+   "pos": "n",
+   "zh": "手套"
+  },
+  {
+   "w": "gold",
+   "pos": "n",
+   "zh": "金、金子、金色"
+  },
+  {
+   "w": "golden",
+   "pos": "adj",
+   "zh": "金色的"
+  },
+  {
+   "w": "gray",
+   "pos": "adj",
+   "zh": "灰色的；灰色"
+  },
+  {
+   "w": "green",
+   "pos": "adj",
+   "zh": "綠色的；綠色"
+  },
+  {
+   "w": "hair",
+   "pos": "n",
+   "zh": "頭髮"
+  },
+  {
+   "w": "handkerchief",
+   "pos": "n",
+   "zh": "手帕"
+  },
+  {
+   "w": "handsome",
+   "pos": "adj",
+   "zh": "英俊的"
+  },
+  {
+   "w": "hat",
+   "pos": "n",
+   "zh": "帽子"
+  },
+  {
+   "w": "jacket",
+   "pos": "n",
+   "zh": "夾克"
+  },
+  {
+   "w": "jeans",
+   "pos": "n",
+   "zh": "牛仔褲"
+  },
+  {
+   "w": "long",
+   "pos": "adj",
+   "zh": "長的、久的；長久地"
+  },
+  {
+   "w": "necklace",
+   "pos": "n",
+   "zh": "項鏈"
+  },
+  {
+   "w": "nose",
+   "pos": "n",
+   "zh": "鼻子"
+  },
+  {
+   "w": "old",
+   "pos": "adj",
+   "zh": "老的"
+  },
+  {
+   "w": "orange",
+   "pos": "n",
+   "zh": "柳橙；橙色(的)"
+  },
+  {
+   "w": "pajamas",
+   "pos": "n",
+   "zh": "睡衣"
+  },
+  {
+   "w": "pants",
+   "pos": "n",
+   "zh": "褲子"
+  },
+  {
+   "w": "pink",
+   "pos": "adj",
+   "zh": "粉紅色的；粉紅色"
+  },
+  {
+   "w": "pretty",
+   "pos": "adj",
+   "zh": "漂亮的"
+  },
+  {
+   "w": "purple",
+   "pos": "adj",
+   "zh": "紫色(的)"
+  },
+  {
+   "w": "red",
+   "pos": "adj",
+   "zh": "紅色(的)"
+  },
+  {
+   "w": "scarf",
+   "pos": "n",
+   "zh": "圍巾"
+  },
+  {
+   "w": "shirt",
+   "pos": "n",
+   "zh": "襯衫"
+  },
+  {
+   "w": "shoe",
+   "pos": "n",
+   "zh": "鞋"
+  },
+  {
+   "w": "short",
+   "pos": "adj",
+   "zh": "矮的、短的、缺乏的"
+  },
+  {
+   "w": "silver",
+   "pos": "n",
+   "zh": "銀；銀質的、銀色的"
+  },
+  {
+   "w": "skinny",
+   "pos": "adj",
+   "zh": "很瘦的"
+  },
+  {
+   "w": "skirt",
+   "pos": "n",
+   "zh": "裙子"
+  },
+  {
+   "w": "slim",
+   "pos": "adj",
+   "zh": "苗條的"
+  },
+  {
+   "w": "small",
+   "pos": "adj",
+   "zh": "小的"
+  },
+  {
+   "w": "sweater",
+   "pos": "n",
+   "zh": "毛衣"
+  },
+  {
+   "w": "swimsuit",
+   "pos": "n",
+   "zh": "泳衣"
+  },
+  {
+   "w": "T-shirt",
+   "pos": "n",
+   "zh": "圓領汗衫"
+  },
+  {
+   "w": "tall",
+   "pos": "adj",
+   "zh": "高的"
+  },
+  {
+   "w": "thin",
+   "pos": "adj",
+   "zh": "瘦的"
+  },
+  {
+   "w": "trousers",
+   "pos": "n",
+   "zh": "褲子"
+  },
+  {
+   "w": "ugly",
+   "pos": "adj",
+   "zh": "醜陋的"
+  },
+  {
+   "w": "underwear",
+   "pos": "n",
+   "zh": "內衣"
+  },
+  {
+   "w": "uniform",
+   "pos": "n",
+   "zh": "制服；一致的"
+  },
+  {
+   "w": "vest",
+   "pos": "n",
+   "zh": "背心"
+  },
+  {
+   "w": "white",
+   "pos": "adj",
+   "zh": "白色的；白色"
+  },
+  {
+   "w": "yellow",
+   "pos": "adj",
+   "zh": "黃色的；黃色"
+  },
+  {
+   "w": "young",
+   "pos": "adj",
+   "zh": "年輕的；年輕人"
+  }
+ ]
+}

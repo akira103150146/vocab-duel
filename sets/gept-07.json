@@ -1,0 +1,306 @@
+{
+ "title": "英檢初級單字　第 07 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "above",
+   "pos": "prep",
+   "zh": "在…上面、超過、大於"
+  },
+  {
+   "w": "apartment",
+   "pos": "n",
+   "zh": "公寓"
+  },
+  {
+   "w": "armchair",
+   "pos": "n",
+   "zh": "扶手椅"
+  },
+  {
+   "w": "at",
+   "pos": "prep",
+   "zh": "在...時刻、在...地點或位置、對著"
+  },
+  {
+   "w": "balcony",
+   "pos": "n",
+   "zh": "陽台、(劇院的)樓座"
+  },
+  {
+   "w": "basement",
+   "pos": "n",
+   "zh": "地下室"
+  },
+  {
+   "w": "bathroom",
+   "pos": "n",
+   "zh": "浴室、廁所"
+  },
+  {
+   "w": "bedroom",
+   "pos": "n",
+   "zh": "臥室"
+  },
+  {
+   "w": "behind",
+   "pos": "prep",
+   "zh": "在…後面；在背後、在原處、落後於"
+  },
+  {
+   "w": "below",
+   "pos": "adv",
+   "zh": "在...下面、低於"
+  },
+  {
+   "w": "bench",
+   "pos": "n",
+   "zh": "長椅"
+  },
+  {
+   "w": "beside",
+   "pos": "prep",
+   "zh": "在...旁邊"
+  },
+  {
+   "w": "between",
+   "pos": "prep",
+   "zh": "在…之間"
+  },
+  {
+   "w": "blanket",
+   "pos": "n",
+   "zh": "毛毯、毯子；以厚層覆蓋"
+  },
+  {
+   "w": "cabinet",
+   "pos": "n",
+   "zh": "櫥櫃"
+  },
+  {
+   "w": "carpet",
+   "pos": "n",
+   "zh": "地毯；用地毯鋪地"
+  },
+  {
+   "w": "ceiling",
+   "pos": "n",
+   "zh": "天花板"
+  },
+  {
+   "w": "closet",
+   "pos": "n",
+   "zh": "衣櫥、壁櫥"
+  },
+  {
+   "w": "couch",
+   "pos": "n",
+   "zh": "沙發"
+  },
+  {
+   "w": "curtain",
+   "pos": "n",
+   "zh": "窗簾、幕布"
+  },
+  {
+   "w": "door",
+   "pos": "n",
+   "zh": "門"
+  },
+  {
+   "w": "downstairs",
+   "pos": "adv",
+   "zh": "朝樓下、在樓下；樓下的"
+  },
+  {
+   "w": "drawer",
+   "pos": "n",
+   "zh": "抽屜"
+  },
+  {
+   "w": "dresser",
+   "pos": "n",
+   "zh": "斗櫃、衣櫃、梳妝台"
+  },
+  {
+   "w": "fence",
+   "pos": "n",
+   "zh": "籬笆"
+  },
+  {
+   "w": "floor",
+   "pos": "n",
+   "zh": "地板、樓層"
+  },
+  {
+   "w": "freezer",
+   "pos": "n",
+   "zh": "冰箱"
+  },
+  {
+   "w": "front",
+   "pos": "n",
+   "zh": "前面；前面的"
+  },
+  {
+   "w": "furniture",
+   "pos": "n",
+   "zh": "傢俱"
+  },
+  {
+   "w": "garage",
+   "pos": "n",
+   "zh": "車庫"
+  },
+  {
+   "w": "garden",
+   "pos": "n",
+   "zh": "花園"
+  },
+  {
+   "w": "hall",
+   "pos": "n",
+   "zh": "禮堂、(大)廳"
+  },
+  {
+   "w": "heater",
+   "pos": "n",
+   "zh": "暖氣機"
+  },
+  {
+   "w": "house",
+   "pos": "n",
+   "zh": "房子；給…房子住(用)"
+  },
+  {
+   "w": "in",
+   "pos": "prep",
+   "zh": "在…裡；在家、在某地；時髦的"
+  },
+  {
+   "w": "inside",
+   "pos": "prep",
+   "zh": "在…裡；裡面的；內部"
+  },
+  {
+   "w": "kitchen",
+   "pos": "n",
+   "zh": "廚房"
+  },
+  {
+   "w": "lamp",
+   "pos": "n",
+   "zh": "燈"
+  },
+  {
+   "w": "microwave",
+   "pos": "n",
+   "zh": "微波(爐)"
+  },
+  {
+   "w": "mirror",
+   "pos": "n",
+   "zh": "鏡子"
+  },
+  {
+   "w": "near",
+   "pos": "prep",
+   "zh": "接近；近的；在附近"
+  },
+  {
+   "w": "on",
+   "pos": "prep",
+   "zh": "在…上"
+  },
+  {
+   "w": "outside",
+   "pos": "prep",
+   "zh": "在外地；外面(的)"
+  },
+  {
+   "w": "oven",
+   "pos": "n",
+   "zh": "烤箱"
+  },
+  {
+   "w": "over",
+   "pos": "prep",
+   "zh": "在…上面；越過；過去的"
+  },
+  {
+   "w": "pillow",
+   "pos": "n",
+   "zh": "枕頭"
+  },
+  {
+   "w": "refrigerator",
+   "pos": "n",
+   "zh": "電冰箱"
+  },
+  {
+   "w": "roof",
+   "pos": "n",
+   "zh": "屋頂"
+  },
+  {
+   "w": "room",
+   "pos": "n",
+   "zh": "房間"
+  },
+  {
+   "w": "sink",
+   "pos": "n",
+   "zh": "水槽"
+  },
+  {
+   "w": "sofa",
+   "pos": "n",
+   "zh": "沙發"
+  },
+  {
+   "w": "stove",
+   "pos": "n",
+   "zh": "爐子"
+  },
+  {
+   "w": "table",
+   "pos": "n",
+   "zh": "桌子"
+  },
+  {
+   "w": "toilet",
+   "pos": "n",
+   "zh": "馬桶、衛生間"
+  },
+  {
+   "w": "tub",
+   "pos": "n",
+   "zh": "盆、桶、浴缸"
+  },
+  {
+   "w": "under",
+   "pos": "prep",
+   "zh": "在…下、低於；在下面"
+  },
+  {
+   "w": "upstairs",
+   "pos": "adv",
+   "zh": "在樓上；樓上的；樓上"
+  },
+  {
+   "w": "wall",
+   "pos": "n",
+   "zh": "牆"
+  },
+  {
+   "w": "window",
+   "pos": "n",
+   "zh": "窗戶"
+  },
+  {
+   "w": "yard",
+   "pos": "n",
+   "zh": "院子"
+  }
+ ]
+}

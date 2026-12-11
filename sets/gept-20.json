@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 20 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "afraid",
+   "pos": "adj",
+   "zh": "害怕的、擔憂的"
+  },
+  {
+   "w": "anger",
+   "pos": "n",
+   "zh": "憤怒、怒氣"
+  },
+  {
+   "w": "angry",
+   "pos": "adj",
+   "zh": "生氣的、憤怒的"
+  },
+  {
+   "w": "bored",
+   "pos": "adj",
+   "zh": "感到無聊的、感到厭煩的"
+  },
+  {
+   "w": "brave",
+   "pos": "adj",
+   "zh": "勇敢的"
+  },
+  {
+   "w": "careful",
+   "pos": "adj",
+   "zh": "小心的、仔細的"
+  },
+  {
+   "w": "careless",
+   "pos": "adj",
+   "zh": "粗心的、不小心的"
+  },
+  {
+   "w": "cereal",
+   "pos": "n",
+   "zh": "穀物、穀類食物"
+  },
+  {
+   "w": "clever",
+   "pos": "adj",
+   "zh": "聰明的、機靈的、精巧的"
+  },
+  {
+   "w": "dessert",
+   "pos": "n",
+   "zh": "甜點"
+  },
+  {
+   "w": "diligent",
+   "pos": "adj",
+   "zh": "勤奮的"
+  },
+  {
+   "w": "dumpling",
+   "pos": "n",
+   "zh": "餃子"
+  },
+  {
+   "w": "emotion",
+   "pos": "n",
+   "zh": "情感、情緒"
+  },
+  {
+   "w": "fear",
+   "pos": "n",
+   "zh": "恐懼、害怕"
+  },
+  {
+   "w": "feeling",
+   "pos": "n",
+   "zh": "感覺、感情"
+  },
+  {
+   "w": "flour",
+   "pos": "n",
+   "zh": "麵粉"
+  },
+  {
+   "w": "friendly",
+   "pos": "adj",
+   "zh": "友善的"
+  },
+  {
+   "w": "generous",
+   "pos": "adj",
+   "zh": "慷慨的、大方的"
+  },
+  {
+   "w": "gentle",
+   "pos": "adj",
+   "zh": "溫和的"
+  },
+  {
+   "w": "glad",
+   "pos": "adj",
+   "zh": "高興的"
+  },
+  {
+   "w": "greedy",
+   "pos": "adj",
+   "zh": "貪心的"
+  },
+  {
+   "w": "guest",
+   "pos": "n",
+   "zh": "客人"
+  },
+  {
+   "w": "happy",
+   "pos": "adj",
+   "zh": "快樂的"
+  },
+  {
+   "w": "herself",
+   "pos": "pron",
+   "zh": "她自己"
+  },
+  {
+   "w": "himself",
+   "pos": "pron",
+   "zh": "他自己"
+  },
+  {
+   "w": "honest",
+   "pos": "adj",
+   "zh": "誠實的"
+  },
+  {
+   "w": "host",
+   "pos": "n",
+   "zh": "主人、主辦；作東"
+  },
+  {
+   "w": "itself",
+   "pos": "pron",
+   "zh": "它自己"
+  },
+  {
+   "w": "jealous",
+   "pos": "adj",
+   "zh": "妒忌的"
+  },
+  {
+   "w": "joy",
+   "pos": "n",
+   "zh": "歡樂"
+  },
+  {
+   "w": "kind",
+   "pos": "adj",
+   "zh": "仁慈、親切的"
+  },
+  {
+   "w": "lazy",
+   "pos": "adj",
+   "zh": "懶惰的"
+  },
+  {
+   "w": "lonely",
+   "pos": "adj",
+   "zh": "寂寞的"
+  },
+  {
+   "w": "myself",
+   "pos": "pron",
+   "zh": "我自己"
+  },
+  {
+   "w": "naughty",
+   "pos": "adj",
+   "zh": "淘氣的"
+  },
+  {
+   "w": "neighbor",
+   "pos": "n",
+   "zh": "鄰居；與…為鄰"
+  },
+  {
+   "w": "nervous",
+   "pos": "adj",
+   "zh": "緊張的"
+  },
+  {
+   "w": "ourselves",
+   "pos": "pron",
+   "zh": "我們自己"
+  },
+  {
+   "w": "partner",
+   "pos": "n",
+   "zh": "夥伴"
+  },
+  {
+   "w": "pleased",
+   "pos": "adj",
+   "zh": "喜歡的、滿意的"
+  },
+  {
+   "w": "polite",
+   "pos": "adj",
+   "zh": "有禮貌的"
+  },
+  {
+   "w": "proud",
+   "pos": "adj",
+   "zh": "(感到)驕傲的"
+  },
+  {
+   "w": "pumpkin",
+   "pos": "n",
+   "zh": "南瓜"
+  },
+  {
+   "w": "rude",
+   "pos": "adj",
+   "zh": "無禮的"
+  },
+  {
+   "w": "sad",
+   "pos": "adj",
+   "zh": "悲傷的"
+  },
+  {
+   "w": "selfish",
+   "pos": "adj",
+   "zh": "自私的"
+  },
+  {
+   "w": "shy",
+   "pos": "adj",
+   "zh": "害羞的"
+  },
+  {
+   "w": "smart",
+   "pos": "adj",
+   "zh": "聰明的"
+  },
+  {
+   "w": "some",
+   "pos": "pron",
+   "zh": "有些；一些"
+  },
+  {
+   "w": "sorry",
+   "pos": "adj",
+   "zh": "對不起"
+  },
+  {
+   "w": "stingy",
+   "pos": "adj",
+   "zh": "吝嗇的"
+  },
+  {
+   "w": "stranger",
+   "pos": "n",
+   "zh": "陌生人"
+  },
+  {
+   "w": "talkative",
+   "pos": "adj",
+   "zh": "健談的"
+  },
+  {
+   "w": "themselves",
+   "pos": "pron",
+   "zh": "他們自己"
+  },
+  {
+   "w": "yourself",
+   "pos": "pron",
+   "zh": "你自己"
+  }
+ ]
+}

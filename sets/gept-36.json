@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 36 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "lovely",
+   "pos": "adj",
+   "zh": "美好的"
+  },
+  {
+   "w": "machine",
+   "pos": "n",
+   "zh": "機器"
+  },
+  {
+   "w": "mail carrier",
+   "pos": "n",
+   "zh": "郵差"
+  },
+  {
+   "w": "maintain",
+   "pos": "v",
+   "zh": "維持"
+  },
+  {
+   "w": "major",
+   "pos": "adj",
+   "zh": "主要的"
+  },
+  {
+   "w": "Mandarin",
+   "pos": "n",
+   "zh": "中文(國語)"
+  },
+  {
+   "w": "manner",
+   "pos": "n",
+   "zh": "禮貌（多使用複數形態）、方式、態度"
+  },
+  {
+   "w": "marriage",
+   "pos": "n",
+   "zh": "婚姻"
+  },
+  {
+   "w": "marvelous",
+   "pos": "adj",
+   "zh": "非凡的、很棒的"
+  },
+  {
+   "w": "material",
+   "pos": "n",
+   "zh": "物質、材料"
+  },
+  {
+   "w": "matter",
+   "pos": "n",
+   "zh": "問題；物質"
+  },
+  {
+   "w": "maximum",
+   "pos": "adj",
+   "zh": "最大值（的/地）"
+  },
+  {
+   "w": "meaning",
+   "pos": "n",
+   "zh": "意義"
+  },
+  {
+   "w": "measure",
+   "pos": "n",
+   "zh": "措施"
+  },
+  {
+   "w": "medium",
+   "pos": "adj",
+   "zh": "中間的、中等的"
+  },
+  {
+   "w": "meeting",
+   "pos": "n",
+   "zh": "會議"
+  },
+  {
+   "w": "men's room",
+   "pos": "n",
+   "zh": "男洗手間、男廁所"
+  },
+  {
+   "w": "method",
+   "pos": "n",
+   "zh": "方法"
+  },
+  {
+   "w": "middle",
+   "pos": "adj",
+   "zh": "中間(的)"
+  },
+  {
+   "w": "military",
+   "pos": "n",
+   "zh": "軍事(的)"
+  },
+  {
+   "w": "minor",
+   "pos": "adj",
+   "zh": "較小、少的；次要的"
+  },
+  {
+   "w": "missing",
+   "pos": "adj",
+   "zh": "缺的、走失的"
+  },
+  {
+   "w": "mistake",
+   "pos": "n",
+   "zh": "錯誤；出差錯"
+  },
+  {
+   "w": "modern",
+   "pos": "adj",
+   "zh": "現代的"
+  },
+  {
+   "w": "moment",
+   "pos": "n",
+   "zh": "瞬間、片刻"
+  },
+  {
+   "w": "monster",
+   "pos": "n",
+   "zh": "妖怪"
+  },
+  {
+   "w": "monthly",
+   "pos": "adj",
+   "zh": "每月的(地)"
+  },
+  {
+   "w": "Mother's Day",
+   "pos": "n",
+   "zh": "母親節"
+  },
+  {
+   "w": "motion",
+   "pos": "n",
+   "zh": "行動、動作"
+  },
+  {
+   "w": "movement",
+   "pos": "n",
+   "zh": "動作；活動"
+  },
+  {
+   "w": "napkin",
+   "pos": "n",
+   "zh": "餐巾"
+  },
+  {
+   "w": "narrow",
+   "pos": "adj",
+   "zh": "窄的；變窄"
+  },
+  {
+   "w": "nation",
+   "pos": "n",
+   "zh": "國家"
+  },
+  {
+   "w": "national",
+   "pos": "adj",
+   "zh": "全國的、民族的"
+  },
+  {
+   "w": "natural",
+   "pos": "adj",
+   "zh": "自然的"
+  },
+  {
+   "w": "nature",
+   "pos": "n",
+   "zh": "自然"
+  },
+  {
+   "w": "nearly",
+   "pos": "adv",
+   "zh": "幾乎"
+  },
+  {
+   "w": "necessary",
+   "pos": "adj",
+   "zh": "必要的"
+  },
+  {
+   "w": "needle",
+   "pos": "n",
+   "zh": "針；用針穿刺、用針縫"
+  },
+  {
+   "w": "negative",
+   "pos": "adj",
+   "zh": "負面（的）、否定（的）"
+  },
+  {
+   "w": "New Year's Day",
+   "pos": "n",
+   "zh": "新年"
+  },
+  {
+   "w": "New Year's Eve",
+   "pos": "n",
+   "zh": "跨年夜"
+  },
+  {
+   "w": "nice-looking",
+   "pos": "adj",
+   "zh": "好看的"
+  },
+  {
+   "w": "northern",
+   "pos": "adj",
+   "zh": "北邊的"
+  },
+  {
+   "w": "nothing",
+   "pos": "pron",
+   "zh": "沒什麼"
+  },
+  {
+   "w": "number",
+   "pos": "n",
+   "zh": "號碼；編號碼"
+  },
+  {
+   "w": "object",
+   "pos": "n",
+   "zh": "物體、對象、目標"
+  },
+  {
+   "w": "occur",
+   "pos": "v",
+   "zh": "發生"
+  },
+  {
+   "w": "online",
+   "pos": "adj",
+   "zh": "線上的；在線上"
+  },
+  {
+   "w": "operate",
+   "pos": "v",
+   "zh": "操作"
+  },
+  {
+   "w": "opinion",
+   "pos": "n",
+   "zh": "觀點"
+  },
+  {
+   "w": "opportunity",
+   "pos": "n",
+   "zh": "機會"
+  },
+  {
+   "w": "ordinary",
+   "pos": "adj",
+   "zh": "普通的"
+  },
+  {
+   "w": "organization",
+   "pos": "n",
+   "zh": "組織"
+  },
+  {
+   "w": "organize",
+   "pos": "v",
+   "zh": "安排、籌劃"
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "title": "英檢初級單字　第 19 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "apple",
+   "pos": "n",
+   "zh": "蘋果"
+  },
+  {
+   "w": "banana",
+   "pos": "n",
+   "zh": "香蕉"
+  },
+  {
+   "w": "bean",
+   "pos": "n",
+   "zh": "豆子、豆莢，豆科植物"
+  },
+  {
+   "w": "beef",
+   "pos": "n",
+   "zh": "牛肉"
+  },
+  {
+   "w": "beer",
+   "pos": "n",
+   "zh": "啤酒"
+  },
+  {
+   "w": "bread",
+   "pos": "n",
+   "zh": "麵包"
+  },
+  {
+   "w": "butter",
+   "pos": "n",
+   "zh": "奶油；塗奶油於"
+  },
+  {
+   "w": "cabbage",
+   "pos": "n",
+   "zh": "甘藍、包心菜、高麗菜"
+  },
+  {
+   "w": "cake",
+   "pos": "n",
+   "zh": "蛋糕"
+  },
+  {
+   "w": "candy",
+   "pos": "n",
+   "zh": "糖果"
+  },
+  {
+   "w": "carrot",
+   "pos": "n",
+   "zh": "胡蘿蔔"
+  },
+  {
+   "w": "cheese",
+   "pos": "n",
+   "zh": "起司、乳酪"
+  },
+  {
+   "w": "chicken",
+   "pos": "n",
+   "zh": "雞肉、雞"
+  },
+  {
+   "w": "chocolate",
+   "pos": "n",
+   "zh": "巧克力"
+  },
+  {
+   "w": "coffee",
+   "pos": "n",
+   "zh": "咖啡"
+  },
+  {
+   "w": "Coke",
+   "pos": "n",
+   "zh": "可口可樂"
+  },
+  {
+   "w": "cookie",
+   "pos": "n",
+   "zh": "(甜)餅乾"
+  },
+  {
+   "w": "corn",
+   "pos": "n",
+   "zh": "玉米"
+  },
+  {
+   "w": "cream",
+   "pos": "n",
+   "zh": "鮮奶油、奶霜；乳霜、護膚霜"
+  },
+  {
+   "w": "doughnut",
+   "pos": "n",
+   "zh": "甜甜圈"
+  },
+  {
+   "w": "egg",
+   "pos": "n",
+   "zh": "蛋"
+  },
+  {
+   "w": "fruit",
+   "pos": "n",
+   "zh": "水果"
+  },
+  {
+   "w": "grape",
+   "pos": "n",
+   "zh": "葡萄"
+  },
+  {
+   "w": "ham",
+   "pos": "n",
+   "zh": "火腿"
+  },
+  {
+   "w": "honey",
+   "pos": "n",
+   "zh": "蜂蜜、親愛的"
+  },
+  {
+   "w": "ice",
+   "pos": "n",
+   "zh": "冰"
+  },
+  {
+   "w": "jam",
+   "pos": "n",
+   "zh": "堵塞、果醬"
+  },
+  {
+   "w": "juice",
+   "pos": "n",
+   "zh": "果汁"
+  },
+  {
+   "w": "ketchup",
+   "pos": "n",
+   "zh": "番茄醬"
+  },
+  {
+   "w": "lemon",
+   "pos": "n",
+   "zh": "檸檬"
+  },
+  {
+   "w": "lettuce",
+   "pos": "n",
+   "zh": "萵苣"
+  },
+  {
+   "w": "mango",
+   "pos": "n",
+   "zh": "芒果"
+  },
+  {
+   "w": "meat",
+   "pos": "n",
+   "zh": "肉"
+  },
+  {
+   "w": "melon",
+   "pos": "n",
+   "zh": "瓜"
+  },
+  {
+   "w": "milk",
+   "pos": "n",
+   "zh": "牛奶"
+  },
+  {
+   "w": "noodle",
+   "pos": "n",
+   "zh": "麵條"
+  },
+  {
+   "w": "onion",
+   "pos": "n",
+   "zh": "洋蔥"
+  },
+  {
+   "w": "papaya",
+   "pos": "n",
+   "zh": "木瓜"
+  },
+  {
+   "w": "peach",
+   "pos": "n",
+   "zh": "桃子、桃紅色"
+  },
+  {
+   "w": "pear",
+   "pos": "n",
+   "zh": "梨"
+  },
+  {
+   "w": "pepper",
+   "pos": "n",
+   "zh": "胡椒"
+  },
+  {
+   "w": "pie",
+   "pos": "n",
+   "zh": "派、餡餅"
+  },
+  {
+   "w": "pineapple",
+   "pos": "n",
+   "zh": "鳳梨"
+  },
+  {
+   "w": "popcorn",
+   "pos": "n",
+   "zh": "爆米花"
+  },
+  {
+   "w": "pork",
+   "pos": "n",
+   "zh": "豬肉"
+  },
+  {
+   "w": "potato",
+   "pos": "n",
+   "zh": "馬鈴薯"
+  },
+  {
+   "w": "rice",
+   "pos": "n",
+   "zh": "米飯"
+  },
+  {
+   "w": "salad",
+   "pos": "n",
+   "zh": "沙拉"
+  },
+  {
+   "w": "salt",
+   "pos": "n",
+   "zh": "鹽"
+  },
+  {
+   "w": "soda",
+   "pos": "n",
+   "zh": "蘇打、汽水"
+  },
+  {
+   "w": "soup",
+   "pos": "n",
+   "zh": "湯"
+  },
+  {
+   "w": "strawberry",
+   "pos": "n",
+   "zh": "草莓"
+  },
+  {
+   "w": "sugar",
+   "pos": "n",
+   "zh": "糖"
+  },
+  {
+   "w": "tangerine",
+   "pos": "n",
+   "zh": "橘子"
+  },
+  {
+   "w": "tea",
+   "pos": "n",
+   "zh": "茶"
+  },
+  {
+   "w": "vegetable",
+   "pos": "n",
+   "zh": "蔬菜；蔬菜的"
+  },
+  {
+   "w": "vinegar",
+   "pos": "n",
+   "zh": "醋"
+  },
+  {
+   "w": "water",
+   "pos": "n",
+   "zh": "水；澆水"
+  },
+  {
+   "w": "watermelon",
+   "pos": "n",
+   "zh": "西瓜"
+  },
+  {
+   "w": "wine",
+   "pos": "n",
+   "zh": "酒"
+  }
+ ]
+}

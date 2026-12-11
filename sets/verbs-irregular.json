@@ -1,0 +1,1836 @@
+{
+ "title": "國中不規則動詞三態",
+ "subtitle": "動詞變化",
+ "labels": {
+  "form": "動詞變化"
+ },
+ "words": [
+  {
+   "w": "be",
+   "pos": "v",
+   "zh": "是"
+  },
+  {
+   "w": "bite",
+   "pos": "v",
+   "zh": "咬"
+  },
+  {
+   "w": "blow",
+   "pos": "v",
+   "zh": "吹"
+  },
+  {
+   "w": "break",
+   "pos": "v",
+   "zh": "打破"
+  },
+  {
+   "w": "choose",
+   "pos": "v",
+   "zh": "選擇"
+  },
+  {
+   "w": "do",
+   "pos": "v",
+   "zh": "做"
+  },
+  {
+   "w": "draw",
+   "pos": "v",
+   "zh": "畫"
+  },
+  {
+   "w": "drink",
+   "pos": "v",
+   "zh": "喝"
+  },
+  {
+   "w": "drive",
+   "pos": "v",
+   "zh": "開車"
+  },
+  {
+   "w": "eat",
+   "pos": "v",
+   "zh": "吃"
+  },
+  {
+   "w": "fall",
+   "pos": "v",
+   "zh": "落下"
+  },
+  {
+   "w": "fly",
+   "pos": "v",
+   "zh": "飛"
+  },
+  {
+   "w": "get",
+   "pos": "v",
+   "zh": "得到"
+  },
+  {
+   "w": "give",
+   "pos": "v",
+   "zh": "給"
+  },
+  {
+   "w": "go",
+   "pos": "v",
+   "zh": "去"
+  },
+  {
+   "w": "grow",
+   "pos": "v",
+   "zh": "成長"
+  },
+  {
+   "w": "hide",
+   "pos": "v",
+   "zh": "藏"
+  },
+  {
+   "w": "lie",
+   "pos": "v",
+   "zh": "躺"
+  },
+  {
+   "w": "ride",
+   "pos": "v",
+   "zh": "騎"
+  },
+  {
+   "w": "see",
+   "pos": "v",
+   "zh": "看見"
+  },
+  {
+   "w": "shake",
+   "pos": "v",
+   "zh": "搖動"
+  },
+  {
+   "w": "sing",
+   "pos": "v",
+   "zh": "唱歌"
+  },
+  {
+   "w": "speak",
+   "pos": "v",
+   "zh": "說話"
+  },
+  {
+   "w": "swim",
+   "pos": "v",
+   "zh": "游泳"
+  },
+  {
+   "w": "take",
+   "pos": "v",
+   "zh": "拿"
+  },
+  {
+   "w": "throw",
+   "pos": "v",
+   "zh": "丟"
+  },
+  {
+   "w": "wake",
+   "pos": "v",
+   "zh": "醒來"
+  },
+  {
+   "w": "wear",
+   "pos": "v",
+   "zh": "穿、戴"
+  },
+  {
+   "w": "write",
+   "pos": "v",
+   "zh": "寫"
+  },
+  {
+   "w": "bring",
+   "pos": "v",
+   "zh": "帶來"
+  },
+  {
+   "w": "build",
+   "pos": "v",
+   "zh": "建造"
+  },
+  {
+   "w": "buy",
+   "pos": "v",
+   "zh": "買"
+  },
+  {
+   "w": "catch",
+   "pos": "v",
+   "zh": "接住"
+  },
+  {
+   "w": "dig",
+   "pos": "v",
+   "zh": "挖"
+  },
+  {
+   "w": "feed",
+   "pos": "v",
+   "zh": "餵"
+  },
+  {
+   "w": "feel",
+   "pos": "v",
+   "zh": "感覺"
+  },
+  {
+   "w": "fight",
+   "pos": "v",
+   "zh": "打架"
+  },
+  {
+   "w": "find",
+   "pos": "v",
+   "zh": "找到"
+  },
+  {
+   "w": "forget",
+   "pos": "v",
+   "zh": "忘記"
+  },
+  {
+   "w": "have",
+   "pos": "v",
+   "zh": "擁有"
+  },
+  {
+   "w": "hear",
+   "pos": "v",
+   "zh": "聽見"
+  },
+  {
+   "w": "hold",
+   "pos": "v",
+   "zh": "拿著、舉辦"
+  },
+  {
+   "w": "keep",
+   "pos": "v",
+   "zh": "保持"
+  },
+  {
+   "w": "lead",
+   "pos": "v",
+   "zh": "帶領"
+  },
+  {
+   "w": "leave",
+   "pos": "v",
+   "zh": "離開"
+  },
+  {
+   "w": "lend",
+   "pos": "v",
+   "zh": "借出"
+  },
+  {
+   "w": "lose",
+   "pos": "v",
+   "zh": "遺失"
+  },
+  {
+   "w": "make",
+   "pos": "v",
+   "zh": "製作"
+  },
+  {
+   "w": "mean",
+   "pos": "v",
+   "zh": "意指"
+  },
+  {
+   "w": "meet",
+   "pos": "v",
+   "zh": "遇見"
+  },
+  {
+   "w": "pay",
+   "pos": "v",
+   "zh": "付錢"
+  },
+  {
+   "w": "say",
+   "pos": "v",
+   "zh": "說"
+  },
+  {
+   "w": "sell",
+   "pos": "v",
+   "zh": "賣"
+  },
+  {
+   "w": "send",
+   "pos": "v",
+   "zh": "寄"
+  },
+  {
+   "w": "shoot",
+   "pos": "v",
+   "zh": "射"
+  },
+  {
+   "w": "sit",
+   "pos": "v",
+   "zh": "坐"
+  },
+  {
+   "w": "sleep",
+   "pos": "v",
+   "zh": "睡覺"
+  },
+  {
+   "w": "spend",
+   "pos": "v",
+   "zh": "花費"
+  },
+  {
+   "w": "stand",
+   "pos": "v",
+   "zh": "站"
+  },
+  {
+   "w": "teach",
+   "pos": "v",
+   "zh": "教"
+  },
+  {
+   "w": "tell",
+   "pos": "v",
+   "zh": "告訴"
+  },
+  {
+   "w": "think",
+   "pos": "v",
+   "zh": "想"
+  },
+  {
+   "w": "win",
+   "pos": "v",
+   "zh": "贏"
+  },
+  {
+   "w": "come",
+   "pos": "v",
+   "zh": "來"
+  },
+  {
+   "w": "become",
+   "pos": "v",
+   "zh": "變成"
+  },
+  {
+   "w": "run",
+   "pos": "v",
+   "zh": "跑"
+  },
+  {
+   "w": "cost",
+   "pos": "v",
+   "zh": "花費（價錢）"
+  },
+  {
+   "w": "cut",
+   "pos": "v",
+   "zh": "切"
+  },
+  {
+   "w": "hit",
+   "pos": "v",
+   "zh": "打"
+  },
+  {
+   "w": "hurt",
+   "pos": "v",
+   "zh": "受傷"
+  },
+  {
+   "w": "let",
+   "pos": "v",
+   "zh": "讓"
+  },
+  {
+   "w": "put",
+   "pos": "v",
+   "zh": "放"
+  },
+  {
+   "w": "read",
+   "pos": "v",
+   "zh": "閱讀"
+  }
+ ],
+ "form": [
+  {
+   "q": "be（是）的過去式：___",
+   "ans": "was / were",
+   "wrong": [
+    "been",
+    "bed",
+    "be"
+   ],
+   "note": "be → was / were → been"
+  },
+  {
+   "q": "be（是）的過去分詞：___",
+   "ans": "been",
+   "wrong": [
+    "was / were",
+    "bed",
+    "be"
+   ],
+   "note": "be → was / were → been"
+  },
+  {
+   "q": "bite（咬）的過去式：___",
+   "ans": "bit",
+   "wrong": [
+    "bitten",
+    "bited",
+    "bite"
+   ],
+   "note": "bite → bit → bitten"
+  },
+  {
+   "q": "bite（咬）的過去分詞：___",
+   "ans": "bitten",
+   "wrong": [
+    "bited",
+    "bite",
+    "bittened"
+   ],
+   "note": "bite → bit → bitten"
+  },
+  {
+   "q": "blow（吹）的過去式：___",
+   "ans": "blew",
+   "wrong": [
+    "blown",
+    "blowed",
+    "blow"
+   ],
+   "note": "blow → blew → blown"
+  },
+  {
+   "q": "blow（吹）的過去分詞：___",
+   "ans": "blown",
+   "wrong": [
+    "blew",
+    "blowed",
+    "blow"
+   ],
+   "note": "blow → blew → blown"
+  },
+  {
+   "q": "break（打破）的過去式：___",
+   "ans": "broke",
+   "wrong": [
+    "broken",
+    "breaked",
+    "break"
+   ],
+   "note": "break → broke → broken"
+  },
+  {
+   "q": "break（打破）的過去分詞：___",
+   "ans": "broken",
+   "wrong": [
+    "broke",
+    "breaked",
+    "break"
+   ],
+   "note": "break → broke → broken"
+  },
+  {
+   "q": "choose（選擇）的過去式：___",
+   "ans": "chose",
+   "wrong": [
+    "chosen",
+    "choosed",
+    "choose"
+   ],
+   "note": "choose → chose → chosen"
+  },
+  {
+   "q": "choose（選擇）的過去分詞：___",
+   "ans": "chosen",
+   "wrong": [
+    "chose",
+    "choosed",
+    "choose"
+   ],
+   "note": "choose → chose → chosen"
+  },
+  {
+   "q": "do（做）的過去式：___",
+   "ans": "did",
+   "wrong": [
+    "done",
+    "doed",
+    "do"
+   ],
+   "note": "do → did → done"
+  },
+  {
+   "q": "do（做）的過去分詞：___",
+   "ans": "done",
+   "wrong": [
+    "did",
+    "doed",
+    "do"
+   ],
+   "note": "do → did → done"
+  },
+  {
+   "q": "draw（畫）的過去式：___",
+   "ans": "drew",
+   "wrong": [
+    "drawn",
+    "drawed",
+    "draw"
+   ],
+   "note": "draw → drew → drawn"
+  },
+  {
+   "q": "draw（畫）的過去分詞：___",
+   "ans": "drawn",
+   "wrong": [
+    "drew",
+    "drawed",
+    "draw"
+   ],
+   "note": "draw → drew → drawn"
+  },
+  {
+   "q": "drink（喝）的過去式：___",
+   "ans": "drank",
+   "wrong": [
+    "drunk",
+    "drinked",
+    "drink"
+   ],
+   "note": "drink → drank → drunk"
+  },
+  {
+   "q": "drink（喝）的過去分詞：___",
+   "ans": "drunk",
+   "wrong": [
+    "drank",
+    "drinked",
+    "drink"
+   ],
+   "note": "drink → drank → drunk"
+  },
+  {
+   "q": "drive（開車）的過去式：___",
+   "ans": "drove",
+   "wrong": [
+    "driven",
+    "drived",
+    "drive"
+   ],
+   "note": "drive → drove → driven"
+  },
+  {
+   "q": "drive（開車）的過去分詞：___",
+   "ans": "driven",
+   "wrong": [
+    "drove",
+    "drived",
+    "drive"
+   ],
+   "note": "drive → drove → driven"
+  },
+  {
+   "q": "eat（吃）的過去式：___",
+   "ans": "ate",
+   "wrong": [
+    "eaten",
+    "eated",
+    "eat"
+   ],
+   "note": "eat → ate → eaten"
+  },
+  {
+   "q": "eat（吃）的過去分詞：___",
+   "ans": "eaten",
+   "wrong": [
+    "ate",
+    "eated",
+    "eat"
+   ],
+   "note": "eat → ate → eaten"
+  },
+  {
+   "q": "fall（落下）的過去式：___",
+   "ans": "fell",
+   "wrong": [
+    "fallen",
+    "falled",
+    "fall"
+   ],
+   "note": "fall → fell → fallen"
+  },
+  {
+   "q": "fall（落下）的過去分詞：___",
+   "ans": "fallen",
+   "wrong": [
+    "fell",
+    "falled",
+    "fall"
+   ],
+   "note": "fall → fell → fallen"
+  },
+  {
+   "q": "fly（飛）的過去式：___",
+   "ans": "flew",
+   "wrong": [
+    "flown",
+    "flied",
+    "fly"
+   ],
+   "note": "fly → flew → flown"
+  },
+  {
+   "q": "fly（飛）的過去分詞：___",
+   "ans": "flown",
+   "wrong": [
+    "flew",
+    "flied",
+    "fly"
+   ],
+   "note": "fly → flew → flown"
+  },
+  {
+   "q": "get（得到）的過去式：___",
+   "ans": "got",
+   "wrong": [
+    "getted",
+    "get",
+    "goted"
+   ],
+   "note": "get → got → gotten"
+  },
+  {
+   "q": "get（得到）的過去分詞：___",
+   "ans": "gotten",
+   "wrong": [
+    "getted",
+    "get",
+    "gottened"
+   ],
+   "note": "get → got → gotten"
+  },
+  {
+   "q": "give（給）的過去式：___",
+   "ans": "gave",
+   "wrong": [
+    "given",
+    "gived",
+    "give"
+   ],
+   "note": "give → gave → given"
+  },
+  {
+   "q": "give（給）的過去分詞：___",
+   "ans": "given",
+   "wrong": [
+    "gave",
+    "gived",
+    "give"
+   ],
+   "note": "give → gave → given"
+  },
+  {
+   "q": "go（去）的過去式：___",
+   "ans": "went",
+   "wrong": [
+    "gone",
+    "goed",
+    "go"
+   ],
+   "note": "go → went → gone"
+  },
+  {
+   "q": "go（去）的過去分詞：___",
+   "ans": "gone",
+   "wrong": [
+    "went",
+    "goed",
+    "go"
+   ],
+   "note": "go → went → gone"
+  },
+  {
+   "q": "grow（成長）的過去式：___",
+   "ans": "grew",
+   "wrong": [
+    "grown",
+    "growed",
+    "grow"
+   ],
+   "note": "grow → grew → grown"
+  },
+  {
+   "q": "grow（成長）的過去分詞：___",
+   "ans": "grown",
+   "wrong": [
+    "grew",
+    "growed",
+    "grow"
+   ],
+   "note": "grow → grew → grown"
+  },
+  {
+   "q": "hide（藏）的過去式：___",
+   "ans": "hid",
+   "wrong": [
+    "hidden",
+    "hided",
+    "hide"
+   ],
+   "note": "hide → hid → hidden"
+  },
+  {
+   "q": "hide（藏）的過去分詞：___",
+   "ans": "hidden",
+   "wrong": [
+    "hided",
+    "hide",
+    "hiddened"
+   ],
+   "note": "hide → hid → hidden"
+  },
+  {
+   "q": "lie（躺）的過去式：___",
+   "ans": "lay",
+   "wrong": [
+    "lain",
+    "lie",
+    "layed"
+   ],
+   "note": "lie → lay → lain"
+  },
+  {
+   "q": "lie（躺）的過去分詞：___",
+   "ans": "lain",
+   "wrong": [
+    "lay",
+    "lie",
+    "lained"
+   ],
+   "note": "lie → lay → lain"
+  },
+  {
+   "q": "ride（騎）的過去式：___",
+   "ans": "rode",
+   "wrong": [
+    "ridden",
+    "rided",
+    "ride"
+   ],
+   "note": "ride → rode → ridden"
+  },
+  {
+   "q": "ride（騎）的過去分詞：___",
+   "ans": "ridden",
+   "wrong": [
+    "rode",
+    "rided",
+    "ride"
+   ],
+   "note": "ride → rode → ridden"
+  },
+  {
+   "q": "see（看見）的過去式：___",
+   "ans": "saw",
+   "wrong": [
+    "seen",
+    "seed",
+    "see"
+   ],
+   "note": "see → saw → seen"
+  },
+  {
+   "q": "see（看見）的過去分詞：___",
+   "ans": "seen",
+   "wrong": [
+    "saw",
+    "seed",
+    "see"
+   ],
+   "note": "see → saw → seen"
+  },
+  {
+   "q": "shake（搖動）的過去式：___",
+   "ans": "shook",
+   "wrong": [
+    "shaken",
+    "shaked",
+    "shake"
+   ],
+   "note": "shake → shook → shaken"
+  },
+  {
+   "q": "shake（搖動）的過去分詞：___",
+   "ans": "shaken",
+   "wrong": [
+    "shook",
+    "shaked",
+    "shake"
+   ],
+   "note": "shake → shook → shaken"
+  },
+  {
+   "q": "sing（唱歌）的過去式：___",
+   "ans": "sang",
+   "wrong": [
+    "sung",
+    "singed",
+    "sing"
+   ],
+   "note": "sing → sang → sung"
+  },
+  {
+   "q": "sing（唱歌）的過去分詞：___",
+   "ans": "sung",
+   "wrong": [
+    "sang",
+    "singed",
+    "sing"
+   ],
+   "note": "sing → sang → sung"
+  },
+  {
+   "q": "speak（說話）的過去式：___",
+   "ans": "spoke",
+   "wrong": [
+    "spoken",
+    "speaked",
+    "speak"
+   ],
+   "note": "speak → spoke → spoken"
+  },
+  {
+   "q": "speak（說話）的過去分詞：___",
+   "ans": "spoken",
+   "wrong": [
+    "spoke",
+    "speaked",
+    "speak"
+   ],
+   "note": "speak → spoke → spoken"
+  },
+  {
+   "q": "swim（游泳）的過去式：___",
+   "ans": "swam",
+   "wrong": [
+    "swum",
+    "swimmed",
+    "swim"
+   ],
+   "note": "swim → swam → swum"
+  },
+  {
+   "q": "swim（游泳）的過去分詞：___",
+   "ans": "swum",
+   "wrong": [
+    "swam",
+    "swimmed",
+    "swim"
+   ],
+   "note": "swim → swam → swum"
+  },
+  {
+   "q": "take（拿）的過去式：___",
+   "ans": "took",
+   "wrong": [
+    "taken",
+    "taked",
+    "take"
+   ],
+   "note": "take → took → taken"
+  },
+  {
+   "q": "take（拿）的過去分詞：___",
+   "ans": "taken",
+   "wrong": [
+    "took",
+    "taked",
+    "take"
+   ],
+   "note": "take → took → taken"
+  },
+  {
+   "q": "throw（丟）的過去式：___",
+   "ans": "threw",
+   "wrong": [
+    "thrown",
+    "throwed",
+    "throw"
+   ],
+   "note": "throw → threw → thrown"
+  },
+  {
+   "q": "throw（丟）的過去分詞：___",
+   "ans": "thrown",
+   "wrong": [
+    "threw",
+    "throwed",
+    "throw"
+   ],
+   "note": "throw → threw → thrown"
+  },
+  {
+   "q": "wake（醒來）的過去式：___",
+   "ans": "woke",
+   "wrong": [
+    "woken",
+    "wake",
+    "wokeed"
+   ],
+   "note": "wake → woke → woken"
+  },
+  {
+   "q": "wake（醒來）的過去分詞：___",
+   "ans": "woken",
+   "wrong": [
+    "woke",
+    "wake",
+    "wokened"
+   ],
+   "note": "wake → woke → woken"
+  },
+  {
+   "q": "wear（穿、戴）的過去式：___",
+   "ans": "wore",
+   "wrong": [
+    "worn",
+    "weared",
+    "wear"
+   ],
+   "note": "wear → wore → worn"
+  },
+  {
+   "q": "wear（穿、戴）的過去分詞：___",
+   "ans": "worn",
+   "wrong": [
+    "wore",
+    "weared",
+    "wear"
+   ],
+   "note": "wear → wore → worn"
+  },
+  {
+   "q": "write（寫）的過去式：___",
+   "ans": "wrote",
+   "wrong": [
+    "written",
+    "writed",
+    "write"
+   ],
+   "note": "write → wrote → written"
+  },
+  {
+   "q": "write（寫）的過去分詞：___",
+   "ans": "written",
+   "wrong": [
+    "wrote",
+    "writed",
+    "write"
+   ],
+   "note": "write → wrote → written"
+  },
+  {
+   "q": "bring（帶來）的過去式：___",
+   "ans": "brought",
+   "wrong": [
+    "bringed",
+    "bring",
+    "broughted"
+   ],
+   "note": "bring → brought → brought"
+  },
+  {
+   "q": "bring（帶來）的過去分詞：___",
+   "ans": "brought",
+   "wrong": [
+    "bringed",
+    "bring",
+    "broughted"
+   ],
+   "note": "bring → brought → brought"
+  },
+  {
+   "q": "build（建造）的過去式：___",
+   "ans": "built",
+   "wrong": [
+    "builded",
+    "build",
+    "builted"
+   ],
+   "note": "build → built → built"
+  },
+  {
+   "q": "build（建造）的過去分詞：___",
+   "ans": "built",
+   "wrong": [
+    "builded",
+    "build",
+    "builted"
+   ],
+   "note": "build → built → built"
+  },
+  {
+   "q": "buy（買）的過去式：___",
+   "ans": "bought",
+   "wrong": [
+    "buyed",
+    "buy",
+    "boughted"
+   ],
+   "note": "buy → bought → bought"
+  },
+  {
+   "q": "buy（買）的過去分詞：___",
+   "ans": "bought",
+   "wrong": [
+    "buyed",
+    "buy",
+    "boughted"
+   ],
+   "note": "buy → bought → bought"
+  },
+  {
+   "q": "catch（接住）的過去式：___",
+   "ans": "caught",
+   "wrong": [
+    "catched",
+    "catch",
+    "caughted"
+   ],
+   "note": "catch → caught → caught"
+  },
+  {
+   "q": "catch（接住）的過去分詞：___",
+   "ans": "caught",
+   "wrong": [
+    "catched",
+    "catch",
+    "caughted"
+   ],
+   "note": "catch → caught → caught"
+  },
+  {
+   "q": "dig（挖）的過去式：___",
+   "ans": "dug",
+   "wrong": [
+    "digged",
+    "dig",
+    "duged"
+   ],
+   "note": "dig → dug → dug"
+  },
+  {
+   "q": "dig（挖）的過去分詞：___",
+   "ans": "dug",
+   "wrong": [
+    "digged",
+    "dig",
+    "duged"
+   ],
+   "note": "dig → dug → dug"
+  },
+  {
+   "q": "feed（餵）的過去式：___",
+   "ans": "fed",
+   "wrong": [
+    "feeded",
+    "feed",
+    "fedd"
+   ],
+   "note": "feed → fed → fed"
+  },
+  {
+   "q": "feed（餵）的過去分詞：___",
+   "ans": "fed",
+   "wrong": [
+    "feeded",
+    "feed",
+    "fedd"
+   ],
+   "note": "feed → fed → fed"
+  },
+  {
+   "q": "feel（感覺）的過去式：___",
+   "ans": "felt",
+   "wrong": [
+    "feeled",
+    "feel",
+    "felted"
+   ],
+   "note": "feel → felt → felt"
+  },
+  {
+   "q": "feel（感覺）的過去分詞：___",
+   "ans": "felt",
+   "wrong": [
+    "feeled",
+    "feel",
+    "felted"
+   ],
+   "note": "feel → felt → felt"
+  },
+  {
+   "q": "fight（打架）的過去式：___",
+   "ans": "fought",
+   "wrong": [
+    "fighted",
+    "fight",
+    "foughted"
+   ],
+   "note": "fight → fought → fought"
+  },
+  {
+   "q": "fight（打架）的過去分詞：___",
+   "ans": "fought",
+   "wrong": [
+    "fighted",
+    "fight",
+    "foughted"
+   ],
+   "note": "fight → fought → fought"
+  },
+  {
+   "q": "find（找到）的過去式：___",
+   "ans": "found",
+   "wrong": [
+    "finded",
+    "find",
+    "founded"
+   ],
+   "note": "find → found → found"
+  },
+  {
+   "q": "find（找到）的過去分詞：___",
+   "ans": "found",
+   "wrong": [
+    "finded",
+    "find",
+    "founded"
+   ],
+   "note": "find → found → found"
+  },
+  {
+   "q": "forget（忘記）的過去式：___",
+   "ans": "forgot",
+   "wrong": [
+    "forgeted",
+    "forget",
+    "forgoted"
+   ],
+   "note": "forget → forgot → forgotten"
+  },
+  {
+   "q": "forget（忘記）的過去分詞：___",
+   "ans": "forgotten",
+   "wrong": [
+    "forgeted",
+    "forget",
+    "forgottened"
+   ],
+   "note": "forget → forgot → forgotten"
+  },
+  {
+   "q": "have（擁有）的過去式：___",
+   "ans": "had",
+   "wrong": [
+    "haved",
+    "have",
+    "haded"
+   ],
+   "note": "have → had → had"
+  },
+  {
+   "q": "have（擁有）的過去分詞：___",
+   "ans": "had",
+   "wrong": [
+    "haved",
+    "have",
+    "haded"
+   ],
+   "note": "have → had → had"
+  },
+  {
+   "q": "hear（聽見）的過去式：___",
+   "ans": "heard",
+   "wrong": [
+    "heared",
+    "hear",
+    "hearded"
+   ],
+   "note": "hear → heard → heard"
+  },
+  {
+   "q": "hear（聽見）的過去分詞：___",
+   "ans": "heard",
+   "wrong": [
+    "heared",
+    "hear",
+    "hearded"
+   ],
+   "note": "hear → heard → heard"
+  },
+  {
+   "q": "hold（拿著、舉辦）的過去式：___",
+   "ans": "held",
+   "wrong": [
+    "holded",
+    "hold",
+    "helded"
+   ],
+   "note": "hold → held → held"
+  },
+  {
+   "q": "hold（拿著、舉辦）的過去分詞：___",
+   "ans": "held",
+   "wrong": [
+    "holded",
+    "hold",
+    "helded"
+   ],
+   "note": "hold → held → held"
+  },
+  {
+   "q": "keep（保持）的過去式：___",
+   "ans": "kept",
+   "wrong": [
+    "keeped",
+    "keep",
+    "kepted"
+   ],
+   "note": "keep → kept → kept"
+  },
+  {
+   "q": "keep（保持）的過去分詞：___",
+   "ans": "kept",
+   "wrong": [
+    "keeped",
+    "keep",
+    "kepted"
+   ],
+   "note": "keep → kept → kept"
+  },
+  {
+   "q": "lead（帶領）的過去式：___",
+   "ans": "led",
+   "wrong": [
+    "leaded",
+    "lead",
+    "ledd"
+   ],
+   "note": "lead → led → led"
+  },
+  {
+   "q": "lead（帶領）的過去分詞：___",
+   "ans": "led",
+   "wrong": [
+    "leaded",
+    "lead",
+    "ledd"
+   ],
+   "note": "lead → led → led"
+  },
+  {
+   "q": "leave（離開）的過去式：___",
+   "ans": "left",
+   "wrong": [
+    "leaved",
+    "leave",
+    "lefted"
+   ],
+   "note": "leave → left → left"
+  },
+  {
+   "q": "leave（離開）的過去分詞：___",
+   "ans": "left",
+   "wrong": [
+    "leaved",
+    "leave",
+    "lefted"
+   ],
+   "note": "leave → left → left"
+  },
+  {
+   "q": "lend（借出）的過去式：___",
+   "ans": "lent",
+   "wrong": [
+    "lended",
+    "lend",
+    "lented"
+   ],
+   "note": "lend → lent → lent"
+  },
+  {
+   "q": "lend（借出）的過去分詞：___",
+   "ans": "lent",
+   "wrong": [
+    "lended",
+    "lend",
+    "lented"
+   ],
+   "note": "lend → lent → lent"
+  },
+  {
+   "q": "lose（遺失）的過去式：___",
+   "ans": "lost",
+   "wrong": [
+    "losed",
+    "lose",
+    "losted"
+   ],
+   "note": "lose → lost → lost"
+  },
+  {
+   "q": "lose（遺失）的過去分詞：___",
+   "ans": "lost",
+   "wrong": [
+    "losed",
+    "lose",
+    "losted"
+   ],
+   "note": "lose → lost → lost"
+  },
+  {
+   "q": "make（製作）的過去式：___",
+   "ans": "made",
+   "wrong": [
+    "maked",
+    "make",
+    "madeed"
+   ],
+   "note": "make → made → made"
+  },
+  {
+   "q": "make（製作）的過去分詞：___",
+   "ans": "made",
+   "wrong": [
+    "maked",
+    "make",
+    "madeed"
+   ],
+   "note": "make → made → made"
+  },
+  {
+   "q": "mean（意指）的過去式：___",
+   "ans": "meant",
+   "wrong": [
+    "meaned",
+    "mean",
+    "meanted"
+   ],
+   "note": "mean → meant → meant"
+  },
+  {
+   "q": "mean（意指）的過去分詞：___",
+   "ans": "meant",
+   "wrong": [
+    "meaned",
+    "mean",
+    "meanted"
+   ],
+   "note": "mean → meant → meant"
+  },
+  {
+   "q": "meet（遇見）的過去式：___",
+   "ans": "met",
+   "wrong": [
+    "meeted",
+    "meet",
+    "meted"
+   ],
+   "note": "meet → met → met"
+  },
+  {
+   "q": "meet（遇見）的過去分詞：___",
+   "ans": "met",
+   "wrong": [
+    "meeted",
+    "meet",
+    "meted"
+   ],
+   "note": "meet → met → met"
+  },
+  {
+   "q": "pay（付錢）的過去式：___",
+   "ans": "paid",
+   "wrong": [
+    "payed",
+    "pay",
+    "paided"
+   ],
+   "note": "pay → paid → paid"
+  },
+  {
+   "q": "pay（付錢）的過去分詞：___",
+   "ans": "paid",
+   "wrong": [
+    "payed",
+    "pay",
+    "paided"
+   ],
+   "note": "pay → paid → paid"
+  },
+  {
+   "q": "say（說）的過去式：___",
+   "ans": "said",
+   "wrong": [
+    "sayed",
+    "say",
+    "saided"
+   ],
+   "note": "say → said → said"
+  },
+  {
+   "q": "say（說）的過去分詞：___",
+   "ans": "said",
+   "wrong": [
+    "sayed",
+    "say",
+    "saided"
+   ],
+   "note": "say → said → said"
+  },
+  {
+   "q": "sell（賣）的過去式：___",
+   "ans": "sold",
+   "wrong": [
+    "selled",
+    "sell",
+    "solded"
+   ],
+   "note": "sell → sold → sold"
+  },
+  {
+   "q": "sell（賣）的過去分詞：___",
+   "ans": "sold",
+   "wrong": [
+    "selled",
+    "sell",
+    "solded"
+   ],
+   "note": "sell → sold → sold"
+  },
+  {
+   "q": "send（寄）的過去式：___",
+   "ans": "sent",
+   "wrong": [
+    "sended",
+    "send",
+    "sented"
+   ],
+   "note": "send → sent → sent"
+  },
+  {
+   "q": "send（寄）的過去分詞：___",
+   "ans": "sent",
+   "wrong": [
+    "sended",
+    "send",
+    "sented"
+   ],
+   "note": "send → sent → sent"
+  },
+  {
+   "q": "shoot（射）的過去式：___",
+   "ans": "shot",
+   "wrong": [
+    "shooted",
+    "shoot",
+    "shoted"
+   ],
+   "note": "shoot → shot → shot"
+  },
+  {
+   "q": "shoot（射）的過去分詞：___",
+   "ans": "shot",
+   "wrong": [
+    "shooted",
+    "shoot",
+    "shoted"
+   ],
+   "note": "shoot → shot → shot"
+  },
+  {
+   "q": "sit（坐）的過去式：___",
+   "ans": "sat",
+   "wrong": [
+    "sitted",
+    "sit",
+    "sated"
+   ],
+   "note": "sit → sat → sat"
+  },
+  {
+   "q": "sit（坐）的過去分詞：___",
+   "ans": "sat",
+   "wrong": [
+    "sitted",
+    "sit",
+    "sated"
+   ],
+   "note": "sit → sat → sat"
+  },
+  {
+   "q": "sleep（睡覺）的過去式：___",
+   "ans": "slept",
+   "wrong": [
+    "sleeped",
+    "sleep",
+    "slepted"
+   ],
+   "note": "sleep → slept → slept"
+  },
+  {
+   "q": "sleep（睡覺）的過去分詞：___",
+   "ans": "slept",
+   "wrong": [
+    "sleeped",
+    "sleep",
+    "slepted"
+   ],
+   "note": "sleep → slept → slept"
+  },
+  {
+   "q": "spend（花費）的過去式：___",
+   "ans": "spent",
+   "wrong": [
+    "spended",
+    "spend",
+    "spented"
+   ],
+   "note": "spend → spent → spent"
+  },
+  {
+   "q": "spend（花費）的過去分詞：___",
+   "ans": "spent",
+   "wrong": [
+    "spended",
+    "spend",
+    "spented"
+   ],
+   "note": "spend → spent → spent"
+  },
+  {
+   "q": "stand（站）的過去式：___",
+   "ans": "stood",
+   "wrong": [
+    "standed",
+    "stand",
+    "stooded"
+   ],
+   "note": "stand → stood → stood"
+  },
+  {
+   "q": "stand（站）的過去分詞：___",
+   "ans": "stood",
+   "wrong": [
+    "standed",
+    "stand",
+    "stooded"
+   ],
+   "note": "stand → stood → stood"
+  },
+  {
+   "q": "teach（教）的過去式：___",
+   "ans": "taught",
+   "wrong": [
+    "teached",
+    "teach",
+    "taughted"
+   ],
+   "note": "teach → taught → taught"
+  },
+  {
+   "q": "teach（教）的過去分詞：___",
+   "ans": "taught",
+   "wrong": [
+    "teached",
+    "teach",
+    "taughted"
+   ],
+   "note": "teach → taught → taught"
+  },
+  {
+   "q": "tell（告訴）的過去式：___",
+   "ans": "told",
+   "wrong": [
+    "telled",
+    "tell",
+    "tolded"
+   ],
+   "note": "tell → told → told"
+  },
+  {
+   "q": "tell（告訴）的過去分詞：___",
+   "ans": "told",
+   "wrong": [
+    "telled",
+    "tell",
+    "tolded"
+   ],
+   "note": "tell → told → told"
+  },
+  {
+   "q": "think（想）的過去式：___",
+   "ans": "thought",
+   "wrong": [
+    "thinked",
+    "think",
+    "thoughted"
+   ],
+   "note": "think → thought → thought"
+  },
+  {
+   "q": "think（想）的過去分詞：___",
+   "ans": "thought",
+   "wrong": [
+    "thinked",
+    "think",
+    "thoughted"
+   ],
+   "note": "think → thought → thought"
+  },
+  {
+   "q": "win（贏）的過去式：___",
+   "ans": "won",
+   "wrong": [
+    "winned",
+    "win",
+    "woned"
+   ],
+   "note": "win → won → won"
+  },
+  {
+   "q": "win（贏）的過去分詞：___",
+   "ans": "won",
+   "wrong": [
+    "winned",
+    "win",
+    "woned"
+   ],
+   "note": "win → won → won"
+  },
+  {
+   "q": "come（來）的過去式：___",
+   "ans": "came",
+   "wrong": [
+    "come",
+    "comed",
+    "cameed"
+   ],
+   "note": "come → came → come"
+  },
+  {
+   "q": "come（來）的過去分詞：___",
+   "ans": "come",
+   "wrong": [
+    "came",
+    "comed",
+    "comeed"
+   ],
+   "note": "come → came → come"
+  },
+  {
+   "q": "become（變成）的過去式：___",
+   "ans": "became",
+   "wrong": [
+    "become",
+    "becomed",
+    "becameed"
+   ],
+   "note": "become → became → become"
+  },
+  {
+   "q": "become（變成）的過去分詞：___",
+   "ans": "become",
+   "wrong": [
+    "became",
+    "becomed",
+    "becomeed"
+   ],
+   "note": "become → became → become"
+  },
+  {
+   "q": "run（跑）的過去式：___",
+   "ans": "ran",
+   "wrong": [
+    "run",
+    "runned",
+    "raned"
+   ],
+   "note": "run → ran → run"
+  },
+  {
+   "q": "run（跑）的過去分詞：___",
+   "ans": "run",
+   "wrong": [
+    "ran",
+    "runned",
+    "runed"
+   ],
+   "note": "run → ran → run"
+  },
+  {
+   "q": "cost（花費（價錢））的過去式：___",
+   "ans": "cost",
+   "wrong": [
+    "costed",
+    "costing",
+    "costs"
+   ],
+   "note": "cost → cost → cost"
+  },
+  {
+   "q": "cost（花費（價錢））的過去分詞：___",
+   "ans": "cost",
+   "wrong": [
+    "costed",
+    "costing",
+    "costs"
+   ],
+   "note": "cost → cost → cost"
+  },
+  {
+   "q": "cut（切）的過去式：___",
+   "ans": "cut",
+   "wrong": [
+    "cutted",
+    "cuted",
+    "cutting"
+   ],
+   "note": "cut → cut → cut"
+  },
+  {
+   "q": "cut（切）的過去分詞：___",
+   "ans": "cut",
+   "wrong": [
+    "cutted",
+    "cuted",
+    "cutting"
+   ],
+   "note": "cut → cut → cut"
+  },
+  {
+   "q": "hit（打）的過去式：___",
+   "ans": "hit",
+   "wrong": [
+    "hitted",
+    "hited",
+    "hitting"
+   ],
+   "note": "hit → hit → hit"
+  },
+  {
+   "q": "hit（打）的過去分詞：___",
+   "ans": "hit",
+   "wrong": [
+    "hitted",
+    "hited",
+    "hitting"
+   ],
+   "note": "hit → hit → hit"
+  },
+  {
+   "q": "hurt（受傷）的過去式：___",
+   "ans": "hurt",
+   "wrong": [
+    "hurted",
+    "hurting",
+    "hurts"
+   ],
+   "note": "hurt → hurt → hurt"
+  },
+  {
+   "q": "hurt（受傷）的過去分詞：___",
+   "ans": "hurt",
+   "wrong": [
+    "hurted",
+    "hurting",
+    "hurts"
+   ],
+   "note": "hurt → hurt → hurt"
+  },
+  {
+   "q": "let（讓）的過去式：___",
+   "ans": "let",
+   "wrong": [
+    "letted",
+    "leted",
+    "letting"
+   ],
+   "note": "let → let → let"
+  },
+  {
+   "q": "let（讓）的過去分詞：___",
+   "ans": "let",
+   "wrong": [
+    "letted",
+    "leted",
+    "letting"
+   ],
+   "note": "let → let → let"
+  },
+  {
+   "q": "put（放）的過去式：___",
+   "ans": "put",
+   "wrong": [
+    "putted",
+    "puted",
+    "putting"
+   ],
+   "note": "put → put → put"
+  },
+  {
+   "q": "put（放）的過去分詞：___",
+   "ans": "put",
+   "wrong": [
+    "putted",
+    "puted",
+    "putting"
+   ],
+   "note": "put → put → put"
+  },
+  {
+   "q": "read（閱讀）的過去式：___",
+   "ans": "read",
+   "wrong": [
+    "readed",
+    "reading",
+    "reads"
+   ],
+   "note": "read → read → read"
+  },
+  {
+   "q": "read（閱讀）的過去分詞：___",
+   "ans": "read",
+   "wrong": [
+    "readed",
+    "reading",
+    "reads"
+   ],
+   "note": "read → read → read"
+  }
+ ]
+}

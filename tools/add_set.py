@@ -8,7 +8,7 @@ a = ap.parse_args()
 src = pathlib.Path(a.file); d = json.loads(src.read_text(encoding="utf-8"))
 root = pathlib.Path(__file__).resolve().parent.parent; err = []
 for w in d.get("words", []):
-    for k in ("w", "pos", "zh", "def"):
+    for k in ("w", "pos", "zh"):  # def（英英解釋）可省略
         if not w.get(k): err.append(f"words 缺 {k}: {w}")
 for kind in ("cloze", "form", "poly", "modal"):
     for i, c in enumerate(d.get(kind, [])):

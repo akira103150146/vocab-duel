@@ -167,13 +167,16 @@ body.solo .opts{grid-template-columns:1fr 1fr;align-content:start}
 
 <script>
 /* ============ 題庫（對應講義 Part 1–2 單字與文法） ============ */
-let W=[],CLOZE=[],FORM=[],POLY=[],MODAL=[];
+let W=[],CLOZE=[],FORM=[],POLY=[],MODAL=[],LABELS={};
 /* ============ 工具 ============ */
 const $=id=>document.getElementById(id);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const pick=(a,n)=>shuffle(a).slice(0,n);
 function wordOpts(word,key){ // 4 個單字選項，優先同詞性
-  const same=W.filter(x=>x.w!==word.w&&x.pos===word.pos), rest=W.filter(x=>x.w!==word.w&&x.pos!==word.pos);
+  // 中文意思重疊的字不當干擾選項（否則中翻英會有兩個正解）
+  const senses=x=>String(x.zh).replace(/[（(][^）)]*[）)]/g,"").split(/[、；;，,／\/]/).map(t=>t.trim().replace(/的$/,"")).filter(Boolean);
+  const mine=new Set(senses(word)),ok=x=>x.w!==word.w&&!senses(x).some(t=>mine.has(t));
+  const same=W.filter(x=>ok(x)&&x.pos===word.pos), rest=W.filter(x=>ok(x)&&x.pos!==word.pos);
   const d=pick(same,3); if(d.length<3) d.push(...pick(rest,3-d.length));
   return d.map(x=>x[key]);
 }
@@ -181,10 +184,10 @@ function buildBank(cats){
   const bank=[],words=new Set(W.map(x=>x.w.toLowerCase()));
   // cat＝題型（抽題時平均分配）；key＝考的是哪個字（同一局不重複）
   const add=(cat,key,o)=>bank.push(Object.assign(o,{cat,key:key.toLowerCase(),id:cat+"|"+o.q}));
-  if(cats.has("def")) W.forEach(x=>add("def",x.w,{tag:"英英解釋",q:'Which word means:\n"'+x.def+'"',ans:x.w,opts:wordOpts(x,"w"),note:x.w+"（"+x.zh+"）＝"+x.def}));
+  if(cats.has("def")) W.filter(x=>x.def).forEach(x=>add("def",x.w,{tag:"英英解釋",q:'Which word means:\n"'+x.def+'"',ans:x.w,opts:wordOpts(x,"w"),note:x.w+"（"+x.zh+"）＝"+x.def}));
   if(cats.has("zh")) W.forEach(x=>add("zh",x.w,{tag:"中翻英",q:"「"+x.zh+"」的英文是？",ans:x.w,opts:wordOpts(x,"w"),note:x.w+"＝"+x.zh}));
   if(cats.has("cloze")) CLOZE.forEach(c=>add("cloze",words.has(c.ans.toLowerCase())?c.ans:c.q,{tag:"句子填空",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||c.q.replace("___",c.ans)}));
-  if(cats.has("form")) FORM.forEach(c=>add("form",c.ans,{tag:"詞性變化",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
+  if(cats.has("form")) FORM.forEach(c=>add("form",c.ans,{tag:LABELS.form||"詞性變化",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
   if(cats.has("poly")) POLY.forEach(c=>add("poly",c.word,{tag:"一字多義："+c.word,q:'"'+c.q+'"\n'+c.word+" 在這句的意思是？",ans:c.ans,opts:c.wrong,note:c.note||(c.q+"＝"+c.ans)}));
   if(cats.has("modal")) MODAL.forEach(c=>add("modal",c.q,{tag:"句型",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
   return bank;
@@ -221,9 +224,10 @@ const sOK=()=>{beep(660,.1);setTimeout(()=>beep(880,.15),90)}, sBAD=()=>beep(160
 let SETS=[],curSet="";
 async function loadSet(file){
   const r=await fetch("sets/"+file+"?v="+Date.now());if(!r.ok)throw new Error(file);
-  const d=await r.json();W=d.words||[];CLOZE=d.cloze||[];FORM=d.form||[];POLY=d.poly||[];MODAL=d.modal||[];
+  const d=await r.json();W=d.words||[];CLOZE=d.cloze||[];FORM=d.form||[];POLY=d.poly||[];MODAL=d.modal||[];LABELS=d.labels||{};
+  document.querySelector('#cats [data-c="form"]').textContent=LABELS.form||"詞性變化";
   $("sub").textContent=(d.title||"")+(d.subtitle?" ・ "+d.subtitle:"");
-  const has={def:W.length,zh:W.length,cloze:CLOZE.length,form:FORM.length,poly:POLY.length,modal:MODAL.length};
+  const has={def:W.filter(x=>x.def).length,zh:W.length,cloze:CLOZE.length,form:FORM.length,poly:POLY.length,modal:MODAL.length};
   document.querySelectorAll("#cats .chip").forEach(b=>{const ok=has[b.dataset.c]>0;b.style.display=ok?"":"none";if(!ok)cfg.cats.delete(b.dataset.c);else if(b.classList.contains("on"))cfg.cats.add(b.dataset.c)});
 }
 async function initSets(){
@@ -233,7 +237,7 @@ async function initSets(){
     SETS=SETS.map((x,i)=>[x,i]).sort((a,b)=>(b[0].date||"").localeCompare(a[0].date||"")||b[1]-a[1]).map(p=>p[0]);
     const want=new URLSearchParams(location.search).get("set")||localStorage.getItem("vd_set");
     const cur=SETS.find(x=>x.id===want)||SETS[0];
-    const box=$("setList"),ORDER=["英檢初級","A1-B1","A2-B2","B1","B2"];
+    const box=$("setList"),ORDER=["動詞三態","英檢單字","英檢初級","A1-B1","A2-B2","B1","B2"];
     const pos=l=>{const i=ORDER.indexOf(l);return i<0?ORDER.length:i};
     const levels=[...new Set(SETS.map(x=>x.level).filter(Boolean))].sort((a,b)=>pos(a)-pos(b));
     let level=localStorage.getItem("vd_level")||"";if(!levels.includes(level)||(cur.level!==level&&level))level="";

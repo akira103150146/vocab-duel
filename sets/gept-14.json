@@ -1,0 +1,306 @@
+{
+ "title": "英檢初級單字　第 14 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "animal",
+   "pos": "n",
+   "zh": "動物"
+  },
+  {
+   "w": "ant",
+   "pos": "n",
+   "zh": "螞蟻"
+  },
+  {
+   "w": "bad",
+   "pos": "adj",
+   "zh": "壞的、不好的、劣質的"
+  },
+  {
+   "w": "bear",
+   "pos": "n",
+   "zh": "熊"
+  },
+  {
+   "w": "bee",
+   "pos": "n",
+   "zh": "蜜蜂"
+  },
+  {
+   "w": "best",
+   "pos": "adv",
+   "zh": "最、最適當地；最好的、最適當的"
+  },
+  {
+   "w": "better",
+   "pos": "adv",
+   "zh": "更、更好地；更好的、好轉的"
+  },
+  {
+   "w": "bird",
+   "pos": "n",
+   "zh": "鳥"
+  },
+  {
+   "w": "butterfly",
+   "pos": "n",
+   "zh": "蝴蝶"
+  },
+  {
+   "w": "cat",
+   "pos": "n",
+   "zh": "貓、貓科動物"
+  },
+  {
+   "w": "cockroach",
+   "pos": "n",
+   "zh": "蟑螂"
+  },
+  {
+   "w": "cow",
+   "pos": "n",
+   "zh": "母牛"
+  },
+  {
+   "w": "crab",
+   "pos": "n",
+   "zh": "螃蟹"
+  },
+  {
+   "w": "deer",
+   "pos": "n",
+   "zh": "鹿"
+  },
+  {
+   "w": "dinosaur",
+   "pos": "n",
+   "zh": "恐龍"
+  },
+  {
+   "w": "dog",
+   "pos": "n",
+   "zh": "狗"
+  },
+  {
+   "w": "dolphin",
+   "pos": "n",
+   "zh": "海豚"
+  },
+  {
+   "w": "donkey",
+   "pos": "n",
+   "zh": "驢"
+  },
+  {
+   "w": "duck",
+   "pos": "n",
+   "zh": "鴨"
+  },
+  {
+   "w": "eagle",
+   "pos": "n",
+   "zh": "鷹"
+  },
+  {
+   "w": "elephant",
+   "pos": "n",
+   "zh": "象"
+  },
+  {
+   "w": "fish",
+   "pos": "n",
+   "zh": "魚；釣魚"
+  },
+  {
+   "w": "fox",
+   "pos": "n",
+   "zh": "狐狸"
+  },
+  {
+   "w": "frog",
+   "pos": "n",
+   "zh": "青蛙"
+  },
+  {
+   "w": "giant",
+   "pos": "adj",
+   "zh": "巨大的；巨人"
+  },
+  {
+   "w": "goat",
+   "pos": "n",
+   "zh": "山羊"
+  },
+  {
+   "w": "good",
+   "pos": "adj",
+   "zh": "好的；好處"
+  },
+  {
+   "w": "hen",
+   "pos": "n",
+   "zh": "母雞"
+  },
+  {
+   "w": "hippopotamus",
+   "pos": "n",
+   "zh": "河馬"
+  },
+  {
+   "w": "horse",
+   "pos": "n",
+   "zh": "馬"
+  },
+  {
+   "w": "insect",
+   "pos": "n",
+   "zh": "昆蟲"
+  },
+  {
+   "w": "kangaroo",
+   "pos": "n",
+   "zh": "袋鼠"
+  },
+  {
+   "w": "kitten",
+   "pos": "n",
+   "zh": "小貓"
+  },
+  {
+   "w": "koala",
+   "pos": "n",
+   "zh": "無尾熊"
+  },
+  {
+   "w": "lamb",
+   "pos": "n",
+   "zh": "小羊"
+  },
+  {
+   "w": "lion",
+   "pos": "n",
+   "zh": "獅子"
+  },
+  {
+   "w": "monkey",
+   "pos": "n",
+   "zh": "猴子"
+  },
+  {
+   "w": "mosquito",
+   "pos": "n",
+   "zh": "蚊子"
+  },
+  {
+   "w": "mouse",
+   "pos": "n",
+   "zh": "老鼠"
+  },
+  {
+   "w": "ox",
+   "pos": "n",
+   "zh": "公牛、牛"
+  },
+  {
+   "w": "panda",
+   "pos": "n",
+   "zh": "熊貓"
+  },
+  {
+   "w": "parrot",
+   "pos": "n",
+   "zh": "鸚鵡"
+  },
+  {
+   "w": "pet",
+   "pos": "n",
+   "zh": "寵物"
+  },
+  {
+   "w": "pigeon",
+   "pos": "n",
+   "zh": "鴿子"
+  },
+  {
+   "w": "puppy",
+   "pos": "n",
+   "zh": "小狗"
+  },
+  {
+   "w": "rabbit",
+   "pos": "n",
+   "zh": "兔子"
+  },
+  {
+   "w": "rat",
+   "pos": "n",
+   "zh": "老鼠"
+  },
+  {
+   "w": "shark",
+   "pos": "n",
+   "zh": "鯊魚"
+  },
+  {
+   "w": "sheep",
+   "pos": "n",
+   "zh": "綿羊"
+  },
+  {
+   "w": "snail",
+   "pos": "n",
+   "zh": "蝸牛"
+  },
+  {
+   "w": "snake",
+   "pos": "n",
+   "zh": "蛇"
+  },
+  {
+   "w": "spider",
+   "pos": "n",
+   "zh": "蜘蛛"
+  },
+  {
+   "w": "swan",
+   "pos": "n",
+   "zh": "天鵝"
+  },
+  {
+   "w": "tiger",
+   "pos": "n",
+   "zh": "老虎"
+  },
+  {
+   "w": "turkey",
+   "pos": "n",
+   "zh": "火雞"
+  },
+  {
+   "w": "turtle",
+   "pos": "n",
+   "zh": "龜"
+  },
+  {
+   "w": "whale",
+   "pos": "n",
+   "zh": "鯨魚"
+  },
+  {
+   "w": "wolf",
+   "pos": "n",
+   "zh": "狼"
+  },
+  {
+   "w": "worse",
+   "pos": "adj",
+   "zh": "更差的；更差地"
+  },
+  {
+   "w": "zebra",
+   "pos": "n",
+   "zh": "斑馬"
+  }
+ ]
+}

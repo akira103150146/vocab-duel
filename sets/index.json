@@ -1,5 +1,357 @@
 [
  {
+  "id": "gept-42",
+  "title": "英檢初級單字　第 42 組",
+  "desc": "39 字・Valentine's Day、valley、value、victory…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-42.json"
+ },
+ {
+  "id": "gept-41",
+  "title": "英檢初級單字　第 41 組",
+  "desc": "55 字・Taichung、Tainan、talent、target…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-41.json"
+ },
+ {
+  "id": "gept-40",
+  "title": "英檢初級單字　第 40 組",
+  "desc": "55 字・slipper、smell、smile、smoke…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-40.json"
+ },
+ {
+  "id": "gept-39",
+  "title": "英檢初級單字　第 39 組",
+  "desc": "55 字・right-hand、robot、role、roller blade…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-39.json"
+ },
+ {
+  "id": "gept-38",
+  "title": "英檢初級單字　第 38 組",
+  "desc": "55 字・product、production、program、progress…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-38.json"
+ },
+ {
+  "id": "gept-37",
+  "title": "英檢初級單字　第 37 組",
+  "desc": "55 字・package、paint、painting、parking lot…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-37.json"
+ },
+ {
+  "id": "gept-36",
+  "title": "英檢初級單字　第 36 組",
+  "desc": "55 字・lovely、machine、mail carrier、maintain…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-36.json"
+ },
+ {
+  "id": "gept-35",
+  "title": "英檢初級單字　第 35 組",
+  "desc": "55 字・Hong Kong、horrible、hostess、hot dog…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-35.json"
+ },
+ {
+  "id": "gept-34",
+  "title": "英檢初級單字　第 34 組",
+  "desc": "55 字・fantastic、fashion、fashionable、faucet…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-34.json"
+ },
+ {
+  "id": "gept-33",
+  "title": "英檢初級單字　第 33 組",
+  "desc": "55 字・develop、diamond、difference、different…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-33.json"
+ },
+ {
+  "id": "gept-32",
+  "title": "英檢初級單字　第 32 組",
+  "desc": "55 字・comment、common、compare、complain…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-32.json"
+ },
+ {
+  "id": "gept-31",
+  "title": "英檢初級單字　第 31 組",
+  "desc": "55 字・behave、belief、believe、belong…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-31.json"
+ },
+ {
+  "id": "gept-30",
+  "title": "英檢初級單字　第 30 組",
+  "desc": "55 字・absent、accept、accident、achieve…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-30.json"
+ },
+ {
+  "id": "gept-29",
+  "title": "英檢初級單字　第 29 組",
+  "desc": "30 字・group、guava、guess、heavy…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-29.json"
+ },
+ {
+  "id": "gept-28",
+  "title": "英檢初級單字　第 28 組",
+  "desc": "30 字・diary、dirty、doubt、dryer…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-28.json"
+ },
+ {
+  "id": "gept-27",
+  "title": "英檢初級單字　第 27 組",
+  "desc": "30 字・block、brick、broad、burst…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-27.json"
+ },
+ {
+  "id": "gept-26",
+  "title": "英檢初級單字　第 26 組",
+  "desc": "30 字・about、admit、adopt、again…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-26.json"
+ },
+ {
+  "id": "gept-25",
+  "title": "英檢初級單字　第 25 組",
+  "desc": "55 字・address、advertisement、answer、article…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-25.json"
+ },
+ {
+  "id": "gept-24",
+  "title": "英檢初級單字　第 24 組",
+  "desc": "53 字・Christmas、double、Easter、eve…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-24.json"
+ },
+ {
+  "id": "gept-23",
+  "title": "英檢初級單字　第 23 組",
+  "desc": "54 字・adult、boss、citizen、diplomat…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-23.json"
+ },
+ {
+  "id": "gept-22",
+  "title": "英檢初級單字　第 22 組",
+  "desc": "55 字・bridge、call、car、corner…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-22.json"
+ },
+ {
+  "id": "gept-21",
+  "title": "英檢初級單字　第 21 組",
+  "desc": "54 字・adventure、already、any、career…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-21.json"
+ },
+ {
+  "id": "gept-20",
+  "title": "英檢初級單字　第 20 組",
+  "desc": "55 字・afraid、anger、angry、bored…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-20.json"
+ },
+ {
+  "id": "gept-19",
+  "title": "英檢初級單字　第 19 組",
+  "desc": "60 字・apple、banana、bean、beef…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-19.json"
+ },
+ {
+  "id": "gept-18",
+  "title": "英檢初級單字　第 18 組",
+  "desc": "54 字・bill、buffet、burn、busy…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-18.json"
+ },
+ {
+  "id": "gept-17",
+  "title": "英檢初級單字　第 17 組",
+  "desc": "53 字・army、away、bake、band…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-17.json"
+ },
+ {
+  "id": "gept-16",
+  "title": "英檢初級單字　第 16 組",
+  "desc": "55 字・agree、allow、ask、avoid…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-16.json"
+ },
+ {
+  "id": "gept-15",
+  "title": "英檢初級單字　第 15 組",
+  "desc": "55 字・also、although、and、as…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-15.json"
+ },
+ {
+  "id": "gept-14",
+  "title": "英檢初級單字　第 14 組",
+  "desc": "60 字・animal、ant、bad、bear…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-14.json"
+ },
+ {
+  "id": "gept-13",
+  "title": "英檢初級單字　第 13 組",
+  "desc": "54 字・A.M.、act、add、age…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-13.json"
+ },
+ {
+  "id": "gept-12",
+  "title": "英檢初級單字　第 12 組",
+  "desc": "55 字・after、ago、before、begin…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-12.json"
+ },
+ {
+  "id": "gept-11",
+  "title": "英檢初級單字　第 11 組",
+  "desc": "55 字・abroad、airplane、always、arrive…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-11.json"
+ },
+ {
+  "id": "gept-10",
+  "title": "英檢初級單字　第 10 組",
+  "desc": "55 字・across、along、among、around…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-10.json"
+ },
+ {
+  "id": "gept-09",
+  "title": "英檢初級單字　第 09 組",
+  "desc": "55 字・ability、able、ankle、arm…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-09.json"
+ },
+ {
+  "id": "gept-08",
+  "title": "英檢初級單字　第 08 組",
+  "desc": "60 字・afternoon、April、August、autumn…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-08.json"
+ },
+ {
+  "id": "gept-07",
+  "title": "英檢初級單字　第 07 組",
+  "desc": "60 字・above、apartment、armchair、at…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-07.json"
+ },
+ {
+  "id": "gept-06",
+  "title": "英檢初級單字　第 06 組",
+  "desc": "60 字・beard、beautiful、belt、big…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-06.json"
+ },
+ {
+  "id": "gept-05",
+  "title": "英檢初級單字　第 05 組",
+  "desc": "55 字・a、bath、bed、breakfast…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-05.json"
+ },
+ {
+  "id": "gept-04",
+  "title": "英檢初級單字　第 04 組",
+  "desc": "55 字・airport、bakery、bank、cafeteria…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-04.json"
+ },
+ {
+  "id": "gept-03",
+  "title": "英檢初級單字　第 03 組",
+  "desc": "55 字・anybody、anyone、anything、aunt…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-03.json"
+ },
+ {
+  "id": "gept-02",
+  "title": "英檢初級單字　第 02 組",
+  "desc": "55 字・alphabet、bag、basket、bell…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-02.json"
+ },
+ {
+  "id": "gept-01",
+  "title": "英檢初級單字　第 01 組",
+  "desc": "60 字・actor、actress、am、America…",
+  "date": "",
+  "level": "英檢單字",
+  "file": "gept-01.json"
+ },
+ {
+  "id": "verbs-regular",
+  "title": "國中規則動詞過去式",
+  "desc": "64 個動詞・加 -ed・-d・去 y 加 -ied・重複字尾",
+  "date": "",
+  "level": "動詞三態",
+  "file": "verbs-regular.json"
+ },
+ {
+  "id": "verbs-irregular",
+  "title": "國中不規則動詞三態",
+  "desc": "73 個動詞・過去式・過去分詞",
+  "date": "",
+  "level": "動詞三態",
+  "file": "verbs-irregular.json"
+ },
+ {
   "id": "robots",
   "title": "Can You Fall in Love with a Robot?",
   "desc": "機器人與感情・must／be required to／don't have to",

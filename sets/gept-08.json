@@ -1,0 +1,306 @@
+{
+ "title": "英檢初級單字　第 08 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "afternoon",
+   "pos": "n",
+   "zh": "下午"
+  },
+  {
+   "w": "April",
+   "pos": "n",
+   "zh": "四月"
+  },
+  {
+   "w": "August",
+   "pos": "n",
+   "zh": "八月"
+  },
+  {
+   "w": "autumn",
+   "pos": "n",
+   "zh": "秋天"
+  },
+  {
+   "w": "calendar",
+   "pos": "n",
+   "zh": "日曆、曆法、行事曆"
+  },
+  {
+   "w": "date",
+   "pos": "n",
+   "zh": "日期、約會；寫日期、約會"
+  },
+  {
+   "w": "day",
+   "pos": "n",
+   "zh": "天、白天"
+  },
+  {
+   "w": "December",
+   "pos": "n",
+   "zh": "十二月"
+  },
+  {
+   "w": "eight",
+   "pos": "number",
+   "zh": "八"
+  },
+  {
+   "w": "eleven",
+   "pos": "number",
+   "zh": "十一"
+  },
+  {
+   "w": "evening",
+   "pos": "n",
+   "zh": "傍晚、晚上"
+  },
+  {
+   "w": "February",
+   "pos": "n",
+   "zh": "二月"
+  },
+  {
+   "w": "five",
+   "pos": "number",
+   "zh": "五"
+  },
+  {
+   "w": "four",
+   "pos": "number",
+   "zh": "四"
+  },
+  {
+   "w": "Friday",
+   "pos": "n",
+   "zh": "星期五"
+  },
+  {
+   "w": "hour",
+   "pos": "n",
+   "zh": "小時"
+  },
+  {
+   "w": "January",
+   "pos": "n",
+   "zh": "一月"
+  },
+  {
+   "w": "July",
+   "pos": "n",
+   "zh": "七月"
+  },
+  {
+   "w": "June",
+   "pos": "n",
+   "zh": "六月"
+  },
+  {
+   "w": "March",
+   "pos": "n",
+   "zh": "三月"
+  },
+  {
+   "w": "May",
+   "pos": "n",
+   "zh": "五月"
+  },
+  {
+   "w": "midnight",
+   "pos": "n",
+   "zh": "午夜"
+  },
+  {
+   "w": "minute",
+   "pos": "n",
+   "zh": "分鐘"
+  },
+  {
+   "w": "Monday",
+   "pos": "n",
+   "zh": "星期一"
+  },
+  {
+   "w": "month",
+   "pos": "n",
+   "zh": "月"
+  },
+  {
+   "w": "morning",
+   "pos": "n",
+   "zh": "早晨"
+  },
+  {
+   "w": "night",
+   "pos": "n",
+   "zh": "晚上"
+  },
+  {
+   "w": "nine",
+   "pos": "number",
+   "zh": "九"
+  },
+  {
+   "w": "noon",
+   "pos": "n",
+   "zh": "正午"
+  },
+  {
+   "w": "November",
+   "pos": "n",
+   "zh": "十一月"
+  },
+  {
+   "w": "o'clock",
+   "pos": "adv",
+   "zh": "…點鐘"
+  },
+  {
+   "w": "October",
+   "pos": "n",
+   "zh": "十月"
+  },
+  {
+   "w": "one",
+   "pos": "number",
+   "zh": "一(個)"
+  },
+  {
+   "w": "Saturday",
+   "pos": "n",
+   "zh": "星期六"
+  },
+  {
+   "w": "season",
+   "pos": "n",
+   "zh": "季節"
+  },
+  {
+   "w": "second",
+   "pos": "n",
+   "zh": "第二位；秒"
+  },
+  {
+   "w": "September",
+   "pos": "n",
+   "zh": "九月"
+  },
+  {
+   "w": "seven",
+   "pos": "number",
+   "zh": "七"
+  },
+  {
+   "w": "six",
+   "pos": "number",
+   "zh": "六"
+  },
+  {
+   "w": "spring",
+   "pos": "n",
+   "zh": "春天、泉水"
+  },
+  {
+   "w": "summer",
+   "pos": "n",
+   "zh": "夏天"
+  },
+  {
+   "w": "Sunday",
+   "pos": "n",
+   "zh": "星期天"
+  },
+  {
+   "w": "ten",
+   "pos": "number",
+   "zh": "十"
+  },
+  {
+   "w": "thirteen",
+   "pos": "number",
+   "zh": "十三"
+  },
+  {
+   "w": "three",
+   "pos": "number",
+   "zh": "三"
+  },
+  {
+   "w": "Thursday",
+   "pos": "n",
+   "zh": "星期四"
+  },
+  {
+   "w": "time",
+   "pos": "n",
+   "zh": "時間；計時"
+  },
+  {
+   "w": "today",
+   "pos": "adv",
+   "zh": "今天"
+  },
+  {
+   "w": "tomorrow",
+   "pos": "adv",
+   "zh": "明天"
+  },
+  {
+   "w": "Tuesday",
+   "pos": "n",
+   "zh": "星期二"
+  },
+  {
+   "w": "twelve",
+   "pos": "number",
+   "zh": "十二"
+  },
+  {
+   "w": "two",
+   "pos": "number",
+   "zh": "二"
+  },
+  {
+   "w": "Wednesday",
+   "pos": "n",
+   "zh": "星期三"
+  },
+  {
+   "w": "week",
+   "pos": "n",
+   "zh": "星期"
+  },
+  {
+   "w": "weekday",
+   "pos": "n",
+   "zh": "平日"
+  },
+  {
+   "w": "weekend",
+   "pos": "n",
+   "zh": "週末"
+  },
+  {
+   "w": "winter",
+   "pos": "n",
+   "zh": "冬天"
+  },
+  {
+   "w": "year",
+   "pos": "n",
+   "zh": "年"
+  },
+  {
+   "w": "yesterday",
+   "pos": "adv",
+   "zh": "昨天"
+  },
+  {
+   "w": "zero",
+   "pos": "number",
+   "zh": "零"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 03 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "anybody",
+   "pos": "pron",
+   "zh": "任何人"
+  },
+  {
+   "w": "anyone",
+   "pos": "pron",
+   "zh": "任何人"
+  },
+  {
+   "w": "anything",
+   "pos": "pron",
+   "zh": "任何東西、任何事情"
+  },
+  {
+   "w": "aunt",
+   "pos": "n",
+   "zh": "姑姑、阿姨、舅媽"
+  },
+  {
+   "w": "baby",
+   "pos": "n",
+   "zh": "嬰兒、幼稚的人、(暱稱)寶貝"
+  },
+  {
+   "w": "boy",
+   "pos": "n",
+   "zh": "男孩"
+  },
+  {
+   "w": "brother",
+   "pos": "n",
+   "zh": "兄弟"
+  },
+  {
+   "w": "captain",
+   "pos": "n",
+   "zh": "隊長、機長、船長、上尉"
+  },
+  {
+   "w": "child",
+   "pos": "n",
+   "zh": "小孩、兒童"
+  },
+  {
+   "w": "clerk",
+   "pos": "n",
+   "zh": "店員、職員"
+  },
+  {
+   "w": "coach",
+   "pos": "n",
+   "zh": "教練；培訓、指導"
+  },
+  {
+   "w": "cousin",
+   "pos": "n",
+   "zh": "堂(表)兄弟姊妹"
+  },
+  {
+   "w": "dad",
+   "pos": "n",
+   "zh": "爸爸"
+  },
+  {
+   "w": "daughter",
+   "pos": "n",
+   "zh": "女兒"
+  },
+  {
+   "w": "dentist",
+   "pos": "n",
+   "zh": "牙醫"
+  },
+  {
+   "w": "doctor",
+   "pos": "n",
+   "zh": "醫生、博士"
+  },
+  {
+   "w": "driver",
+   "pos": "n",
+   "zh": "駕駛員"
+  },
+  {
+   "w": "engineer",
+   "pos": "n",
+   "zh": "工程師"
+  },
+  {
+   "w": "everybody",
+   "pos": "pron",
+   "zh": "每個人"
+  },
+  {
+   "w": "everyone",
+   "pos": "pron",
+   "zh": "每人"
+  },
+  {
+   "w": "everything",
+   "pos": "pron",
+   "zh": "每件事"
+  },
+  {
+   "w": "family",
+   "pos": "n",
+   "zh": "家人、家庭"
+  },
+  {
+   "w": "farmer",
+   "pos": "n",
+   "zh": "農夫"
+  },
+  {
+   "w": "father",
+   "pos": "n",
+   "zh": "父親"
+  },
+  {
+   "w": "fisherman",
+   "pos": "n",
+   "zh": "漁民"
+  },
+  {
+   "w": "friend",
+   "pos": "n",
+   "zh": "朋友"
+  },
+  {
+   "w": "girl",
+   "pos": "n",
+   "zh": "女孩"
+  },
+  {
+   "w": "granddaughter",
+   "pos": "n",
+   "zh": "孫女"
+  },
+  {
+   "w": "grandfather",
+   "pos": "n",
+   "zh": "祖父"
+  },
+  {
+   "w": "grandmother",
+   "pos": "n",
+   "zh": "祖母"
+  },
+  {
+   "w": "grandson",
+   "pos": "n",
+   "zh": "孫子"
+  },
+  {
+   "w": "husband",
+   "pos": "n",
+   "zh": "丈夫"
+  },
+  {
+   "w": "journalist",
+   "pos": "n",
+   "zh": "新聞記者"
+  },
+  {
+   "w": "kid",
+   "pos": "n",
+   "zh": "小孩"
+  },
+  {
+   "w": "man",
+   "pos": "n",
+   "zh": "男人"
+  },
+  {
+   "w": "mother",
+   "pos": "n",
+   "zh": "母親"
+  },
+  {
+   "w": "nephew",
+   "pos": "n",
+   "zh": "姪子、外甥"
+  },
+  {
+   "w": "niece",
+   "pos": "n",
+   "zh": "姪女、甥女"
+  },
+  {
+   "w": "nobody",
+   "pos": "pron",
+   "zh": "沒有人"
+  },
+  {
+   "w": "parent",
+   "pos": "n",
+   "zh": "父母親"
+  },
+  {
+   "w": "people",
+   "pos": "n",
+   "zh": "人、人們、民族"
+  },
+  {
+   "w": "person",
+   "pos": "n",
+   "zh": "人"
+  },
+  {
+   "w": "sister",
+   "pos": "n",
+   "zh": "姐妹"
+  },
+  {
+   "w": "somebody",
+   "pos": "pron",
+   "zh": "某人"
+  },
+  {
+   "w": "someone",
+   "pos": "pron",
+   "zh": "某人"
+  },
+  {
+   "w": "something",
+   "pos": "pron",
+   "zh": "某個東西"
+  },
+  {
+   "w": "son",
+   "pos": "n",
+   "zh": "兒子"
+  },
+  {
+   "w": "that",
+   "pos": "conj",
+   "zh": "引導子句"
+  },
+  {
+   "w": "these",
+   "pos": "pron",
+   "zh": "這些；這些的"
+  },
+  {
+   "w": "thing",
+   "pos": "n",
+   "zh": "東西、物品"
+  },
+  {
+   "w": "this",
+   "pos": "pron",
+   "zh": "這個；這"
+  },
+  {
+   "w": "those",
+   "pos": "pron",
+   "zh": "那些；那些的"
+  },
+  {
+   "w": "uncle",
+   "pos": "n",
+   "zh": "叔叔"
+  },
+  {
+   "w": "wife",
+   "pos": "n",
+   "zh": "妻子"
+  },
+  {
+   "w": "woman",
+   "pos": "n",
+   "zh": "女人"
+  }
+ ]
+}

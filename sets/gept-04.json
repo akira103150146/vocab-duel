@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 04 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "airport",
+   "pos": "n",
+   "zh": "機場"
+  },
+  {
+   "w": "bakery",
+   "pos": "n",
+   "zh": "麵包店"
+  },
+  {
+   "w": "bank",
+   "pos": "n",
+   "zh": "銀行；堤、岸"
+  },
+  {
+   "w": "cafeteria",
+   "pos": "n",
+   "zh": "自助餐廳"
+  },
+  {
+   "w": "campus",
+   "pos": "n",
+   "zh": "校園、校區"
+  },
+  {
+   "w": "church",
+   "pos": "n",
+   "zh": "教堂、教會"
+  },
+  {
+   "w": "city",
+   "pos": "n",
+   "zh": "城市"
+  },
+  {
+   "w": "college",
+   "pos": "n",
+   "zh": "大學、學院"
+  },
+  {
+   "w": "company",
+   "pos": "n",
+   "zh": "公司；陪伴"
+  },
+  {
+   "w": "countryside",
+   "pos": "n",
+   "zh": "鄉間"
+  },
+  {
+   "w": "downtown",
+   "pos": "adv",
+   "zh": "往市區；市區的；市區"
+  },
+  {
+   "w": "drugstore",
+   "pos": "n",
+   "zh": "藥局"
+  },
+  {
+   "w": "factory",
+   "pos": "n",
+   "zh": "工廠"
+  },
+  {
+   "w": "farm",
+   "pos": "n",
+   "zh": "農場"
+  },
+  {
+   "w": "gym",
+   "pos": "n",
+   "zh": "體育館"
+  },
+  {
+   "w": "hospital",
+   "pos": "n",
+   "zh": "醫院"
+  },
+  {
+   "w": "hotel",
+   "pos": "n",
+   "zh": "旅館"
+  },
+  {
+   "w": "how",
+   "pos": "adv",
+   "zh": "如何、怎麼樣"
+  },
+  {
+   "w": "kindergarten",
+   "pos": "n",
+   "zh": "幼稚園"
+  },
+  {
+   "w": "lawyer",
+   "pos": "n",
+   "zh": "律師"
+  },
+  {
+   "w": "library",
+   "pos": "n",
+   "zh": "圖書館"
+  },
+  {
+   "w": "mall",
+   "pos": "n",
+   "zh": "購物中心"
+  },
+  {
+   "w": "manager",
+   "pos": "n",
+   "zh": "負責人、經理"
+  },
+  {
+   "w": "market",
+   "pos": "n",
+   "zh": "市場；行銷、銷售"
+  },
+  {
+   "w": "mechanic",
+   "pos": "n",
+   "zh": "機械工、修理工"
+  },
+  {
+   "w": "museum",
+   "pos": "n",
+   "zh": "博物館"
+  },
+  {
+   "w": "musician",
+   "pos": "n",
+   "zh": "音樂家"
+  },
+  {
+   "w": "nurse",
+   "pos": "n",
+   "zh": "護理師；照護"
+  },
+  {
+   "w": "office",
+   "pos": "n",
+   "zh": "辦公室"
+  },
+  {
+   "w": "painter",
+   "pos": "n",
+   "zh": "畫家"
+  },
+  {
+   "w": "park",
+   "pos": "n",
+   "zh": "公園"
+  },
+  {
+   "w": "photographer",
+   "pos": "n",
+   "zh": "攝影師"
+  },
+  {
+   "w": "playground",
+   "pos": "n",
+   "zh": "操場、遊樂場"
+  },
+  {
+   "w": "police",
+   "pos": "n",
+   "zh": "警方"
+  },
+  {
+   "w": "policeman",
+   "pos": "n",
+   "zh": "警察"
+  },
+  {
+   "w": "post",
+   "pos": "n",
+   "zh": "郵件、貼文；郵寄、發佈"
+  },
+  {
+   "w": "restaurant",
+   "pos": "n",
+   "zh": "餐館"
+  },
+  {
+   "w": "station",
+   "pos": "n",
+   "zh": "車站、(提供服務或進行某工作的)站、電視台"
+  },
+  {
+   "w": "store",
+   "pos": "n",
+   "zh": "商店"
+  },
+  {
+   "w": "street",
+   "pos": "n",
+   "zh": "街"
+  },
+  {
+   "w": "supermarket",
+   "pos": "n",
+   "zh": "超級市場"
+  },
+  {
+   "w": "temple",
+   "pos": "n",
+   "zh": "廟"
+  },
+  {
+   "w": "theater",
+   "pos": "n",
+   "zh": "電影院"
+  },
+  {
+   "w": "town",
+   "pos": "n",
+   "zh": "城鎮"
+  },
+  {
+   "w": "university",
+   "pos": "n",
+   "zh": "大學"
+  },
+  {
+   "w": "village",
+   "pos": "n",
+   "zh": "村莊"
+  },
+  {
+   "w": "what",
+   "pos": "pron",
+   "zh": "什麼"
+  },
+  {
+   "w": "when",
+   "pos": "conj",
+   "zh": "當；何時；當時"
+  },
+  {
+   "w": "where",
+   "pos": "adv",
+   "zh": "在哪裡；在…的地方"
+  },
+  {
+   "w": "which",
+   "pos": "pron",
+   "zh": "哪一個"
+  },
+  {
+   "w": "who",
+   "pos": "pron",
+   "zh": "誰、什麼人"
+  },
+  {
+   "w": "whom",
+   "pos": "pron",
+   "zh": "誰、什麼人"
+  },
+  {
+   "w": "whose",
+   "pos": "determiner",
+   "zh": "誰的"
+  },
+  {
+   "w": "why",
+   "pos": "adv",
+   "zh": "為什麼"
+  },
+  {
+   "w": "zoo",
+   "pos": "n",
+   "zh": "動物園"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "title": "英檢初級單字　第 34 組",
+ "subtitle": "單字",
+ "words": [
+  {
+   "w": "fantastic",
+   "pos": "adj",
+   "zh": "極好的"
+  },
+  {
+   "w": "fashion",
+   "pos": "n",
+   "zh": "流行時尚"
+  },
+  {
+   "w": "fashionable",
+   "pos": "adj",
+   "zh": "時髦的"
+  },
+  {
+   "w": "faucet",
+   "pos": "n",
+   "zh": "水龍頭"
+  },
+  {
+   "w": "favorite",
+   "pos": "adj",
+   "zh": "最喜愛的；最喜愛的人/物"
+  },
+  {
+   "w": "fee",
+   "pos": "n",
+   "zh": "費用"
+  },
+  {
+   "w": "fellow",
+   "pos": "n",
+   "zh": "夥伴；同類的、同伴的"
+  },
+  {
+   "w": "female",
+   "pos": "adj",
+   "zh": "女性的；女性"
+  },
+  {
+   "w": "figure",
+   "pos": "n",
+   "zh": "數字、圖表"
+  },
+  {
+   "w": "final",
+   "pos": "adj",
+   "zh": "最後的"
+  },
+  {
+   "w": "flashlight",
+   "pos": "n",
+   "zh": "手電筒"
+  },
+  {
+   "w": "flat tire",
+   "pos": "n",
+   "zh": "沒氣的輪胎"
+  },
+  {
+   "w": "flower",
+   "pos": "n",
+   "zh": "花"
+  },
+  {
+   "w": "focus",
+   "pos": "n",
+   "zh": "焦點；聚焦"
+  },
+  {
+   "w": "follow",
+   "pos": "v",
+   "zh": "跟隨、接著、遵循"
+  },
+  {
+   "w": "following",
+   "pos": "adj",
+   "zh": "接著的、下列的；在…之後；下列事物；追隨者"
+  },
+  {
+   "w": "foolish",
+   "pos": "adj",
+   "zh": "愚蠢的"
+  },
+  {
+   "w": "forest",
+   "pos": "n",
+   "zh": "森林"
+  },
+  {
+   "w": "forgive",
+   "pos": "v",
+   "zh": "原諒"
+  },
+  {
+   "w": "formal",
+   "pos": "adj",
+   "zh": "正式的"
+  },
+  {
+   "w": "former",
+   "pos": "pron",
+   "zh": "前者；從前的"
+  },
+  {
+   "w": "forward",
+   "pos": "adv",
+   "zh": "向前；前面的"
+  },
+  {
+   "w": "freedom",
+   "pos": "n",
+   "zh": "自由"
+  },
+  {
+   "w": "French fries",
+   "pos": "n",
+   "zh": "炸薯條"
+  },
+  {
+   "w": "friendship",
+   "pos": "n",
+   "zh": "友誼"
+  },
+  {
+   "w": "frighten",
+   "pos": "v",
+   "zh": "使驚恐"
+  },
+  {
+   "w": "frisbee",
+   "pos": "n",
+   "zh": "飛盤"
+  },
+  {
+   "w": "function",
+   "pos": "n",
+   "zh": "功用；發揮功用"
+  },
+  {
+   "w": "further",
+   "pos": "adv",
+   "zh": "進一步地；進一步的"
+  },
+  {
+   "w": "garbage",
+   "pos": "n",
+   "zh": "垃圾"
+  },
+  {
+   "w": "gasoline",
+   "pos": "n",
+   "zh": "石油"
+  },
+  {
+   "w": "gather",
+   "pos": "v",
+   "zh": "聚集"
+  },
+  {
+   "w": "general",
+   "pos": "adj",
+   "zh": "一般的、普遍的"
+  },
+  {
+   "w": "generation",
+   "pos": "n",
+   "zh": "世代"
+  },
+  {
+   "w": "geography",
+   "pos": "n",
+   "zh": "地理學"
+  },
+  {
+   "w": "gesture",
+   "pos": "n",
+   "zh": "手勢；做手勢"
+  },
+  {
+   "w": "glasses",
+   "pos": "n",
+   "zh": "眼鏡"
+  },
+  {
+   "w": "good-looking",
+   "pos": "adj",
+   "zh": "好看的"
+  },
+  {
+   "w": "goodbye",
+   "pos": "n",
+   "zh": "再見"
+  },
+  {
+   "w": "government",
+   "pos": "n",
+   "zh": "政府"
+  },
+  {
+   "w": "grade",
+   "pos": "n",
+   "zh": "成績"
+  },
+  {
+   "w": "ground",
+   "pos": "n",
+   "zh": "地面"
+  },
+  {
+   "w": "growth",
+   "pos": "n",
+   "zh": "成長"
+  },
+  {
+   "w": "haircut",
+   "pos": "n",
+   "zh": "理髮、 髮型"
+  },
+  {
+   "w": "hammer",
+   "pos": "n",
+   "zh": "鐵鎚"
+  },
+  {
+   "w": "handle",
+   "pos": "v",
+   "zh": "處理"
+  },
+  {
+   "w": "hanger",
+   "pos": "n",
+   "zh": "掛鉤、衣架"
+  },
+  {
+   "w": "hardly",
+   "pos": "adv",
+   "zh": "幾乎不"
+  },
+  {
+   "w": "height",
+   "pos": "n",
+   "zh": "高度"
+  },
+  {
+   "w": "helpful",
+   "pos": "adj",
+   "zh": "有幫助的"
+  },
+  {
+   "w": "heroine",
+   "pos": "n",
+   "zh": "女英雄、女主角"
+  },
+  {
+   "w": "history",
+   "pos": "n",
+   "zh": "歷史"
+  },
+  {
+   "w": "homesick",
+   "pos": "adj",
+   "zh": "想家的"
+  },
+  {
+   "w": "hometown",
+   "pos": "n",
+   "zh": "家鄉"
+  },
+  {
+   "w": "honesty",
+   "pos": "n",
+   "zh": "誠實"
+  }
+ ]
+}

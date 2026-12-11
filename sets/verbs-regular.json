@@ -1,0 +1,971 @@
+{
+ "title": "國中規則動詞過去式",
+ "subtitle": "動詞變化",
+ "labels": {
+  "form": "動詞變化"
+ },
+ "words": [
+  {
+   "w": "ask",
+   "pos": "v",
+   "zh": "詢問"
+  },
+  {
+   "w": "answer",
+   "pos": "v",
+   "zh": "回答"
+  },
+  {
+   "w": "call",
+   "pos": "v",
+   "zh": "打電話"
+  },
+  {
+   "w": "clean",
+   "pos": "v",
+   "zh": "打掃"
+  },
+  {
+   "w": "climb",
+   "pos": "v",
+   "zh": "爬"
+  },
+  {
+   "w": "cook",
+   "pos": "v",
+   "zh": "烹飪"
+  },
+  {
+   "w": "enjoy",
+   "pos": "v",
+   "zh": "享受"
+  },
+  {
+   "w": "help",
+   "pos": "v",
+   "zh": "幫忙"
+  },
+  {
+   "w": "join",
+   "pos": "v",
+   "zh": "參加"
+  },
+  {
+   "w": "jump",
+   "pos": "v",
+   "zh": "跳"
+  },
+  {
+   "w": "look",
+   "pos": "v",
+   "zh": "看"
+  },
+  {
+   "w": "need",
+   "pos": "v",
+   "zh": "需要"
+  },
+  {
+   "w": "open",
+   "pos": "v",
+   "zh": "打開"
+  },
+  {
+   "w": "paint",
+   "pos": "v",
+   "zh": "畫畫"
+  },
+  {
+   "w": "play",
+   "pos": "v",
+   "zh": "玩"
+  },
+  {
+   "w": "start",
+   "pos": "v",
+   "zh": "開始"
+  },
+  {
+   "w": "stay",
+   "pos": "v",
+   "zh": "停留"
+  },
+  {
+   "w": "talk",
+   "pos": "v",
+   "zh": "說話"
+  },
+  {
+   "w": "visit",
+   "pos": "v",
+   "zh": "拜訪"
+  },
+  {
+   "w": "wait",
+   "pos": "v",
+   "zh": "等待"
+  },
+  {
+   "w": "walk",
+   "pos": "v",
+   "zh": "走路"
+  },
+  {
+   "w": "want",
+   "pos": "v",
+   "zh": "想要"
+  },
+  {
+   "w": "wash",
+   "pos": "v",
+   "zh": "洗"
+  },
+  {
+   "w": "watch",
+   "pos": "v",
+   "zh": "觀看"
+  },
+  {
+   "w": "work",
+   "pos": "v",
+   "zh": "工作"
+  },
+  {
+   "w": "rain",
+   "pos": "v",
+   "zh": "下雨"
+  },
+  {
+   "w": "listen",
+   "pos": "v",
+   "zh": "聆聽"
+  },
+  {
+   "w": "remember",
+   "pos": "v",
+   "zh": "記得"
+  },
+  {
+   "w": "agree",
+   "pos": "v",
+   "zh": "同意"
+  },
+  {
+   "w": "arrive",
+   "pos": "v",
+   "zh": "到達"
+  },
+  {
+   "w": "believe",
+   "pos": "v",
+   "zh": "相信"
+  },
+  {
+   "w": "close",
+   "pos": "v",
+   "zh": "關上"
+  },
+  {
+   "w": "dance",
+   "pos": "v",
+   "zh": "跳舞"
+  },
+  {
+   "w": "decide",
+   "pos": "v",
+   "zh": "決定"
+  },
+  {
+   "w": "die",
+   "pos": "v",
+   "zh": "死亡"
+  },
+  {
+   "w": "hate",
+   "pos": "v",
+   "zh": "討厭"
+  },
+  {
+   "w": "hope",
+   "pos": "v",
+   "zh": "希望"
+  },
+  {
+   "w": "invite",
+   "pos": "v",
+   "zh": "邀請"
+  },
+  {
+   "w": "like",
+   "pos": "v",
+   "zh": "喜歡"
+  },
+  {
+   "w": "live",
+   "pos": "v",
+   "zh": "居住"
+  },
+  {
+   "w": "love",
+   "pos": "v",
+   "zh": "愛"
+  },
+  {
+   "w": "move",
+   "pos": "v",
+   "zh": "移動"
+  },
+  {
+   "w": "practice",
+   "pos": "v",
+   "zh": "練習"
+  },
+  {
+   "w": "prepare",
+   "pos": "v",
+   "zh": "準備"
+  },
+  {
+   "w": "save",
+   "pos": "v",
+   "zh": "儲存、拯救"
+  },
+  {
+   "w": "share",
+   "pos": "v",
+   "zh": "分享"
+  },
+  {
+   "w": "smile",
+   "pos": "v",
+   "zh": "微笑"
+  },
+  {
+   "w": "use",
+   "pos": "v",
+   "zh": "使用"
+  },
+  {
+   "w": "cry",
+   "pos": "v",
+   "zh": "哭"
+  },
+  {
+   "w": "hurry",
+   "pos": "v",
+   "zh": "趕快"
+  },
+  {
+   "w": "study",
+   "pos": "v",
+   "zh": "讀書"
+  },
+  {
+   "w": "try",
+   "pos": "v",
+   "zh": "嘗試"
+  },
+  {
+   "w": "worry",
+   "pos": "v",
+   "zh": "擔心"
+  },
+  {
+   "w": "carry",
+   "pos": "v",
+   "zh": "搬、帶"
+  },
+  {
+   "w": "marry",
+   "pos": "v",
+   "zh": "結婚"
+  },
+  {
+   "w": "chat",
+   "pos": "v",
+   "zh": "聊天"
+  },
+  {
+   "w": "jog",
+   "pos": "v",
+   "zh": "慢跑"
+  },
+  {
+   "w": "mop",
+   "pos": "v",
+   "zh": "拖地"
+  },
+  {
+   "w": "plan",
+   "pos": "v",
+   "zh": "計劃"
+  },
+  {
+   "w": "shop",
+   "pos": "v",
+   "zh": "購物"
+  },
+  {
+   "w": "skip",
+   "pos": "v",
+   "zh": "略過"
+  },
+  {
+   "w": "stop",
+   "pos": "v",
+   "zh": "停止"
+  },
+  {
+   "w": "drop",
+   "pos": "v",
+   "zh": "掉落"
+  },
+  {
+   "w": "hug",
+   "pos": "v",
+   "zh": "擁抱"
+  }
+ ],
+ "form": [
+  {
+   "q": "ask（詢問）的過去式：___",
+   "ans": "asked",
+   "wrong": [
+    "askd",
+    "askked",
+    "asking"
+   ],
+   "note": "ask → asked　直接加 -ed"
+  },
+  {
+   "q": "answer（回答）的過去式：___",
+   "ans": "answered",
+   "wrong": [
+    "answerd",
+    "answerred",
+    "answering"
+   ],
+   "note": "answer → answered　直接加 -ed"
+  },
+  {
+   "q": "call（打電話）的過去式：___",
+   "ans": "called",
+   "wrong": [
+    "calld",
+    "callled",
+    "calling"
+   ],
+   "note": "call → called　直接加 -ed"
+  },
+  {
+   "q": "clean（打掃）的過去式：___",
+   "ans": "cleaned",
+   "wrong": [
+    "cleand",
+    "cleanned",
+    "cleaning"
+   ],
+   "note": "clean → cleaned　直接加 -ed"
+  },
+  {
+   "q": "climb（爬）的過去式：___",
+   "ans": "climbed",
+   "wrong": [
+    "climbd",
+    "climbbed",
+    "climbing"
+   ],
+   "note": "climb → climbed　直接加 -ed"
+  },
+  {
+   "q": "cook（烹飪）的過去式：___",
+   "ans": "cooked",
+   "wrong": [
+    "cookd",
+    "cookked",
+    "cooking"
+   ],
+   "note": "cook → cooked　直接加 -ed"
+  },
+  {
+   "q": "enjoy（享受）的過去式：___",
+   "ans": "enjoyed",
+   "wrong": [
+    "enjoyd",
+    "enjoyyed",
+    "enjoying"
+   ],
+   "note": "enjoy → enjoyed　直接加 -ed"
+  },
+  {
+   "q": "help（幫忙）的過去式：___",
+   "ans": "helped",
+   "wrong": [
+    "helpd",
+    "helpped",
+    "helping"
+   ],
+   "note": "help → helped　直接加 -ed"
+  },
+  {
+   "q": "join（參加）的過去式：___",
+   "ans": "joined",
+   "wrong": [
+    "joind",
+    "joinned",
+    "joining"
+   ],
+   "note": "join → joined　直接加 -ed"
+  },
+  {
+   "q": "jump（跳）的過去式：___",
+   "ans": "jumped",
+   "wrong": [
+    "jumpd",
+    "jumpped",
+    "jumping"
+   ],
+   "note": "jump → jumped　直接加 -ed"
+  },
+  {
+   "q": "look（看）的過去式：___",
+   "ans": "looked",
+   "wrong": [
+    "lookd",
+    "lookked",
+    "looking"
+   ],
+   "note": "look → looked　直接加 -ed"
+  },
+  {
+   "q": "need（需要）的過去式：___",
+   "ans": "needed",
+   "wrong": [
+    "needd",
+    "needded",
+    "needing"
+   ],
+   "note": "need → needed　直接加 -ed"
+  },
+  {
+   "q": "open（打開）的過去式：___",
+   "ans": "opened",
+   "wrong": [
+    "opend",
+    "openned",
+    "opening"
+   ],
+   "note": "open → opened　直接加 -ed"
+  },
+  {
+   "q": "paint（畫畫）的過去式：___",
+   "ans": "painted",
+   "wrong": [
+    "paintd",
+    "paintted",
+    "painting"
+   ],
+   "note": "paint → painted　直接加 -ed"
+  },
+  {
+   "q": "play（玩）的過去式：___",
+   "ans": "played",
+   "wrong": [
+    "playd",
+    "playyed",
+    "playing"
+   ],
+   "note": "play → played　直接加 -ed"
+  },
+  {
+   "q": "start（開始）的過去式：___",
+   "ans": "started",
+   "wrong": [
+    "startd",
+    "startted",
+    "starting"
+   ],
+   "note": "start → started　直接加 -ed"
+  },
+  {
+   "q": "stay（停留）的過去式：___",
+   "ans": "stayed",
+   "wrong": [
+    "stayd",
+    "stayyed",
+    "staying"
+   ],
+   "note": "stay → stayed　直接加 -ed"
+  },
+  {
+   "q": "talk（說話）的過去式：___",
+   "ans": "talked",
+   "wrong": [
+    "talkd",
+    "talkked",
+    "talking"
+   ],
+   "note": "talk → talked　直接加 -ed"
+  },
+  {
+   "q": "visit（拜訪）的過去式：___",
+   "ans": "visited",
+   "wrong": [
+    "visitd",
+    "visitted",
+    "visiting"
+   ],
+   "note": "visit → visited　直接加 -ed"
+  },
+  {
+   "q": "wait（等待）的過去式：___",
+   "ans": "waited",
+   "wrong": [
+    "waitd",
+    "waitted",
+    "waiting"
+   ],
+   "note": "wait → waited　直接加 -ed"
+  },
+  {
+   "q": "walk（走路）的過去式：___",
+   "ans": "walked",
+   "wrong": [
+    "walkd",
+    "walkked",
+    "walking"
+   ],
+   "note": "walk → walked　直接加 -ed"
+  },
+  {
+   "q": "want（想要）的過去式：___",
+   "ans": "wanted",
+   "wrong": [
+    "wantd",
+    "wantted",
+    "wanting"
+   ],
+   "note": "want → wanted　直接加 -ed"
+  },
+  {
+   "q": "wash（洗）的過去式：___",
+   "ans": "washed",
+   "wrong": [
+    "washd",
+    "washhed",
+    "washing"
+   ],
+   "note": "wash → washed　直接加 -ed"
+  },
+  {
+   "q": "watch（觀看）的過去式：___",
+   "ans": "watched",
+   "wrong": [
+    "watchd",
+    "watchhed",
+    "watching"
+   ],
+   "note": "watch → watched　直接加 -ed"
+  },
+  {
+   "q": "work（工作）的過去式：___",
+   "ans": "worked",
+   "wrong": [
+    "workd",
+    "workked",
+    "working"
+   ],
+   "note": "work → worked　直接加 -ed"
+  },
+  {
+   "q": "rain（下雨）的過去式：___",
+   "ans": "rained",
+   "wrong": [
+    "raind",
+    "rainned",
+    "raining"
+   ],
+   "note": "rain → rained　直接加 -ed"
+  },
+  {
+   "q": "listen（聆聽）的過去式：___",
+   "ans": "listened",
+   "wrong": [
+    "listend",
+    "listenned",
+    "listening"
+   ],
+   "note": "listen → listened　直接加 -ed"
+  },
+  {
+   "q": "remember（記得）的過去式：___",
+   "ans": "remembered",
+   "wrong": [
+    "rememberd",
+    "rememberred",
+    "remembering"
+   ],
+   "note": "remember → remembered　直接加 -ed"
+  },
+  {
+   "q": "agree（同意）的過去式：___",
+   "ans": "agreed",
+   "wrong": [
+    "agreeed",
+    "agred",
+    "agreing"
+   ],
+   "note": "agree → agreed　字尾是 e，只加 -d"
+  },
+  {
+   "q": "arrive（到達）的過去式：___",
+   "ans": "arrived",
+   "wrong": [
+    "arriveed",
+    "arrivd",
+    "arriving"
+   ],
+   "note": "arrive → arrived　字尾是 e，只加 -d"
+  },
+  {
+   "q": "believe（相信）的過去式：___",
+   "ans": "believed",
+   "wrong": [
+    "believeed",
+    "believd",
+    "believing"
+   ],
+   "note": "believe → believed　字尾是 e，只加 -d"
+  },
+  {
+   "q": "close（關上）的過去式：___",
+   "ans": "closed",
+   "wrong": [
+    "closeed",
+    "closd",
+    "closing"
+   ],
+   "note": "close → closed　字尾是 e，只加 -d"
+  },
+  {
+   "q": "dance（跳舞）的過去式：___",
+   "ans": "danced",
+   "wrong": [
+    "danceed",
+    "dancd",
+    "dancing"
+   ],
+   "note": "dance → danced　字尾是 e，只加 -d"
+  },
+  {
+   "q": "decide（決定）的過去式：___",
+   "ans": "decided",
+   "wrong": [
+    "decideed",
+    "decidd",
+    "deciding"
+   ],
+   "note": "decide → decided　字尾是 e，只加 -d"
+  },
+  {
+   "q": "die（死亡）的過去式：___",
+   "ans": "died",
+   "wrong": [
+    "dieed",
+    "did",
+    "diing"
+   ],
+   "note": "die → died　字尾是 e，只加 -d"
+  },
+  {
+   "q": "hate（討厭）的過去式：___",
+   "ans": "hated",
+   "wrong": [
+    "hateed",
+    "hatd",
+    "hating"
+   ],
+   "note": "hate → hated　字尾是 e，只加 -d"
+  },
+  {
+   "q": "hope（希望）的過去式：___",
+   "ans": "hoped",
+   "wrong": [
+    "hopeed",
+    "hopd",
+    "hoping"
+   ],
+   "note": "hope → hoped　字尾是 e，只加 -d"
+  },
+  {
+   "q": "invite（邀請）的過去式：___",
+   "ans": "invited",
+   "wrong": [
+    "inviteed",
+    "invitd",
+    "inviting"
+   ],
+   "note": "invite → invited　字尾是 e，只加 -d"
+  },
+  {
+   "q": "like（喜歡）的過去式：___",
+   "ans": "liked",
+   "wrong": [
+    "likeed",
+    "likd",
+    "liking"
+   ],
+   "note": "like → liked　字尾是 e，只加 -d"
+  },
+  {
+   "q": "live（居住）的過去式：___",
+   "ans": "lived",
+   "wrong": [
+    "liveed",
+    "livd",
+    "living"
+   ],
+   "note": "live → lived　字尾是 e，只加 -d"
+  },
+  {
+   "q": "love（愛）的過去式：___",
+   "ans": "loved",
+   "wrong": [
+    "loveed",
+    "lovd",
+    "loving"
+   ],
+   "note": "love → loved　字尾是 e，只加 -d"
+  },
+  {
+   "q": "move（移動）的過去式：___",
+   "ans": "moved",
+   "wrong": [
+    "moveed",
+    "movd",
+    "moving"
+   ],
+   "note": "move → moved　字尾是 e，只加 -d"
+  },
+  {
+   "q": "practice（練習）的過去式：___",
+   "ans": "practiced",
+   "wrong": [
+    "practiceed",
+    "practicd",
+    "practicing"
+   ],
+   "note": "practice → practiced　字尾是 e，只加 -d"
+  },
+  {
+   "q": "prepare（準備）的過去式：___",
+   "ans": "prepared",
+   "wrong": [
+    "prepareed",
+    "prepard",
+    "preparing"
+   ],
+   "note": "prepare → prepared　字尾是 e，只加 -d"
+  },
+  {
+   "q": "save（儲存、拯救）的過去式：___",
+   "ans": "saved",
+   "wrong": [
+    "saveed",
+    "savd",
+    "saving"
+   ],
+   "note": "save → saved　字尾是 e，只加 -d"
+  },
+  {
+   "q": "share（分享）的過去式：___",
+   "ans": "shared",
+   "wrong": [
+    "shareed",
+    "shard",
+    "sharing"
+   ],
+   "note": "share → shared　字尾是 e，只加 -d"
+  },
+  {
+   "q": "smile（微笑）的過去式：___",
+   "ans": "smiled",
+   "wrong": [
+    "smileed",
+    "smild",
+    "smiling"
+   ],
+   "note": "smile → smiled　字尾是 e，只加 -d"
+  },
+  {
+   "q": "use（使用）的過去式：___",
+   "ans": "used",
+   "wrong": [
+    "useed",
+    "usd",
+    "using"
+   ],
+   "note": "use → used　字尾是 e，只加 -d"
+  },
+  {
+   "q": "cry（哭）的過去式：___",
+   "ans": "cried",
+   "wrong": [
+    "cryed",
+    "cryd",
+    "cred"
+   ],
+   "note": "cry → cried　子音＋y：去 y 加 -ied"
+  },
+  {
+   "q": "hurry（趕快）的過去式：___",
+   "ans": "hurried",
+   "wrong": [
+    "hurryed",
+    "hurryd",
+    "hurred"
+   ],
+   "note": "hurry → hurried　子音＋y：去 y 加 -ied"
+  },
+  {
+   "q": "study（讀書）的過去式：___",
+   "ans": "studied",
+   "wrong": [
+    "studyed",
+    "studyd",
+    "studed"
+   ],
+   "note": "study → studied　子音＋y：去 y 加 -ied"
+  },
+  {
+   "q": "try（嘗試）的過去式：___",
+   "ans": "tried",
+   "wrong": [
+    "tryed",
+    "tryd",
+    "tred"
+   ],
+   "note": "try → tried　子音＋y：去 y 加 -ied"
+  },
+  {
+   "q": "worry（擔心）的過去式：___",
+   "ans": "worried",
+   "wrong": [
+    "worryed",
+    "worryd",
+    "worred"
+   ],
+   "note": "worry → worried　子音＋y：去 y 加 -ied"
+  },
+  {
+   "q": "carry（搬、帶）的過去式：___",
+   "ans": "carried",
+   "wrong": [
+    "carryed",
+    "carryd",
+    "carred"
+   ],
+   "note": "carry → carried　子音＋y：去 y 加 -ied"
+  },
+  {
+   "q": "marry（結婚）的過去式：___",
+   "ans": "married",
+   "wrong": [
+    "marryed",
+    "marryd",
+    "marred"
+   ],
+   "note": "marry → married　子音＋y：去 y 加 -ied"
+  },
+  {
+   "q": "chat（聊天）的過去式：___",
+   "ans": "chatted",
+   "wrong": [
+    "chated",
+    "chatd",
+    "chatting"
+   ],
+   "note": "chat → chatted　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "jog（慢跑）的過去式：___",
+   "ans": "jogged",
+   "wrong": [
+    "joged",
+    "jogd",
+    "jogging"
+   ],
+   "note": "jog → jogged　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "mop（拖地）的過去式：___",
+   "ans": "mopped",
+   "wrong": [
+    "moped",
+    "mopd",
+    "mopping"
+   ],
+   "note": "mop → mopped　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "plan（計劃）的過去式：___",
+   "ans": "planned",
+   "wrong": [
+    "planed",
+    "pland",
+    "planning"
+   ],
+   "note": "plan → planned　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "shop（購物）的過去式：___",
+   "ans": "shopped",
+   "wrong": [
+    "shoped",
+    "shopd",
+    "shopping"
+   ],
+   "note": "shop → shopped　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "skip（略過）的過去式：___",
+   "ans": "skipped",
+   "wrong": [
+    "skiped",
+    "skipd",
+    "skipping"
+   ],
+   "note": "skip → skipped　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "stop（停止）的過去式：___",
+   "ans": "stopped",
+   "wrong": [
+    "stoped",
+    "stopd",
+    "stopping"
+   ],
+   "note": "stop → stopped　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "drop（掉落）的過去式：___",
+   "ans": "dropped",
+   "wrong": [
+    "droped",
+    "dropd",
+    "dropping"
+   ],
+   "note": "drop → dropped　短母音＋子音：重複字尾再加 -ed"
+  },
+  {
+   "q": "hug（擁抱）的過去式：___",
+   "ans": "hugged",
+   "wrong": [
+    "huged",
+    "hugd",
+    "hugging"
+   ],
+   "note": "hug → hugged　短母音＋子音：重複字尾再加 -ed"
+  }
+ ]
+}
