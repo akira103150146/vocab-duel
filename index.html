@@ -123,7 +123,7 @@ body.solo .opts{grid-template-columns:1fr 1fr;align-content:start}
       <button class="chip on" data-c="cloze">句子填空</button>
       <button class="chip on" data-c="form">詞性變化</button>
       <button class="chip on" data-c="poly">一字多義</button>
-      <button class="chip on" data-c="modal">must／don't have to…</button>
+      <button class="chip on" data-c="modal">句型</button>
     </div>
   </div>
 
@@ -175,14 +175,40 @@ function wordOpts(word,key){ // 4 個單字選項，優先同詞性
   return d.map(x=>x[key]);
 }
 function buildBank(cats){
-  const bank=[];
-  if(cats.has("def")) W.forEach(x=>bank.push({tag:"英英解釋",q:'Which word means:\n"'+x.def+'"',ans:x.w,opts:wordOpts(x,"w"),note:x.w+"（"+x.zh+"）＝"+x.def}));
-  if(cats.has("zh")) W.forEach(x=>bank.push({tag:"中翻英",q:"「"+x.zh+"」的英文是？",ans:x.w,opts:wordOpts(x,"w"),note:x.w+"＝"+x.zh}));
-  if(cats.has("cloze")) CLOZE.forEach(c=>bank.push({tag:"句子填空",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||c.q.replace("___",c.ans)}));
-  if(cats.has("form")) FORM.forEach(c=>bank.push({tag:"詞性變化",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
-  if(cats.has("poly")) POLY.forEach(c=>bank.push({tag:"一字多義："+c.word,q:'"'+c.q+'"\n'+c.word+" 在這句的意思是？",ans:c.ans,opts:c.wrong,note:c.note||(c.q+"＝"+c.ans)}));
-  if(cats.has("modal")) MODAL.forEach(c=>bank.push({tag:"句型",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
+  const bank=[],words=new Set(W.map(x=>x.w.toLowerCase()));
+  // cat＝題型（抽題時平均分配）；key＝考的是哪個字（同一局不重複）
+  const add=(cat,key,o)=>bank.push(Object.assign(o,{cat,key:key.toLowerCase(),id:cat+"|"+o.q}));
+  if(cats.has("def")) W.forEach(x=>add("def",x.w,{tag:"英英解釋",q:'Which word means:\n"'+x.def+'"',ans:x.w,opts:wordOpts(x,"w"),note:x.w+"（"+x.zh+"）＝"+x.def}));
+  if(cats.has("zh")) W.forEach(x=>add("zh",x.w,{tag:"中翻英",q:"「"+x.zh+"」的英文是？",ans:x.w,opts:wordOpts(x,"w"),note:x.w+"＝"+x.zh}));
+  if(cats.has("cloze")) CLOZE.forEach(c=>add("cloze",words.has(c.ans.toLowerCase())?c.ans:c.q,{tag:"句子填空",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||c.q.replace("___",c.ans)}));
+  if(cats.has("form")) FORM.forEach(c=>add("form",c.ans,{tag:"詞性變化",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
+  if(cats.has("poly")) POLY.forEach(c=>add("poly",c.word,{tag:"一字多義："+c.word,q:'"'+c.q+'"\n'+c.word+" 在這句的意思是？",ans:c.ans,opts:c.wrong,note:c.note||(c.q+"＝"+c.ans)}));
+  if(cats.has("modal")) MODAL.forEach(c=>add("modal",c.q,{tag:"句型",q:c.q,ans:c.ans,opts:c.wrong,note:c.note||""}));
   return bank;
+}
+/* ============ 抽題：像發牌，出過最少次的先出（紀錄存在這台裝置，每份講義分開） ============ */
+function readSeen(){try{return JSON.parse(localStorage.getItem("vd_seen_"+curSet))||{}}catch(e){return {}}}
+const isWordQ=it=>it.cat==="def"||it.cat==="zh"; // 英英解釋和中翻英算同一副單字牌
+function markSeen(it){
+  const s=readSeen();(isWordQ(it)?["i:"+it.id,"w:"+it.key]:["i:"+it.id]).forEach(k=>s[k]=(s[k]||0)+1);
+  try{localStorage.setItem("vd_seen_"+curSet,JSON.stringify(s))}catch(e){}
+}
+function drawItems(bank,n,used=new Set()){
+  const s=readSeen(),rank=it=>(isWordQ(it)?(s["w:"+it.key]||0)*1000:0)+(s["i:"+it.id]||0),groups={};
+  shuffle(bank).forEach(it=>(groups[it.cat]=groups[it.cat]||[]).push(it));
+  Object.values(groups).forEach(g=>g.sort((a,b)=>rank(a)-rank(b))); // 次數相同的維持隨機順序
+  const order=shuffle(Object.keys(groups)),out=[],taken=new Set();
+  let got=true;
+  while(out.length<n&&got){ // 各題型輪流抽一題
+    got=false;
+    for(const c of order){
+      if(out.length>=n)break;
+      const it=groups[c].find(x=>!taken.has(x.id)&&!used.has(x.key));
+      if(it){out.push(it);taken.add(it.id);used.add(it.key);got=true}
+    }
+  }
+  if(out.length<n)out.push(...pick(bank.filter(x=>!taken.has(x.id)),n-out.length)); // 不重複的字用完才放寬
+  return shuffle(out);
 }
 /* ============ 音效 ============ */
 let AC; function beep(f,d=.12,t="sine",v=.15){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=t;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.stop(AC.currentTime+d)}catch(e){}}
@@ -237,7 +263,7 @@ function startMatch(retryItems){
   document.body.classList.toggle("solo",solo);
   let items;
   if(retryItems)items=shuffle(retryItems);
-  else{const bank=buildBank(cfg.cats); if(!bank.length)return; items=pick(bank,Math.min(cfg.n,bank.length));}
+  else{const bank=buildBank(cfg.cats); if(!bank.length)return; items=drawItems(bank,Math.min(cfg.n,bank.length));}
   G={items,i:-1,score:[0,0],miss:[],extra:0,cats:cfg.cats,solo,right:0,combo:0,retry:!!retryItems};
   $("name1").textContent=names[0];$("name2").textContent=names[1];
   $("mode").textContent=solo?(retryItems?"單人練習｜錯題再練":"單人練習"):queue?("擂台｜"+names[0]+" 連勝 "+streak):"快速對戰";
@@ -247,10 +273,11 @@ const LIMIT=36; // 每題倒數秒數（原 12 秒 ×3）
 function nextRound(){
   G.i++;G.wait=false;$("nextQ").style.display="none";
   if(G.i>=G.items.length){ // 平手加賽
-    if(!G.solo&&G.score[0]===G.score[1]&&G.extra<3){G.extra++;const b=buildBank(G.cats);G.items.push(pick(b,1)[0])}
+    if(!G.solo&&G.score[0]===G.score[1]&&G.extra<3){G.extra++;G.items.push(drawItems(buildBank(G.cats),1,new Set(G.items.map(x=>x.key)))[0])}
     else return endMatch();
   }
   const it=G.items[G.i];
+  if(!G.retry)markSeen(it);
   G.opts=shuffle(it.opts.concat(it.ans)); G.locked=[false,false]; G.over=false; G.t0=performance.now();
   G.dbl=((G.i+1)%5===0)||G.i>=G.items.length-1&&G.extra>0;
   $("rn").textContent="第 "+(G.i+1)+" / "+G.items.length+" 題"+(G.extra&&G.i>=G.items.length-G.extra?"（加賽）":"");
