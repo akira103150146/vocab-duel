@@ -1832,5 +1832,1114 @@
    ],
    "note": "read → read → read"
   }
+ ],
+ "kind": "irregular",
+ "verbs": [
+  {
+   "v": "be",
+   "zh": "是",
+   "past": "was / were",
+   "pp": "been",
+   "pastOk": [
+    "was",
+    "were",
+    "was/were",
+    "was were"
+   ],
+   "ppOk": [
+    "been"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "bite",
+   "zh": "咬",
+   "past": "bit",
+   "pp": "bitten",
+   "pastOk": [
+    "bit"
+   ],
+   "ppOk": [
+    "bitten",
+    "bit"
+   ],
+   "types": [
+    "ABC",
+    "ABB"
+   ]
+  },
+  {
+   "v": "blow",
+   "zh": "吹",
+   "past": "blew",
+   "pp": "blown",
+   "pastOk": [
+    "blew"
+   ],
+   "ppOk": [
+    "blown"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "break",
+   "zh": "打破",
+   "past": "broke",
+   "pp": "broken",
+   "pastOk": [
+    "broke"
+   ],
+   "ppOk": [
+    "broken"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "choose",
+   "zh": "選擇",
+   "past": "chose",
+   "pp": "chosen",
+   "pastOk": [
+    "chose"
+   ],
+   "ppOk": [
+    "chosen"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "do",
+   "zh": "做",
+   "past": "did",
+   "pp": "done",
+   "pastOk": [
+    "did"
+   ],
+   "ppOk": [
+    "done"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "draw",
+   "zh": "畫",
+   "past": "drew",
+   "pp": "drawn",
+   "pastOk": [
+    "drew"
+   ],
+   "ppOk": [
+    "drawn"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "drink",
+   "zh": "喝",
+   "past": "drank",
+   "pp": "drunk",
+   "pastOk": [
+    "drank"
+   ],
+   "ppOk": [
+    "drunk"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "drive",
+   "zh": "開車",
+   "past": "drove",
+   "pp": "driven",
+   "pastOk": [
+    "drove"
+   ],
+   "ppOk": [
+    "driven"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "eat",
+   "zh": "吃",
+   "past": "ate",
+   "pp": "eaten",
+   "pastOk": [
+    "ate"
+   ],
+   "ppOk": [
+    "eaten"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "fall",
+   "zh": "落下",
+   "past": "fell",
+   "pp": "fallen",
+   "pastOk": [
+    "fell"
+   ],
+   "ppOk": [
+    "fallen"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "fly",
+   "zh": "飛",
+   "past": "flew",
+   "pp": "flown",
+   "pastOk": [
+    "flew"
+   ],
+   "ppOk": [
+    "flown"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "get",
+   "zh": "得到",
+   "past": "got",
+   "pp": "gotten",
+   "pastOk": [
+    "got"
+   ],
+   "ppOk": [
+    "gotten",
+    "got"
+   ],
+   "types": [
+    "ABC",
+    "ABB"
+   ]
+  },
+  {
+   "v": "give",
+   "zh": "給",
+   "past": "gave",
+   "pp": "given",
+   "pastOk": [
+    "gave"
+   ],
+   "ppOk": [
+    "given"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "go",
+   "zh": "去",
+   "past": "went",
+   "pp": "gone",
+   "pastOk": [
+    "went"
+   ],
+   "ppOk": [
+    "gone"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "grow",
+   "zh": "成長",
+   "past": "grew",
+   "pp": "grown",
+   "pastOk": [
+    "grew"
+   ],
+   "ppOk": [
+    "grown"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "hide",
+   "zh": "藏",
+   "past": "hid",
+   "pp": "hidden",
+   "pastOk": [
+    "hid"
+   ],
+   "ppOk": [
+    "hidden",
+    "hid"
+   ],
+   "types": [
+    "ABC",
+    "ABB"
+   ]
+  },
+  {
+   "v": "lie",
+   "zh": "躺",
+   "past": "lay",
+   "pp": "lain",
+   "pastOk": [
+    "lay"
+   ],
+   "ppOk": [
+    "lain"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "ride",
+   "zh": "騎",
+   "past": "rode",
+   "pp": "ridden",
+   "pastOk": [
+    "rode"
+   ],
+   "ppOk": [
+    "ridden"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "see",
+   "zh": "看見",
+   "past": "saw",
+   "pp": "seen",
+   "pastOk": [
+    "saw"
+   ],
+   "ppOk": [
+    "seen"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "shake",
+   "zh": "搖動",
+   "past": "shook",
+   "pp": "shaken",
+   "pastOk": [
+    "shook"
+   ],
+   "ppOk": [
+    "shaken"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "sing",
+   "zh": "唱歌",
+   "past": "sang",
+   "pp": "sung",
+   "pastOk": [
+    "sang"
+   ],
+   "ppOk": [
+    "sung"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "speak",
+   "zh": "說話",
+   "past": "spoke",
+   "pp": "spoken",
+   "pastOk": [
+    "spoke"
+   ],
+   "ppOk": [
+    "spoken"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "swim",
+   "zh": "游泳",
+   "past": "swam",
+   "pp": "swum",
+   "pastOk": [
+    "swam"
+   ],
+   "ppOk": [
+    "swum"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "take",
+   "zh": "拿",
+   "past": "took",
+   "pp": "taken",
+   "pastOk": [
+    "took"
+   ],
+   "ppOk": [
+    "taken"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "throw",
+   "zh": "丟",
+   "past": "threw",
+   "pp": "thrown",
+   "pastOk": [
+    "threw"
+   ],
+   "ppOk": [
+    "thrown"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "wake",
+   "zh": "醒來",
+   "past": "woke",
+   "pp": "woken",
+   "pastOk": [
+    "woke"
+   ],
+   "ppOk": [
+    "woken"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "wear",
+   "zh": "穿、戴",
+   "past": "wore",
+   "pp": "worn",
+   "pastOk": [
+    "wore"
+   ],
+   "ppOk": [
+    "worn"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "write",
+   "zh": "寫",
+   "past": "wrote",
+   "pp": "written",
+   "pastOk": [
+    "wrote"
+   ],
+   "ppOk": [
+    "written"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "bring",
+   "zh": "帶來",
+   "past": "brought",
+   "pp": "brought",
+   "pastOk": [
+    "brought"
+   ],
+   "ppOk": [
+    "brought"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "build",
+   "zh": "建造",
+   "past": "built",
+   "pp": "built",
+   "pastOk": [
+    "built"
+   ],
+   "ppOk": [
+    "built"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "buy",
+   "zh": "買",
+   "past": "bought",
+   "pp": "bought",
+   "pastOk": [
+    "bought"
+   ],
+   "ppOk": [
+    "bought"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "catch",
+   "zh": "接住",
+   "past": "caught",
+   "pp": "caught",
+   "pastOk": [
+    "caught"
+   ],
+   "ppOk": [
+    "caught"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "dig",
+   "zh": "挖",
+   "past": "dug",
+   "pp": "dug",
+   "pastOk": [
+    "dug"
+   ],
+   "ppOk": [
+    "dug"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "feed",
+   "zh": "餵",
+   "past": "fed",
+   "pp": "fed",
+   "pastOk": [
+    "fed"
+   ],
+   "ppOk": [
+    "fed"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "feel",
+   "zh": "感覺",
+   "past": "felt",
+   "pp": "felt",
+   "pastOk": [
+    "felt"
+   ],
+   "ppOk": [
+    "felt"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "fight",
+   "zh": "打架",
+   "past": "fought",
+   "pp": "fought",
+   "pastOk": [
+    "fought"
+   ],
+   "ppOk": [
+    "fought"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "find",
+   "zh": "找到",
+   "past": "found",
+   "pp": "found",
+   "pastOk": [
+    "found"
+   ],
+   "ppOk": [
+    "found"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "forget",
+   "zh": "忘記",
+   "past": "forgot",
+   "pp": "forgotten",
+   "pastOk": [
+    "forgot"
+   ],
+   "ppOk": [
+    "forgotten",
+    "forgot"
+   ],
+   "types": [
+    "ABC",
+    "ABB"
+   ]
+  },
+  {
+   "v": "have",
+   "zh": "擁有",
+   "past": "had",
+   "pp": "had",
+   "pastOk": [
+    "had"
+   ],
+   "ppOk": [
+    "had"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "hear",
+   "zh": "聽見",
+   "past": "heard",
+   "pp": "heard",
+   "pastOk": [
+    "heard"
+   ],
+   "ppOk": [
+    "heard"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "hold",
+   "zh": "拿著、舉辦",
+   "past": "held",
+   "pp": "held",
+   "pastOk": [
+    "held"
+   ],
+   "ppOk": [
+    "held"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "keep",
+   "zh": "保持",
+   "past": "kept",
+   "pp": "kept",
+   "pastOk": [
+    "kept"
+   ],
+   "ppOk": [
+    "kept"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "lead",
+   "zh": "帶領",
+   "past": "led",
+   "pp": "led",
+   "pastOk": [
+    "led"
+   ],
+   "ppOk": [
+    "led"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "leave",
+   "zh": "離開",
+   "past": "left",
+   "pp": "left",
+   "pastOk": [
+    "left"
+   ],
+   "ppOk": [
+    "left"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "lend",
+   "zh": "借出",
+   "past": "lent",
+   "pp": "lent",
+   "pastOk": [
+    "lent"
+   ],
+   "ppOk": [
+    "lent"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "lose",
+   "zh": "遺失",
+   "past": "lost",
+   "pp": "lost",
+   "pastOk": [
+    "lost"
+   ],
+   "ppOk": [
+    "lost"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "make",
+   "zh": "製作",
+   "past": "made",
+   "pp": "made",
+   "pastOk": [
+    "made"
+   ],
+   "ppOk": [
+    "made"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "mean",
+   "zh": "意指",
+   "past": "meant",
+   "pp": "meant",
+   "pastOk": [
+    "meant"
+   ],
+   "ppOk": [
+    "meant"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "meet",
+   "zh": "遇見",
+   "past": "met",
+   "pp": "met",
+   "pastOk": [
+    "met"
+   ],
+   "ppOk": [
+    "met"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "pay",
+   "zh": "付錢",
+   "past": "paid",
+   "pp": "paid",
+   "pastOk": [
+    "paid"
+   ],
+   "ppOk": [
+    "paid"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "say",
+   "zh": "說",
+   "past": "said",
+   "pp": "said",
+   "pastOk": [
+    "said"
+   ],
+   "ppOk": [
+    "said"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "sell",
+   "zh": "賣",
+   "past": "sold",
+   "pp": "sold",
+   "pastOk": [
+    "sold"
+   ],
+   "ppOk": [
+    "sold"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "send",
+   "zh": "寄",
+   "past": "sent",
+   "pp": "sent",
+   "pastOk": [
+    "sent"
+   ],
+   "ppOk": [
+    "sent"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "shoot",
+   "zh": "射",
+   "past": "shot",
+   "pp": "shot",
+   "pastOk": [
+    "shot"
+   ],
+   "ppOk": [
+    "shot"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "sit",
+   "zh": "坐",
+   "past": "sat",
+   "pp": "sat",
+   "pastOk": [
+    "sat"
+   ],
+   "ppOk": [
+    "sat"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "sleep",
+   "zh": "睡覺",
+   "past": "slept",
+   "pp": "slept",
+   "pastOk": [
+    "slept"
+   ],
+   "ppOk": [
+    "slept"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "spend",
+   "zh": "花費",
+   "past": "spent",
+   "pp": "spent",
+   "pastOk": [
+    "spent"
+   ],
+   "ppOk": [
+    "spent"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "stand",
+   "zh": "站",
+   "past": "stood",
+   "pp": "stood",
+   "pastOk": [
+    "stood"
+   ],
+   "ppOk": [
+    "stood"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "teach",
+   "zh": "教",
+   "past": "taught",
+   "pp": "taught",
+   "pastOk": [
+    "taught"
+   ],
+   "ppOk": [
+    "taught"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "tell",
+   "zh": "告訴",
+   "past": "told",
+   "pp": "told",
+   "pastOk": [
+    "told"
+   ],
+   "ppOk": [
+    "told"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "think",
+   "zh": "想",
+   "past": "thought",
+   "pp": "thought",
+   "pastOk": [
+    "thought"
+   ],
+   "ppOk": [
+    "thought"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "win",
+   "zh": "贏",
+   "past": "won",
+   "pp": "won",
+   "pastOk": [
+    "won"
+   ],
+   "ppOk": [
+    "won"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "come",
+   "zh": "來",
+   "past": "came",
+   "pp": "come",
+   "pastOk": [
+    "came"
+   ],
+   "ppOk": [
+    "come"
+   ],
+   "types": [
+    "ABA"
+   ]
+  },
+  {
+   "v": "become",
+   "zh": "變成",
+   "past": "became",
+   "pp": "become",
+   "pastOk": [
+    "became"
+   ],
+   "ppOk": [
+    "become"
+   ],
+   "types": [
+    "ABA"
+   ]
+  },
+  {
+   "v": "run",
+   "zh": "跑",
+   "past": "ran",
+   "pp": "run",
+   "pastOk": [
+    "ran"
+   ],
+   "ppOk": [
+    "run"
+   ],
+   "types": [
+    "ABA"
+   ]
+  },
+  {
+   "v": "cost",
+   "zh": "花費（價錢）",
+   "past": "cost",
+   "pp": "cost",
+   "pastOk": [
+    "cost"
+   ],
+   "ppOk": [
+    "cost"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "cut",
+   "zh": "切",
+   "past": "cut",
+   "pp": "cut",
+   "pastOk": [
+    "cut"
+   ],
+   "ppOk": [
+    "cut"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "hit",
+   "zh": "打",
+   "past": "hit",
+   "pp": "hit",
+   "pastOk": [
+    "hit"
+   ],
+   "ppOk": [
+    "hit"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "hurt",
+   "zh": "受傷",
+   "past": "hurt",
+   "pp": "hurt",
+   "pastOk": [
+    "hurt"
+   ],
+   "ppOk": [
+    "hurt"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "let",
+   "zh": "讓",
+   "past": "let",
+   "pp": "let",
+   "pastOk": [
+    "let"
+   ],
+   "ppOk": [
+    "let"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "put",
+   "zh": "放",
+   "past": "put",
+   "pp": "put",
+   "pastOk": [
+    "put"
+   ],
+   "ppOk": [
+    "put"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "read",
+   "zh": "閱讀",
+   "past": "read",
+   "pp": "read",
+   "pastOk": [
+    "read"
+   ],
+   "ppOk": [
+    "read"
+   ],
+   "types": [
+    "AAA"
+   ]
+  }
  ]
 }

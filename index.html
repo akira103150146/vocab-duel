@@ -35,6 +35,7 @@ textarea{width:100%;height:96px;resize:vertical;border:1.5px solid var(--rule);b
 .setcard{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--rule);border-radius:3px;padding:9px 12px;margin:6px 0;font-family:var(--f-body);font-size:18px}
 .setcard span{flex:1;color:var(--soft);font-family:var(--f-zh);font-size:14px}.setcard i{font-style:normal;color:var(--soft);font-family:var(--f-ui);font-size:12px}
 .setcard.on{border-color:var(--red);background:var(--red-soft);transform:rotate(-.6deg)}.setcard.on b::before{content:"✓ ";color:var(--red);font-family:var(--f-pen);font-size:22px}
+.verblink{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--ink);border-color:var(--red)}.verblink b{color:var(--red);font-family:var(--f-ui)}.verblink span{font-family:var(--f-zh);color:var(--soft)}
 #levels{margin-bottom:6px}#setQ{width:100%;font-size:16px;margin-bottom:4px;user-select:text}
 #setList{max-height:300px;overflow:auto;padding:0 4px}
 /* game */
@@ -92,6 +93,7 @@ body.solo .opts{grid-template-columns:1fr 1fr;align-content:start}
 <div id="start" class="screen on">
   <h1>單字對決　Vocab Duel</h1>
   <div class="sub" id="sub"></div>
+  <a class="panel verblink" id="verbLink" href="verbs.html"><b>動詞三態小遊戲</b><span>同類分堆・翻牌配對・拼字闖關　▶</span></a>
   <div class="panel" id="setBox"><h3>選擇講義</h3><div class="row" id="levels"></div><input type="text" id="setQ" placeholder="搜尋講義" autocomplete="off"><div id="setList"></div></div>
 
   <div class="panel">
@@ -227,6 +229,7 @@ async function loadSet(file){
   const d=await r.json();W=d.words||[];CLOZE=d.cloze||[];FORM=d.form||[];POLY=d.poly||[];MODAL=d.modal||[];LABELS=d.labels||{};
   document.querySelector('#cats [data-c="form"]').textContent=LABELS.form||"詞性變化";
   $("sub").textContent=(d.title||"")+(d.subtitle?" ・ "+d.subtitle:"");
+  $("verbLink").href="verbs.html"+(d.verbs?"?set=verbs-"+d.kind:"");
   const has={def:W.filter(x=>x.def).length,zh:W.length,cloze:CLOZE.length,form:FORM.length,poly:POLY.length,modal:MODAL.length};
   document.querySelectorAll("#cats .chip").forEach(b=>{const ok=has[b.dataset.c]>0;b.style.display=ok?"":"none";if(!ok)cfg.cats.delete(b.dataset.c);else if(b.classList.contains("on"))cfg.cats.add(b.dataset.c)});
 }

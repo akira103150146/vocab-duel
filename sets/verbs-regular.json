@@ -967,5 +967,968 @@
    ],
    "note": "hug → hugged　短母音＋子音：重複字尾再加 -ed"
   }
+ ],
+ "kind": "regular",
+ "verbs": [
+  {
+   "v": "ask",
+   "zh": "詢問",
+   "past": "asked",
+   "pp": "asked",
+   "pastOk": [
+    "asked"
+   ],
+   "ppOk": [
+    "asked"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "answer",
+   "zh": "回答",
+   "past": "answered",
+   "pp": "answered",
+   "pastOk": [
+    "answered"
+   ],
+   "ppOk": [
+    "answered"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "call",
+   "zh": "打電話",
+   "past": "called",
+   "pp": "called",
+   "pastOk": [
+    "called"
+   ],
+   "ppOk": [
+    "called"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "clean",
+   "zh": "打掃",
+   "past": "cleaned",
+   "pp": "cleaned",
+   "pastOk": [
+    "cleaned"
+   ],
+   "ppOk": [
+    "cleaned"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "climb",
+   "zh": "爬",
+   "past": "climbed",
+   "pp": "climbed",
+   "pastOk": [
+    "climbed"
+   ],
+   "ppOk": [
+    "climbed"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "cook",
+   "zh": "烹飪",
+   "past": "cooked",
+   "pp": "cooked",
+   "pastOk": [
+    "cooked"
+   ],
+   "ppOk": [
+    "cooked"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "enjoy",
+   "zh": "享受",
+   "past": "enjoyed",
+   "pp": "enjoyed",
+   "pastOk": [
+    "enjoyed"
+   ],
+   "ppOk": [
+    "enjoyed"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "help",
+   "zh": "幫忙",
+   "past": "helped",
+   "pp": "helped",
+   "pastOk": [
+    "helped"
+   ],
+   "ppOk": [
+    "helped"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "join",
+   "zh": "參加",
+   "past": "joined",
+   "pp": "joined",
+   "pastOk": [
+    "joined"
+   ],
+   "ppOk": [
+    "joined"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "jump",
+   "zh": "跳",
+   "past": "jumped",
+   "pp": "jumped",
+   "pastOk": [
+    "jumped"
+   ],
+   "ppOk": [
+    "jumped"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "look",
+   "zh": "看",
+   "past": "looked",
+   "pp": "looked",
+   "pastOk": [
+    "looked"
+   ],
+   "ppOk": [
+    "looked"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "need",
+   "zh": "需要",
+   "past": "needed",
+   "pp": "needed",
+   "pastOk": [
+    "needed"
+   ],
+   "ppOk": [
+    "needed"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "open",
+   "zh": "打開",
+   "past": "opened",
+   "pp": "opened",
+   "pastOk": [
+    "opened"
+   ],
+   "ppOk": [
+    "opened"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "paint",
+   "zh": "畫畫",
+   "past": "painted",
+   "pp": "painted",
+   "pastOk": [
+    "painted"
+   ],
+   "ppOk": [
+    "painted"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "play",
+   "zh": "玩",
+   "past": "played",
+   "pp": "played",
+   "pastOk": [
+    "played"
+   ],
+   "ppOk": [
+    "played"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "start",
+   "zh": "開始",
+   "past": "started",
+   "pp": "started",
+   "pastOk": [
+    "started"
+   ],
+   "ppOk": [
+    "started"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "stay",
+   "zh": "停留",
+   "past": "stayed",
+   "pp": "stayed",
+   "pastOk": [
+    "stayed"
+   ],
+   "ppOk": [
+    "stayed"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "talk",
+   "zh": "說話",
+   "past": "talked",
+   "pp": "talked",
+   "pastOk": [
+    "talked"
+   ],
+   "ppOk": [
+    "talked"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "visit",
+   "zh": "拜訪",
+   "past": "visited",
+   "pp": "visited",
+   "pastOk": [
+    "visited"
+   ],
+   "ppOk": [
+    "visited"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "wait",
+   "zh": "等待",
+   "past": "waited",
+   "pp": "waited",
+   "pastOk": [
+    "waited"
+   ],
+   "ppOk": [
+    "waited"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "walk",
+   "zh": "走路",
+   "past": "walked",
+   "pp": "walked",
+   "pastOk": [
+    "walked"
+   ],
+   "ppOk": [
+    "walked"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "want",
+   "zh": "想要",
+   "past": "wanted",
+   "pp": "wanted",
+   "pastOk": [
+    "wanted"
+   ],
+   "ppOk": [
+    "wanted"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "wash",
+   "zh": "洗",
+   "past": "washed",
+   "pp": "washed",
+   "pastOk": [
+    "washed"
+   ],
+   "ppOk": [
+    "washed"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "watch",
+   "zh": "觀看",
+   "past": "watched",
+   "pp": "watched",
+   "pastOk": [
+    "watched"
+   ],
+   "ppOk": [
+    "watched"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "work",
+   "zh": "工作",
+   "past": "worked",
+   "pp": "worked",
+   "pastOk": [
+    "worked"
+   ],
+   "ppOk": [
+    "worked"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "rain",
+   "zh": "下雨",
+   "past": "rained",
+   "pp": "rained",
+   "pastOk": [
+    "rained"
+   ],
+   "ppOk": [
+    "rained"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "listen",
+   "zh": "聆聽",
+   "past": "listened",
+   "pp": "listened",
+   "pastOk": [
+    "listened"
+   ],
+   "ppOk": [
+    "listened"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "remember",
+   "zh": "記得",
+   "past": "remembered",
+   "pp": "remembered",
+   "pastOk": [
+    "remembered"
+   ],
+   "ppOk": [
+    "remembered"
+   ],
+   "types": [
+    "ed"
+   ]
+  },
+  {
+   "v": "agree",
+   "zh": "同意",
+   "past": "agreed",
+   "pp": "agreed",
+   "pastOk": [
+    "agreed"
+   ],
+   "ppOk": [
+    "agreed"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "arrive",
+   "zh": "到達",
+   "past": "arrived",
+   "pp": "arrived",
+   "pastOk": [
+    "arrived"
+   ],
+   "ppOk": [
+    "arrived"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "believe",
+   "zh": "相信",
+   "past": "believed",
+   "pp": "believed",
+   "pastOk": [
+    "believed"
+   ],
+   "ppOk": [
+    "believed"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "close",
+   "zh": "關上",
+   "past": "closed",
+   "pp": "closed",
+   "pastOk": [
+    "closed"
+   ],
+   "ppOk": [
+    "closed"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "dance",
+   "zh": "跳舞",
+   "past": "danced",
+   "pp": "danced",
+   "pastOk": [
+    "danced"
+   ],
+   "ppOk": [
+    "danced"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "decide",
+   "zh": "決定",
+   "past": "decided",
+   "pp": "decided",
+   "pastOk": [
+    "decided"
+   ],
+   "ppOk": [
+    "decided"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "die",
+   "zh": "死亡",
+   "past": "died",
+   "pp": "died",
+   "pastOk": [
+    "died"
+   ],
+   "ppOk": [
+    "died"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "hate",
+   "zh": "討厭",
+   "past": "hated",
+   "pp": "hated",
+   "pastOk": [
+    "hated"
+   ],
+   "ppOk": [
+    "hated"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "hope",
+   "zh": "希望",
+   "past": "hoped",
+   "pp": "hoped",
+   "pastOk": [
+    "hoped"
+   ],
+   "ppOk": [
+    "hoped"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "invite",
+   "zh": "邀請",
+   "past": "invited",
+   "pp": "invited",
+   "pastOk": [
+    "invited"
+   ],
+   "ppOk": [
+    "invited"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "like",
+   "zh": "喜歡",
+   "past": "liked",
+   "pp": "liked",
+   "pastOk": [
+    "liked"
+   ],
+   "ppOk": [
+    "liked"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "live",
+   "zh": "居住",
+   "past": "lived",
+   "pp": "lived",
+   "pastOk": [
+    "lived"
+   ],
+   "ppOk": [
+    "lived"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "love",
+   "zh": "愛",
+   "past": "loved",
+   "pp": "loved",
+   "pastOk": [
+    "loved"
+   ],
+   "ppOk": [
+    "loved"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "move",
+   "zh": "移動",
+   "past": "moved",
+   "pp": "moved",
+   "pastOk": [
+    "moved"
+   ],
+   "ppOk": [
+    "moved"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "practice",
+   "zh": "練習",
+   "past": "practiced",
+   "pp": "practiced",
+   "pastOk": [
+    "practiced"
+   ],
+   "ppOk": [
+    "practiced"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "prepare",
+   "zh": "準備",
+   "past": "prepared",
+   "pp": "prepared",
+   "pastOk": [
+    "prepared"
+   ],
+   "ppOk": [
+    "prepared"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "save",
+   "zh": "儲存、拯救",
+   "past": "saved",
+   "pp": "saved",
+   "pastOk": [
+    "saved"
+   ],
+   "ppOk": [
+    "saved"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "share",
+   "zh": "分享",
+   "past": "shared",
+   "pp": "shared",
+   "pastOk": [
+    "shared"
+   ],
+   "ppOk": [
+    "shared"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "smile",
+   "zh": "微笑",
+   "past": "smiled",
+   "pp": "smiled",
+   "pastOk": [
+    "smiled"
+   ],
+   "ppOk": [
+    "smiled"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "use",
+   "zh": "使用",
+   "past": "used",
+   "pp": "used",
+   "pastOk": [
+    "used"
+   ],
+   "ppOk": [
+    "used"
+   ],
+   "types": [
+    "d"
+   ]
+  },
+  {
+   "v": "cry",
+   "zh": "哭",
+   "past": "cried",
+   "pp": "cried",
+   "pastOk": [
+    "cried"
+   ],
+   "ppOk": [
+    "cried"
+   ],
+   "types": [
+    "ied"
+   ]
+  },
+  {
+   "v": "hurry",
+   "zh": "趕快",
+   "past": "hurried",
+   "pp": "hurried",
+   "pastOk": [
+    "hurried"
+   ],
+   "ppOk": [
+    "hurried"
+   ],
+   "types": [
+    "ied"
+   ]
+  },
+  {
+   "v": "study",
+   "zh": "讀書",
+   "past": "studied",
+   "pp": "studied",
+   "pastOk": [
+    "studied"
+   ],
+   "ppOk": [
+    "studied"
+   ],
+   "types": [
+    "ied"
+   ]
+  },
+  {
+   "v": "try",
+   "zh": "嘗試",
+   "past": "tried",
+   "pp": "tried",
+   "pastOk": [
+    "tried"
+   ],
+   "ppOk": [
+    "tried"
+   ],
+   "types": [
+    "ied"
+   ]
+  },
+  {
+   "v": "worry",
+   "zh": "擔心",
+   "past": "worried",
+   "pp": "worried",
+   "pastOk": [
+    "worried"
+   ],
+   "ppOk": [
+    "worried"
+   ],
+   "types": [
+    "ied"
+   ]
+  },
+  {
+   "v": "carry",
+   "zh": "搬、帶",
+   "past": "carried",
+   "pp": "carried",
+   "pastOk": [
+    "carried"
+   ],
+   "ppOk": [
+    "carried"
+   ],
+   "types": [
+    "ied"
+   ]
+  },
+  {
+   "v": "marry",
+   "zh": "結婚",
+   "past": "married",
+   "pp": "married",
+   "pastOk": [
+    "married"
+   ],
+   "ppOk": [
+    "married"
+   ],
+   "types": [
+    "ied"
+   ]
+  },
+  {
+   "v": "chat",
+   "zh": "聊天",
+   "past": "chatted",
+   "pp": "chatted",
+   "pastOk": [
+    "chatted"
+   ],
+   "ppOk": [
+    "chatted"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "jog",
+   "zh": "慢跑",
+   "past": "jogged",
+   "pp": "jogged",
+   "pastOk": [
+    "jogged"
+   ],
+   "ppOk": [
+    "jogged"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "mop",
+   "zh": "拖地",
+   "past": "mopped",
+   "pp": "mopped",
+   "pastOk": [
+    "mopped"
+   ],
+   "ppOk": [
+    "mopped"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "plan",
+   "zh": "計劃",
+   "past": "planned",
+   "pp": "planned",
+   "pastOk": [
+    "planned"
+   ],
+   "ppOk": [
+    "planned"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "shop",
+   "zh": "購物",
+   "past": "shopped",
+   "pp": "shopped",
+   "pastOk": [
+    "shopped"
+   ],
+   "ppOk": [
+    "shopped"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "skip",
+   "zh": "略過",
+   "past": "skipped",
+   "pp": "skipped",
+   "pastOk": [
+    "skipped"
+   ],
+   "ppOk": [
+    "skipped"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "stop",
+   "zh": "停止",
+   "past": "stopped",
+   "pp": "stopped",
+   "pastOk": [
+    "stopped"
+   ],
+   "ppOk": [
+    "stopped"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "drop",
+   "zh": "掉落",
+   "past": "dropped",
+   "pp": "dropped",
+   "pastOk": [
+    "dropped"
+   ],
+   "ppOk": [
+    "dropped"
+   ],
+   "types": [
+    "double"
+   ]
+  },
+  {
+   "v": "hug",
+   "zh": "擁抱",
+   "past": "hugged",
+   "pp": "hugged",
+   "pastOk": [
+    "hugged"
+   ],
+   "ppOk": [
+    "hugged"
+   ],
+   "types": [
+    "double"
+   ]
+  }
  ]
 }
