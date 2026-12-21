@@ -49,4 +49,5 @@ git add -A && git commit -m "add lesson2" && git push
 - 動詞來自 `sets/verbs-irregular.json`（本週 24 字，或全部不規則動詞）；時間卡決定時態（過去約 6 成、現在與未來各約 2 成）。
 - 介面語言：預設英文（方便外師使用），右上角「中文／EN」按鈕切換，設定存在瀏覽器（`vd_lang`）；中文提示開關與介面語言互相獨立。
 - 「中文提示」開關：關閉後只顯示英文，設定存在瀏覽器（`vd_hint`）；星星計分在開關旁。
+- 白板模式：標題旁的紅色按鈕，進入全螢幕並把活動自動放大到填滿螢幕（65 吋觸控白板用）；下方工具列有活動選單、上／下一個活動、計時、星星、中文提示、帶法說明、全螢幕。設定存在瀏覽器（`vd_board`），也可用 `?board=1` 直接開（全螢幕要再按一次）。
 - 網址：`lesson.html?t=duel`（t=flow／abq／keep／ask／flash／triple／say／kw／duel／fix／quiz／ed／cmd／role 直接開某個分頁）。

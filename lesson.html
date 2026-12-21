@@ -57,19 +57,66 @@ th,td{border:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-alig
 .kcard .re{font-family:var(--f-ui);font-weight:700;font-size:26px;color:var(--red)}
 .kcard .fq{font-size:22px;margin-top:2px}.kcard .zh{font-size:15px}
 .kcard.right{border-color:var(--green);background:var(--green-soft)}.kcard.pickd{border-color:var(--blue);background:var(--blue-soft)}
+/* ---------- 白板模式（65 吋觸控螢幕） ---------- */
+#boardbtn{font-family:var(--f-ui);font-weight:700;color:#fff;background:var(--red);border-color:var(--red)}
+#dock,#bmenu,.kb{display:none}
+body.board{padding:0;height:100vh;height:100dvh;overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+body.board .wrap{max-width:none;height:100%;display:flex;flex-direction:column}
+body.board .wrap>*:not(#fit):not(#dock){display:none!important}
+body.board #fit{flex:1;min-height:0;overflow:auto;display:flex}
+body.board #stage{margin:auto}
+body.board:not(.tips) #stage p.hint{display:none}
+body.board .panel{border-width:2px;border-radius:10px;margin:6px 0}
+body.board .chip{border-radius:8px;padding:9px 16px}
+body.board .opt{padding:12px 8px;border-radius:10px;font-size:34px;line-height:1.3}
+body.board .opt small{font-size:15px}
+body.board .kgrid{grid-template-columns:repeat(6,1fr)}body.board .kcard{grid-column:span 2}body.board .kcard:nth-child(4){grid-column:2/span 2}
+body.board .asking>.panel:first-child{display:none}
+body.board .speak{width:52px;height:52px;font-size:24px}
+body.board .big{padding:11px 32px}
+body.board .big:disabled{opacity:.35}
+body.board .status{font-size:17px}
+/* 「下一題」還沒出現時先留位子，作答後畫面不會跳動 */
+body.board .big[style*="display: none"]{display:inline-block!important;visibility:hidden}
+body.board #stage .msg+.zh{min-height:27px}
+body.board #stage details[open]~*{display:none}
+body.board summary{font-size:22px;padding:4px 0}
+body.board .kb{display:grid;gap:7px;margin-top:10px}
+.kb div{display:flex;gap:7px;justify-content:center}
+.kb button{flex:0 1 66px;height:50px;background:#fff;border:2px solid var(--rule);border-radius:8px;font-size:26px;font-family:var(--f-ui)}
+.kb button:active{background:var(--blue-soft)}.kb button.wide{flex-basis:110px}
+body.board #dock{display:flex;align-items:stretch;gap:1vh;padding:1vh;background:var(--ink);font-family:var(--f-ui);font-size:clamp(16px,2.5vh,56px)}
+#dock button{min-height:7.4vh;min-width:7.4vh;padding:0 1.8vh;border:0;border-radius:1.2vh;background:#34405f;color:#fff;font-weight:700;white-space:nowrap}
+#dock button:active{background:#55607a}
+#dock .now{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;background:none;font-size:1.1em}
+#dock #dmenu{background:var(--red)}#dock .on{background:#fff;color:var(--ink)}
+#dock #dtime{font-variant-numeric:tabular-nums;font-size:1.25em}
+#dock #dtime.run{background:var(--green)}#dock #dtime.done{background:var(--red);animation:bl .8s 6 alternate}
+@keyframes bl{to{opacity:.45}}
+#dock #dstar{color:#ffd75e}
+body.board #bmenu.open{display:flex;flex-direction:column;gap:2vh;position:fixed;inset:0;z-index:9;padding:3vh 3vw;background:var(--paper);font-family:var(--f-ui);font-size:clamp(16px,2.7vh,60px);overflow:auto}
+#bmenu .bar{display:flex;gap:1.4vh;flex-wrap:wrap;align-items:center}
+#bmenu .bar b{font-size:1.4em;flex:1}
+#bmenu button{min-height:7.4vh;padding:.6vh 2vh;background:#fff;border:.3vh solid var(--rule);border-radius:1.2vh;font-weight:700}
+#bmenu button.on{border-color:var(--red);background:var(--red-soft);color:var(--red)}
+#bmenu button.main{background:var(--red);border-color:var(--red);color:#fff}
+#bmenu .tiles{flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(30vh,100%),1fr));gap:1.6vh;grid-auto-rows:minmax(11vh,1fr)}
+#bmenu.pick .tiles button:not(.on){opacity:.5;border-style:dashed}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header><h1>過去式反射訓練・課堂模式</h1><span><button class="chip" id="langbtn">中文</button>　<a href="./">單字對決</a>　<a href="verbs.html">動詞三態小遊戲</a></span></header>
+  <header><h1>過去式反射訓練・課堂模式</h1><span><button class="chip" id="boardbtn">⛶ 白板模式（全螢幕）</button>　<button class="chip" id="langbtn">中文</button>　<a href="./">單字對決</a>　<a href="verbs.html">動詞三態小遊戲</a></span></header>
   <div class="row"><button class="chip" id="modebtn">⚙ 選擇今天的模式</button><span class="hint">依今天的課勾選要用的活動</span></div>
   <div class="panel" id="modepanel" style="display:none"></div>
   <div class="row" id="tabs"></div>
   <div class="row" id="poolrow"><span class="hint">字庫：</span>
     <button class="chip" data-p="w1">本週 24 字</button><button class="chip" data-p="all">全部不規則動詞</button></div>
   <div class="row" id="hintrow"><button class="chip" id="hintbtn"></button><span class="hint" id="hintnote"></span><button class="chip" id="starbtn">★ 0</button><button class="chip" id="starreset">歸零</button></div>
-  <div id="stage"></div>
+  <div id="fit"><div id="stage"></div></div>
+  <div id="dock"><button id="dmenu">☰ 活動</button><button id="dprev" class="nav" aria-label="Previous activity">❮</button><button class="now" id="dnow"></button><button id="dnext" class="nav" aria-label="Next activity">❯</button><button id="dtime"></button><button id="dreset" aria-label="Reset timer">↺</button><button id="dstar">★ 0</button><button id="dhint"></button><button id="dtips">？ 帶法</button><button id="dfull">⛶ 全螢幕</button></div>
 </div>
+<div id="bmenu"></div>
 
 <script>
 const $=id=>document.getElementById(id);
@@ -247,12 +294,12 @@ function viewRole(st){
   const body=el("div");st.append(top,body);
   function render(){
     [...top.children].forEach((b,i)=>{if(i<3)b.classList.toggle("on",i===si)});
-    const s=SCENES[si];body.innerHTML="";
+    const s=SCENES[si];body.innerHTML="";body.className="";
     const p=el("div","panel");p.append(el("h3","",s.n));
     const sc=el("div","scene");sc.innerHTML="<b>句型框架</b><br>"+s.f.map(x=>"・"+x).join("<br>");
     p.append(sc,el("p","hint","① via 示範一次完整對話（兩個角色）→ ② 兩人一組演一遍 → ③ 換搭檔、換情境再演一次（約 12 分）。不想先開口的學生先當記錄員，下一輪輪替。"));
     const btn=el("button","big","做 3 題對話題（3 分）");const qa=el("div");
-    btn.onclick=()=>{btn.remove();let k=0;qa.innerHTML="";const box=el("div","panel c");qa.append(box);ask()
+    btn.onclick=()=>{btn.remove();body.classList.add("asking");let k=0;qa.innerHTML="";const box=el("div","panel c");qa.append(box);ask()
       function ask(){box.innerHTML="";if(k>=3){box.append(el("div","sent","完成！"));return}
         const [stem,opts,ci]=s.q[k++];const correct=opts[ci];const sent=el("div","q");sent.innerHTML=stem.replace("___",'<span class="blank"></span>');
         const ow=el("div","opts"),msg=el("div","msg"),nx=el("button","big","下一題 ▶");nx.style.display="none";let done=false;
@@ -476,9 +523,9 @@ function viewSpell(st){
     if(k>=qs.length){const h=el("div","sent","答對 "+right+" / "+qs.length),again=el("button","big","再玩一次");again.type="button";again.onclick=()=>viewSpell(st);box.append(h,again);return}
     const q=qs[k++];const stat=statEl(`<span>第 ${k} / ${qs.length} 題</span><span>答對 ${right}</span>`);
     const tag=el("div","tc "+(q[0]==="ed"?"past":q[0]==="ing"?"fut":"pres"),SPK[q[0]]);const w=el("div","cmd",q[1]);w.style.fontSize="clamp(32px,8vw,54px)";
-    inp=el("input");inp.type="text";inp.autocomplete="off";inp.autocapitalize="off";inp.spellcheck=false;inp.style.cssText="font-size:28px;text-align:center;border:0;border-bottom:3px solid var(--rule);background:transparent;width:260px;outline:none;font-family:var(--f-body)";
+    inp=el("input");inp.type="text";inp.autocomplete="off";inp.autocapitalize="off";inp.spellcheck=false;if(board)inp.inputMode="none";inp.style.cssText="font-size:28px;text-align:center;border:0;border-bottom:3px solid var(--rule);background:transparent;width:260px;outline:none;font-family:var(--f-body)";
     msg=el("div","msg");rule=el("div","zh");btn=el("button","big","確定");btn.type="submit";
-    box.append(stat,tag,w,inp,msg,rule,btn);inp.focus();
+    const kb=keyboard(()=>inp);box.append(stat,tag,w,inp,msg,rule,kb,btn);inp.focus();
   }
   box.onsubmit=e=>{e.preventDefault();const q=qs[k-1];
     if(state==="answer"){const v=inp.value.trim().toLowerCase();if(!v)return;const ok=v===q[2];inp.readOnly=true;
@@ -488,7 +535,7 @@ function viewSpell(st){
   draw();
 }
 const NEWTR=[
- ["完成式與被動","Perfect & passive"],["動詞後面接什麼","What follows the verb?"],["拼字：-s／-ing／-ed","Spelling: -s / -ing / -ed"],
+ ["完成式與被動","Perfect & passive"],["動詞後面接什麼","What follows the verb?"],["拼字：-s／-ing／-ed","Spelling: ‑s / ‑ing / ‑ed"],
  ["現在完成式與被動語態：選出正確的過去分詞","Present perfect and passive voice: choose the correct past participle"],
  ["be、助動詞、V-ing、to V、原形：選出正確形式","be, modals, V-ing, to V, base form: choose the correct form"],
  ["自己打出 -s、-ing、-ed 的拼法","Type the -s, -ing and -ed spellings yourself"],
@@ -584,7 +631,7 @@ let tm={left:0,run:null,key:null,add:{}};
 function fmt(s){return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 const segs=()=>TABS.filter(t=>t[0]!=="flow"&&enabled.has(t[0]));
 const segMin=k=>(MIN[k]||5)+(tm.add[k]||0);
-function resetTimer(){clearInterval(tm.run);tm.run=null;tm.left=0}
+function resetTimer(){clearInterval(tm.run);tm.run=null;tm.left=0;tm.done=false}
 function viewFlow(st){
   const L=segs();st.innerHTML="";
   if(!L.length){st.append(el("div","panel","先在「選擇今天的模式」勾選至少一個活動。"));return}
@@ -598,7 +645,7 @@ function viewFlow(st){
   const go=el("button","big",tm.run?"暫停":"開始"),rs=el("button","big","重設"),jump=el("button","big","開啟這個活動 ▶");
   const m1=el("button","chip","−1′"),p1=el("button","chip","＋1′");
   m1.onclick=()=>{tm.add[cur[0]]=(tm.add[cur[0]]||0)-1;if(segMin(cur[0])<1)tm.add[cur[0]]=1-(MIN[cur[0]]||5);resetTimer();viewFlow(st)};p1.onclick=()=>{tm.add[cur[0]]=(tm.add[cur[0]]||0)+1;resetTimer();viewFlow(st)};
-  go.onclick=()=>{if(tm.run){clearInterval(tm.run);tm.run=null}else{if(!tm.left)tm.left=segMin(cur[0])*60;tm.run=setInterval(()=>{tm.left--;const e=$("tm");if(e)e.textContent=fmt(Math.max(0,tm.left));if(tm.left<=0){clearInterval(tm.run);tm.run=null;try{navigator.vibrate&&navigator.vibrate(300)}catch(e){}}},1000)}viewFlow(st)};
+  go.onclick=()=>{startPause(cur[0]);viewFlow(st)};
   rs.onclick=()=>{resetTimer();viewFlow(st)};jump.onclick=()=>setTab(cur[0]);
   ctl.append(m1,go,rs,p1,jump);p.append(seg,t,info,ctl);
   const total=L.reduce((a,x)=>a+segMin(x[0]),0);
@@ -606,7 +653,7 @@ function viewFlow(st){
   st.append(p,note);
 }
 
-function showStars(){$("starbtn").textContent="★ "+stars}
+function showStars(){$("starbtn").textContent="★ "+stars;$("dstar").textContent="★ "+stars}
 function buildTabs(){
   $("tabs").innerHTML="";
   TABS.filter(t=>enabled.has(t[0])).forEach(([k,n])=>{const b=el("button","chip",n);b.dataset.k=k;b.onclick=()=>setTab(k);$("tabs").append(b)});
@@ -628,12 +675,114 @@ function setTab(k){clearTick();tab=k;history.replaceState(null,"","?t="+k+"&p="+
   const uses=USES_HINT.includes(k);
   $("hintbtn").className="chip"+(hint?" on":"");$("hintbtn").textContent="中文提示："+(hint?"開":"關");
   $("hintnote").textContent=uses?(hint?"畫面顯示中文（動詞意思／口令意思／接話卡／回答段落名稱）":"只看英文，不顯示中文，學生直接用英文想"):"這個分頁沒有中文提示可切換";
-  TABS.find(t=>t[0]===k)[2]($("stage"));
+  TABS.find(t=>t[0]===k)[2]($("stage"));drawDock();fit(true);
 }
 $("hintbtn").onclick=()=>{hint=!hint;try{localStorage.setItem("vd_hint",hint?"1":"0")}catch(e){}setTab(tab)};
 $("starbtn").onclick=()=>{stars++;showStars()};$("starreset").onclick=()=>{stars=0;showStars()};
 $("modebtn").onclick=()=>{const pn=$("modepanel");pn.style.display=pn.style.display==="none"?"":"none"};
 $("poolrow").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;pool=b.dataset.p;setTab(tab)};
+/* ---------- 白板模式：自動放大、下方工具列、活動選單、全螢幕 ---------- */
+let board=false,fitZ=0,picking=false,wake=null;
+const isFull=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
+function goFull(on){
+  const d=document,e=d.documentElement;
+  try{const p=on?(e.requestFullscreen||e.webkitRequestFullscreen).call(e):isFull()?(d.exitFullscreen||d.webkitExitFullscreen).call(d):null;if(p&&p.catch)p.catch(()=>{})}catch(x){}
+}
+/* 找出「放得下」的最大倍率；同一個活動裡只縮不放，換題時按鈕不會亂跳 */
+function fit(reset){
+  const st=$("stage"),box=$("fit");
+  if(!board){st.style.zoom="";st.style.width="";return}
+  const W=box.clientWidth-24,H=box.clientHeight-8;if(W<=0||H<=0)return;
+  const wid=z=>Math.min(W/z,1100);st.style.zoom=1;
+  const ok=z=>{st.style.width=wid(z)+"px";return st.scrollHeight*z<=H*.985&&st.scrollWidth<=wid(z)+1};
+  const top=W/820;let z=reset||!fitZ?top:fitZ;
+  if(!reset&&z<top&&ok(z)&&st.scrollHeight*z<H*.62)z=top; /* 內容明顯變少時才放大回來 */
+  if(!ok(z)){let lo=.6,hi=z;for(let i=0;i<8;i++){const m=(lo+hi)/2;ok(m)?lo=m:hi=m}z=lo}
+  fitZ=z;st.style.width=wid(z)+"px";st.style.zoom=z;
+}
+let fitQ=false;
+const fitSoon=()=>{if(!board||fitQ)return;fitQ=true;requestAnimationFrame(()=>{fitQ=false;fit()})};
+new MutationObserver(fitSoon).observe($("stage"),{childList:true,subtree:true,characterData:true});
+addEventListener("resize",()=>fit(true));
+$("stage").addEventListener("toggle",()=>fit(true),true);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>fit(true));
+
+function setBoard(on,full){
+  board=on;document.body.classList.toggle("board",on);try{localStorage.setItem("vd_board",on?"1":"0")}catch(e){}
+  if(full!==undefined)goFull(full);
+  try{if(on&&navigator.wakeLock)navigator.wakeLock.request("screen").then(w=>wake=w).catch(()=>{});else if(wake){wake.release();wake=null}}catch(e){}
+  if(!on)closeMenu();
+  setTab(tab);fit(true);
+}
+document.addEventListener("visibilitychange",()=>{if(board&&!document.hidden&&navigator.wakeLock)navigator.wakeLock.request("screen").then(w=>wake=w).catch(()=>{})});
+const fullLabel=()=>{$("dfull").textContent=isFull()?"離開全螢幕":"⛶ 全螢幕"};
+["fullscreenchange","webkitfullscreenchange"].forEach(n=>document.addEventListener(n,()=>{fullLabel();fit(true)}));
+/* 觸控板常把一次點擊送成兩次：0.25 秒內的第二下忽略（螢幕鍵盤除外） */
+let lastTap=0;
+document.addEventListener("click",e=>{if(!board||!e.isTrusted||e.target.closest(".kb"))return;const t=performance.now();if(t-lastTap<250){e.stopPropagation();e.preventDefault()}else lastTap=t},true);
+document.addEventListener("contextmenu",e=>{if(board)e.preventDefault()});
+
+/* 工具列 */
+const onTabs=()=>TABS.filter(t=>enabled.has(t[0]));
+function step(d){const L=onTabs(),i=L.findIndex(t=>t[0]===tab);setTab(L[(i+d+L.length)%L.length][0])}
+const timerKey=()=>tab==="flow"?(tm.key||(segs()[0]||["quiz"])[0]):tab;
+function beep(){try{const c=new (window.AudioContext||window.webkitAudioContext)();[0,.3,.6].forEach(s=>{const o=c.createOscillator(),g=c.createGain();o.frequency.value=880;g.gain.value=.2;o.connect(g).connect(c.destination);o.start(c.currentTime+s);o.stop(c.currentTime+s+.18)})}catch(e){}}
+function startPause(k){
+  tm.done=false;
+  if(tm.run){clearInterval(tm.run);tm.run=null}
+  else{if(!tm.left){tm.key=k;tm.left=segMin(k)*60}
+    tm.run=setInterval(()=>{tm.left--;const e=$("tm");if(e)e.textContent=fmt(Math.max(0,tm.left));if(tm.left<=0){resetTimer();tm.done=true;beep()}drawTime()},1000)}
+  drawTime();
+}
+function drawTime(){
+  const b=$("dtime");b.textContent=(tm.run?"❚❚ ":"⏱ ")+(tm.done?"00:00":fmt(tm.left||segMin(timerKey())*60));
+  b.className=tm.run?"run":tm.done?"done":"";$("dreset").style.display=tm.left||tm.done?"":"none";
+}
+function drawDock(){
+  $("dnow").textContent=TABS.find(t=>t[0]===tab)[1];$("dstar").textContent="★ "+stars;
+  $("dhint").textContent="中文提示："+(hint?"開":"關");$("dhint").className=hint?"on":"";$("dhint").style.display=USES_HINT.includes(tab)?"":"none";
+  $("dtips").className=document.body.classList.contains("tips")?"on":"";drawTime();
+}
+$("boardbtn").onclick=()=>setBoard(true,true);
+$("dprev").onclick=()=>step(-1);$("dnext").onclick=()=>step(1);
+$("dmenu").onclick=$("dnow").onclick=()=>openMenu();
+$("dtime").onclick=()=>{if(tm.done){tm.done=false;drawTime()}else startPause(timerKey());if(tab==="flow")viewFlow($("stage"))};
+$("dreset").onclick=()=>{resetTimer();tm.done=false;drawTime();if(tab==="flow")viewFlow($("stage"))};
+$("dstar").onclick=()=>$("starbtn").click();$("dhint").onclick=()=>$("hintbtn").click();
+$("dtips").onclick=()=>{document.body.classList.toggle("tips");drawDock();fit(true)};
+$("dfull").onclick=()=>goFull(!isFull());
+
+/* 活動選單：平常點一下就開啟；「選擇今天的模式」時點一下是勾選／取消 */
+function openMenu(){picking=false;drawMenu();$("bmenu").classList.add("open")}
+function closeMenu(){$("bmenu").classList.remove("open")}
+function drawMenu(){
+  const m=$("bmenu");m.innerHTML="";m.classList.toggle("pick",picking);
+  const btn=(t,cls,f)=>{const b=el("button",cls,t);b.onclick=f;return b};
+  const head=el("div","bar");head.append(el("b","",picking?"點一下勾選或取消今天的活動":"選擇活動"));
+  head.append(picking?btn("完成選擇","main",()=>{picking=false;drawMenu()}):btn("⚙ 選擇今天的模式","",()=>{picking=true;drawMenu()}));
+  if(!picking)head.append(btn("✕ 關閉","main",closeMenu));
+  m.append(head);
+  const apply=()=>{saveModes();buildTabs();buildPanel();if(!enabled.has(tab))setTab(onTabs()[0][0]);drawMenu()};
+  if(picking){const pr=el("div","bar");Object.entries(PRESETS).forEach(([n,a])=>pr.append(btn(n,"",()=>{enabled=new Set(a);apply()})));m.append(pr)}
+  const g=el("div","tiles");
+  (picking?TABS:onTabs()).forEach(([k,n])=>g.append(btn(n,(picking?enabled.has(k):k===tab)?"on":"",()=>{
+    if(!picking){setTab(k);closeMenu();return}
+    enabled.has(k)?enabled.delete(k):enabled.add(k);if(!enabled.size)enabled.add("flow");apply()})));
+  m.append(g);
+  if(!picking){const f=el("div","bar");
+    [["w1","本週 24 字"],["all","全部不規則動詞"]].forEach(([p,n])=>f.append(btn(n,pool===p?"on":"",()=>{pool=p;setTab(tab);drawMenu()})));
+    const lg=btn(lang==="en"?"中文":"English","",()=>{$("langbtn").click();drawMenu()});lg.className="nolang";
+    f.append(lg,btn("★ 歸零","",()=>{stars=0;showStars()}),btn("一般網頁版","",()=>setBoard(false,false)));m.append(f)}
+}
+/* 拼字用的螢幕鍵盤（白板模式才顯示） */
+function keyboard(getInput){
+  const kb=el("div","kb");
+  ["qwertyuiop","asdfghjkl","zxcvbnm"].forEach((r,i)=>{const d=el("div");[...r].forEach(c=>{const b=el("button","",c);b.type="button";b.onclick=()=>{const n=getInput();if(n&&!n.readOnly)n.value+=c};d.append(b)});
+    if(i===2){const b=el("button","wide","⌫");b.type="button";b.onclick=()=>{const n=getInput();if(n&&!n.readOnly)n.value=n.value.slice(0,-1)};d.append(b)}kb.append(d)});
+  return kb;
+}
+NEWTR.push(["⛶ 白板模式（全螢幕）","⛶ Whiteboard mode (full screen)"],["離開全螢幕","Exit full screen"],["⛶ 全螢幕","⛶ Full screen"],["☰ 活動","☰ Activities"],["？ 帶法","? Tips"],["選擇活動","Choose an activity"],["點一下勾選或取消今天的活動","Tap to add or remove today’s activities"],["完成選擇","Done"],["✕ 關閉","✕ Close"],["★ 歸零","★ Reset stars"],["一般網頁版","Normal page view"]);
+
 /* ---------- 介面語言（預設英文，可切換中文） ---------- */
 const EXACT=[
 ["過去式反射訓練・課堂模式","Past-Tense Reflex Training · Classroom Mode"],["單字對決","Vocab Duel"],["動詞三態小遊戲","Verb Forms Games"],
@@ -714,10 +863,10 @@ function tr(s){
 let lang=(()=>{try{return localStorage.getItem("vd_lang")==="zh"?"zh":"en"}catch(e){return "en"}})();
 const CJK=/[　-〿一-鿿＀-￯]/;
 function locNode(n){
-  const par=n.parentNode;if(!par||(par.closest&&par.closest("#langbtn,script,style")))return;
+  const par=n.parentNode;if(!par||(par.closest&&par.closest("#langbtn,.nolang,script,style")))return;
   const orig=n.__zh!==undefined?n.__zh:n.data;
   if(n.__zh===undefined&&!CJK.test(n.data))return;
-  const want=lang==="en"?tr(orig):orig;
+  const want=lang==="en"?tr(orig).replace(/’/g,"'"):orig;
   if(n.data!==want){n.__zh=orig;n.data=want}
 }
 function locWalk(root){
@@ -742,6 +891,8 @@ $("langbtn").onclick=()=>{lang=lang==="en"?"zh":"en";try{localStorage.setItem("v
   buildTabs();buildPanel();showStars();
   applyLang();
   setTab(TABS.some(t=>t[0]===want)?want:(enabled.has("flow")?"flow":[...enabled][0]));
+  let b=u.get("board");if(b===null)try{b=localStorage.getItem("vd_board")}catch(e){}
+  if(b==="1")setBoard(true);
 })();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
