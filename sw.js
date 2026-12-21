@@ -1,6 +1,6 @@
 // 離線可玩：自己的檔案「先抓網路、抓不到用快取」，所以更新後馬上看得到新版；字型抓過一次就用快取
-const CACHE="vd-v2";
-const CORE=["./","verbs.html","manifest.json","icon.svg","sets/index.json"];
+const CACHE="vd-v3";
+const CORE=["./","verbs.html","lesson.html","manifest.json","icon.svg","sets/index.json"];
 const keyOf=u=>{const x=new URL(u,self.location);return x.origin===self.location.origin?x.origin+x.pathname.replace(/index\.html$/,""):x.href};
 async function save(c,url){const r=await fetch(url,{cache:"no-store"});if(r.ok)await c.put(keyOf(url),r.clone());return r}
 self.addEventListener("install",e=>e.waitUntil((async()=>{

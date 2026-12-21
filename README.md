@@ -41,3 +41,10 @@ git add -A && git commit -m "add lesson2" && git push
 - 其他題型每題固定 1 個正解＋3 個 `wrong`。
 - 某一類題型是空陣列，首頁會自動隱藏該題型。
 - 本機測試要用伺服器開（`python -m http.server`），直接點開 html 讀不到 JSON。
+
+## 課堂模式（lesson.html）
+
+週一初級班「過去式反射訓練」的課堂工具：流程計時、口令、週末抽問、時間卡對戰、題型小測、角色扮演。
+- 動詞來自 `sets/verbs-irregular.json`（本週 24 字，或全部不規則動詞）；時間卡決定時態（過去約 6 成、現在與未來各約 2 成）。
+- 「中文提示」開關：關閉後只顯示英文，設定存在瀏覽器（`vd_hint`）。
+- 網址：`lesson.html?t=duel`（可用 t=flow／cmd／ask／duel／quiz／role 直接開某個分頁）。

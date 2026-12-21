@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>過去式反射訓練・課堂模式</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#cf2a2a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@400;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2742;--soft:#55607a;--rule:#9fb3cc;--rule-soft:#d5e0ec;--red:#cf2a2a;--red-soft:#fbecec;--blue:#2f5d9f;--blue-soft:#e8eff9;--green:#2f7a4a;--green-soft:#e9f4ed;--paper:#fdfcf8;
+ --f-body:"Kalam","LXGW WenKai TC","Kaiti TC","DFKai-SB",serif;--f-zh:"LXGW WenKai TC","Kaiti TC","DFKai-SB",serif;--f-ui:"Noto Sans TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:var(--f-body);padding:14px;
+ background:var(--paper) repeating-linear-gradient(to bottom,transparent 0,transparent 31px,var(--rule-soft) 31px,var(--rule-soft) 32px)}
+.wrap{max-width:900px;margin:0 auto}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{margin:4px 0;font-family:var(--f-ui);font-size:clamp(22px,5vw,32px);border-left:6px solid var(--red);padding-left:12px}
+a{color:var(--blue);font-family:var(--f-zh)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.chip{background:#fff;border:1.5px solid var(--rule);border-radius:3px;padding:5px 14px;font-family:var(--f-zh);font-size:16px}
+.chip.on{border-color:var(--red);color:var(--red);background:var(--red-soft);font-weight:700}
+.panel{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:16px;margin:10px 0;box-shadow:2px 3px 0 var(--rule-soft)}
+.panel.c{text-align:center}
+.hint{color:var(--soft);font-family:var(--f-zh);font-size:15px;margin:4px 0}
+.status{display:flex;justify-content:space-between;font-family:var(--f-ui);font-size:14px;color:var(--soft)}
+.zh{font-family:var(--f-zh);color:var(--soft);font-size:18px}
+.msg{min-height:32px;font-family:var(--f-zh);font-size:19px;margin-top:8px}.msg.good{color:var(--green)}.msg.bad{color:var(--red)}
+.big{font-family:var(--f-ui);font-weight:700;font-size:18px;background:#fff;color:var(--red);border:2.5px solid var(--red);border-radius:40px;padding:8px 30px;margin:10px 4px 0}
+.sent{font-size:clamp(24px,5.5vw,38px);line-height:1.5;margin:10px 0}
+.blank{display:inline-block;min-width:90px;border-bottom:3px solid var(--ink)}
+.tc{display:inline-block;font-family:var(--f-ui);font-weight:700;font-size:20px;border-radius:6px;padding:3px 14px;margin-bottom:6px}
+.tc.past{background:var(--red-soft);color:var(--red);border:2px solid var(--red)}
+.tc.pres{background:var(--blue-soft);color:var(--blue);border:2px solid var(--blue)}
+.tc.fut{background:var(--green-soft);color:var(--green);border:2px solid var(--green)}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+.opt{background:#fff;border:2px solid var(--rule);border-radius:6px;padding:12px 8px;font-size:clamp(18px,4vw,26px);font-family:var(--f-body)}
+.opt small{display:block;color:var(--soft);font-family:var(--f-ui);font-size:12px}
+.opt.right{border-color:var(--green);background:var(--green-soft)}.opt.wrong{border-color:var(--red);background:var(--red-soft)}
+.team{display:inline-block;font-family:var(--f-ui);font-weight:700;padding:2px 12px;border-radius:20px;margin:0 4px}
+.team.r{color:var(--red);border:2px solid var(--red)}.team.b{color:var(--blue);border:2px solid var(--blue)}.team.turn{background:var(--ink);color:#fff;border-color:var(--ink)}
+.boss{font-size:26px;letter-spacing:2px}
+table{border-collapse:collapse;width:100%;font-family:var(--f-zh);font-size:16px}
+th,td{border:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--blue-soft);font-family:var(--f-ui)}
+.timer{font-family:var(--f-ui);font-weight:700;font-size:clamp(54px,14vw,110px);line-height:1;margin:6px 0}
+.seg{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.q{font-size:clamp(20px,4.5vw,28px);line-height:1.6;margin:8px 0}
+.speak{font-size:20px;background:#fff;border:1.5px solid var(--rule);border-radius:50%;width:42px;height:42px;margin-left:8px}
+.scene{border-left:6px solid var(--blue);padding-left:12px;margin:6px 0 10px;text-align:left}
+.scene b{font-family:var(--f-ui)}
+.cmd{font-size:clamp(34px,9vw,64px);font-weight:700;margin:14px 0}
+.ans b{color:var(--red)}
+.cv{color:var(--red);font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><h1>過去式反射訓練・課堂模式</h1><span><a href="./">單字對決</a>　<a href="verbs.html">動詞三態小遊戲</a></span></header>
+  <div class="row" id="tabs"></div>
+  <div class="row" id="poolrow"><span class="hint">字庫：</span>
+    <button class="chip" data-p="w1">本週 24 字</button><button class="chip" data-p="all">全部不規則動詞</button></div>
+  <div class="row" id="hintrow"><button class="chip" id="hintbtn"></button><span class="hint" id="hintnote"></span></div>
+  <div id="stage"></div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.random()*a.length|0];
+const W1="put cut hit read buy bring catch sleep leave meet tell make have find go eat see take give write drive speak know come".split(" ");
+const PH={put:"on a coat",cut:"a cake",hit:"a ball",read:"a book",buy:"a drink",bring:"lunch",catch:"a bus",sleep:"early",leave:"home early",meet:"a friend",tell:"a joke",make:"dinner",have:"breakfast",find:"a coin",go:"to the park",eat:"noodles",see:"a movie",take:"a bus",give:"a gift",write:"a letter",drive:"a car",speak:"English",know:"the answer",come:"to school"};
+const TIMES={past:["yesterday","last night","two days ago","last weekend"],pres:["every day","usually","on Mondays","every weekend"],fut:["tomorrow","next week","next weekend","tonight"]};
+const TLAB={past:"過去",pres:"現在",fut:"未來"};
+const DOUBLE=new Set("put cut hit get sit run swim let win dig forget".split(" "));
+let ALL=[],pool="w1",tab="flow";
+let hint=(()=>{try{return localStorage.getItem("vd_hint")!=="0"}catch(e){return true}})();
+
+/* ---------- 動詞形式 ---------- */
+const s3=v=>/(s|x|z|ch|sh|o)$/.test(v)?v+"es":/[^aeiou]y$/.test(v)?v.slice(0,-1)+"ies":v+"s";
+const ing=v=>v.endsWith("ie")?v.slice(0,-2)+"ying":/[^e]e$/.test(v)?v.slice(0,-1)+"ing":DOUBLE.has(v)?v+v.slice(-1)+"ing":v+"ing";
+const poolList=()=>ALL.filter(x=>pool==="w1"?W1.includes(x.v):!["be","lie"].includes(x.v));
+const tense=()=>{const r=Math.random();return r<.6?"past":r<.8?"pres":"fut"};
+function makeQ(){
+  const v=pick(poolList()),t=tense(),time=pick(TIMES[t]),subj=pick(["I","You","We","They","He","She"]),third=subj==="He"||subj==="She";
+  const rest=PH[v.v]||"";
+  const f={base:v.v,s3:s3(v.v),past:v.past,pp:v.pp,will:"will "+v.v,ing:ing(v.v)};
+  const correct=t==="past"?f.past:t==="pres"?(third?f.s3:f.base):f.will;
+  const bad=shuffle(Object.values(f)).filter(x=>x!==correct);
+  const uniq=[...new Set(bad)].slice(0,3);
+  const opts=shuffle([correct,...uniq]);
+  const mid=rest?" "+rest:"",pre=time==="usually"?"usually ":"",post=time==="usually"?"":" "+time;
+  return {v,t,time,subj,rest,correct,opts,
+    stem:`${subj} ${pre}<span class="blank"></span> (${v.v})${mid}${post}.`,
+    full:`${subj} ${pre}<span class="cv">${correct}</span>${mid}${post}.`};
+}
+function say(text){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+const plain=h=>h.replace(/<[^>]+>/g,"");
+
+/* ---------- ① 流程 ---------- */
+const SEG=[
+ ["B 動作遊戲（暖身）",5,"祈使句＋過去式","口令控制在 10 個內；問 What did I do?","cmd"],
+ ["A 週末分享",8,"三種時間卡的 Wh／Yes-No 問答","抽時間卡，依卡問；會考方向的學生先聽、指答案卡","ask"],
+ ["C 闖關桌遊",12,"動詞卡配時間卡","小隊合作計分，不做個人排名","duel"],
+ ["題型小測",5,"5 題混合時態選擇題","當場對答案，錯題進錯題本","quiz"],
+ ["E 角色扮演（每組）",15,"情境對話＋3 題對話題","via 只記錄不打斷；演 12 分、做題 3 分","role"]];
+let tm={left:0,run:null,idx:0};
+function fmt(s){return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function viewFlow(st){
+  const p=el("div","panel c");
+  const seg=el("div","seg");
+  SEG.forEach((s,i)=>{const b=el("button","chip"+(tm.idx===i?" on":""),s[0]+" "+s[1]+"′");b.onclick=()=>{tm.idx=i;resetTimer();viewFlow(st)};seg.append(b)});
+  const t=el("div","timer",fmt(tm.left||SEG[tm.idx][1]*60));t.id="tm";
+  const s=SEG[tm.idx];
+  const info=el("div","zh",s[2]+"　｜　"+s[3]);
+  const ctl=el("div","row");ctl.style.justifyContent="center";
+  const go=el("button","big",tm.run?"暫停":"開始"),rs=el("button","big","重設"),jump=el("button","big","開啟這個活動 ▶");
+  go.onclick=()=>{if(tm.run){clearInterval(tm.run);tm.run=null}else{if(!tm.left)tm.left=SEG[tm.idx][1]*60;tm.run=setInterval(()=>{tm.left--;const e=$("tm");if(e)e.textContent=fmt(Math.max(0,tm.left));if(tm.left<=0){clearInterval(tm.run);tm.run=null;try{navigator.vibrate&&navigator.vibrate(300)}catch(e){}}},1000)}viewFlow(st)};
+  rs.onclick=()=>{resetTimer();viewFlow(st)};jump.onclick=()=>setTab(s[4]);
+  ctl.append(go,rs,jump);p.append(seg,t,info,ctl);
+  const tb=el("table");tb.innerHTML="<tr><th>時間</th><th>活動</th><th>混合內容</th></tr>"+[
+   ["全班 0–5","B 動作遊戲（暖身）","祈使句＋過去式"],["全班 5–13","A 週末分享","三種時間卡的 Wh／Yes-No 問答"],["全班 13–25","C 闖關桌遊","動詞卡配時間卡"],["全班 25–30","題型小測","5 題選擇題"],["分組 30–60","E 角色扮演（2＋2，每組 15 分）","情境對話＋3 題對話題"]].map(r=>"<tr><td>"+r.join("</td><td>")+"</td></tr>").join("");
+  const note=el("p","hint","時間卡：過去（yesterday…）約 6 成、現在（every day…）和未來（tomorrow…）各約 2 成；祈使句另在動作遊戲，Wh 與 Yes/No 問句貫穿所有時態。比例是起點，以小測正確率調整。");
+  st.innerHTML="";st.append(p,el("div","panel"),note);st.children[1].append(tb);
+}
+function resetTimer(){clearInterval(tm.run);tm.run=null;tm.left=0}
+
+/* ---------- ② 時間卡對戰（C） ---------- */
+let duel={mode:"solo"};
+function viewDuel(st){
+  const modes=el("div","row");
+  [["solo","單人"],["team","兩隊輪流"],["boss","全班打 Boss"]].forEach(([k,n])=>{const b=el("button","chip"+(duel.mode===k?" on":""),n);b.onclick=()=>{duel.mode=k;viewDuel(st)};modes.append(b)});
+  const total=duel.mode==="boss"?12:10;
+  let n=0,score=[0,0],turn=0,hp=12,right=0,busy=false;
+  const box=el("div","panel c");st.innerHTML="";st.append(modes,box);
+  function draw(){
+    busy=false;box.innerHTML="";
+    if(duel.mode==="boss"?hp<=0:n>=total){
+      const h=el("div","sent",duel.mode==="boss"?"Boss 倒下了！":duel.mode==="team"?(score[0]===score[1]?"平手":(score[0]>score[1]?"紅隊":"藍隊")+"獲勝")+"　"+score[0]+" : "+score[1]:"答對 "+right+" / "+total);
+      const again=el("button","big","再玩一次");again.onclick=()=>viewDuel(st);box.append(h,again);return;
+    }
+    const q=makeQ();n++;
+    const stat=el("div","status");
+    if(duel.mode==="team"){stat.innerHTML=`<span><span class="team r${turn===0?" turn":""}">紅 ${score[0]}</span><span class="team b${turn===1?" turn":""}">藍 ${score[1]}</span></span><span>第 ${n} / ${total} 題</span>`}
+    else if(duel.mode==="boss"){stat.innerHTML=`<span class="boss">${"♥".repeat(hp)}${"♡".repeat(12-hp)}</span><span>第 ${n} 題</span>`}
+    else stat.innerHTML=`<span>第 ${n} / ${total} 題</span><span>答對 ${right}</span>`;
+    const tc=el("div","tc "+q.t,q.time+(hint?"　（"+TLAB[q.t]+"）":""));
+    const sent=el("div","sent");sent.innerHTML=q.stem;
+    const zh=el("div","zh",hint?q.v.zh:"");
+    const opts=el("div","opts");
+    const msg=el("div","msg");
+    const next=el("button","big","下一題 ▶");next.style.display="none";
+    q.opts.forEach((o,i)=>{const b=el("button","opt",o);b.dataset.k=i;b.onclick=()=>ans(b,o);opts.append(b)});
+    function ans(b,o){
+      if(busy)return;busy=true;const ok=o===q.correct;
+      [...opts.children].forEach(x=>{if(x.textContent===q.correct)x.classList.add("right")});
+      sent.innerHTML=q.full;
+      if(ok){right++;msg.className="msg good";msg.textContent="對了！";
+        if(duel.mode==="team")score[turn]++;if(duel.mode==="boss")hp--;
+      }else{b.classList.add("wrong");msg.className="msg bad";msg.textContent="正確是 "+q.correct+"　（看時間卡：「"+q.time+"」＝"+TLAB[q.t]+"）";}
+      if(duel.mode==="team"){const bonus=el("button","chip","造句加分 +1（老師按）");bonus.onclick=()=>{score[turn]++;bonus.disabled=true;bonus.textContent="已加分"};msg.append(" ",bonus);turn=1-turn}
+      next.style.display="";next.onclick=draw;
+    }
+    box.append(stat,tc,sent,zh,opts,msg,next);
+  }
+  draw();
+}
+
+/* ---------- ③ 週末抽問（A） ---------- */
+const WH={past:["What did you do {t}?","Where did you go {t}?","Who did you meet {t}?","What did you eat {t}?"],pres:["What do you usually do on weekends?","What do you do every day after school?","Where do you usually go on Sundays?","What time do you get up every day?"],fut:["What will you do tomorrow?","Where will you go next weekend?","Who will you meet next week?","What will you eat tonight?"]};
+function askQ(){
+  const t=tense(),time=pick(TIMES[t]);const yn=Math.random()<.45;
+  const v=pick(ALL.filter(x=>W1.includes(x.v))),rest=" "+PH[v.v];
+  let q;
+  if(yn){const aux=t==="past"?"Did":t==="fut"?"Will":"Do";q=time==="usually"?`${aux} you usually ${v.v}${rest}?`:`${aux} you ${v.v}${rest} ${time}?`}
+  else{const w=pick(WH[t]);q=w.replace("{t}",time==="usually"||time==="on Mondays"?"yesterday":time)}
+  const ans=yn?(t==="past"?"Yes, I did. / No, I didn’t.":t==="fut"?"Yes, I will. / No, I won’t.":"Yes, I do. / No, I don’t."):"";
+  return {t,time,q,ans,v};
+}
+function viewAsk(st){
+  const p=el("div","panel c"),tc=el("div","tc"),q=el("div","q"),a=el("div","zh"),ctl=el("div","row");
+  ctl.style.justifyContent="center";
+  const nx=el("button","big","抽一張 ▶"),sp=el("button","speak","🔊");
+  function go(){const x=askQ();tc.className="tc "+x.t;tc.textContent=x.time+"　（"+TLAB[x.t]+"）";q.textContent=x.q;q.style.fontSize="clamp(26px,6vw,44px)";a.textContent=x.ans?"回答：" + x.ans+"　再反問：同樣的問題問旁邊的人":"用完整句子回答，再反問旁邊的人";sp.onclick=()=>say(x.q)}
+  nx.onclick=go;ctl.append(nx);p.append(tc,q,sp,a,ctl);st.innerHTML="";st.append(p,el("p","hint","時間卡決定時態：via 唸問題（🔊 可重播），學生用完整句回答，再用同一種問法反問。會考方向的學生可以只聽問題、指答案卡。"));go();
+}
+
+/* ---------- ④ 口令（B） ---------- */
+const CMD=[["Stand up!","You stood up.","站起來！"],["Open the door!","You opened the door.","把門打開！"],["Eat a banana!","You ate a banana.","吃一根香蕉！"],["Drive a car!","You drove a car.","開車！"],["Write your name!","You wrote your name.","寫下你的名字！"],["Take a bus!","You took a bus.","搭公車！"],["Read a book!","You read a book.","讀一本書！"],["Sing a song!","You sang a song.","唱一首歌！"],["Put on your coat!","You put on your coat.","穿上外套！"],["Give me a pen!","You gave me a pen.","給我一支筆！"],["Don’t speak!","You didn’t speak.","不要說話！"],["Don’t move!","You didn’t move.","不要動！"]];
+function viewCmd(st){
+  const p=el("div","panel c"),cmd=el("div","cmd"),czh=el("div","zh"),ans=el("div","q ans"),ctl=el("div","row");ctl.style.justifyContent="center";
+  let cur=null,order=shuffle(CMD),i=0;
+  const nx=el("button","big","下一個口令 ▶"),rv=el("button","big","What did I do?"),sp=el("button","speak","🔊");
+  function go(){if(i>=order.length){order=shuffle(CMD);i=0}cur=order[i++];cmd.textContent=cur[0];czh.textContent=hint?cur[2]:"";ans.innerHTML="";sp.onclick=()=>say(cur[0])}
+  nx.onclick=go;rv.onclick=()=>{ans.innerHTML="<b>"+cur[1]+"</b>";say(cur[1])};
+  ctl.append(nx,rv);p.append(cmd,czh,sp,ans,ctl);st.innerHTML="";st.append(p,el("p","hint","via 發口令，學生做動作；做完問 What did I do?，學生說完整過去式句子。Don’t 口令：學生停住不動，再說 You didn’t …"));go();
+}
+
+/* ---------- ⑤ 小測 ---------- */
+function auxQ(){
+  const v=pick(ALL.filter(x=>W1.includes(x.v))),t=pick(["past","past","pres","fut"]),time=pick(TIMES[t]),subj=pick(["you","she","he","they"]);
+  const third=subj==="she"||subj==="he",who=subj==="you"?"I":subj;
+  const correct=t==="past"?"Did":t==="fut"?"Will":(third?"Does":"Do");
+  const ans="Yes, "+who+" "+(t==="past"?"did":t==="fut"?"will":(third?"does":"do"))+".";
+  const tt=time==="usually"?"usually ":"",tp=time==="usually"?"":" "+time;
+  return {zh:v.zh,stem:`A: <span class="blank"></span> ${subj} ${tt}${v.v} ${PH[v.v]}${tp}?<br>B: ${ans}`,full:`A: <span class="cv">${correct}</span> ${subj} ${tt}${v.v} ${PH[v.v]}${tp}?<br>B: ${ans}`,correct,opts:shuffle(["Do","Does","Did","Will"]),t,time,note:"看時間卡「"+time+"」＝"+TLAB[t]};
+}
+function viewQuiz(st){
+  const qs=[];for(let i=0;i<5;i++)qs.push(i<3?makeQ():auxQ());
+  let n=0,right=0,wrong=[],busy=false;const box=el("div","panel c");st.innerHTML="";st.append(box,el("p","hint","5 題 5 分鐘。題型比照統測／會考的單題選擇與對話選擇。"));
+  function draw(){
+    busy=false;box.innerHTML="";
+    if(n>=qs.length){const h=el("div","sent","答對 "+right+" / 5");const l=el("div","zh",wrong.length?"錯的題目：第 "+wrong.join("、")+" 題（記進錯題本）":"全對！");const again=el("button","big","再來一組");again.onclick=()=>viewQuiz(st);box.append(h,l,again);return}
+    const q=qs[n];n++;
+    const stat=el("div","status");stat.innerHTML=`<span>第 ${n} / 5 題</span><span>答對 ${right}</span>`;
+    const sent=el("div","sent");sent.innerHTML=q.stem;
+    const zhl=el("div","zh",hint?"（"+(q.zh||q.v.zh)+"）":"");
+    const opts=el("div","opts"),msg=el("div","msg"),next=el("button","big",n<5?"下一題 ▶":"看結果");next.style.display="none";
+    q.opts.forEach(o=>{const b=el("button","opt",o);b.onclick=()=>{
+      if(busy)return;busy=true;const ok=o===q.correct;
+      [...opts.children].forEach(x=>{if(x.textContent===q.correct)x.classList.add("right")});sent.innerHTML=q.full;
+      if(ok){right++;msg.className="msg good";msg.textContent="對了！"}else{b.classList.add("wrong");wrong.push(n);msg.className="msg bad";msg.textContent="正確是 "+q.correct+"。"+(q.note||"看時間卡："+q.time+"＝"+TLAB[q.t])}
+      next.style.display="";next.onclick=draw}; opts.append(b)});
+    box.append(stat,sent,zhl,opts,msg,next);
+  }
+  draw();
+}
+
+/* ---------- ⑥ 角色扮演（E） ---------- */
+const SCENES=[
+ {n:"情境 1　餐廳點餐",f:["What would you like?","Can I have … ?","What did you eat last time?"],q:[
+  ["A: What would you like?<br>B: ___",["I’d like a ham sandwich and milk tea.","I went there yesterday.","Yes, I do.","It’s ten dollars."],0],
+  ["A: What did you eat for breakfast?<br>B: ___",["I will eat noodles.","I ate an egg sandwich.","Yes, I did.","Eat an egg sandwich!"],1],
+  ["A: Can I have a glass of water?<br>B: ___",["You’re welcome.","Sure. Here you are.","I had water.","No, I don’t."],1]]},
+ {n:"情境 2　週末邀約",f:["Do you want to … ?","I will … on Saturday.","What did you do last weekend?"],q:[
+  ["A: Do you want to watch a movie with me on Saturday?<br>B: ___",["Yes, I did.","Sure. What time will we meet?","It was very good.","Because I like movies."],1],
+  ["A: What did you do last weekend?<br>B: ___",["I will visit my grandma.","I visited my grandma.","I visit my grandma every week.","Visit my grandma!"],1],
+  ["A: What will you do tomorrow?<br>B: ___",["I played basketball.","I will play basketball with Tom.","I play basketball.","Yes, I will."],1]]},
+ {n:"情境 3　找失物",f:["Where did you leave it?","Did you see my … ?","Look for it!"],q:[
+  ["A: Where did you leave your bag?<br>B: ___",["I left it on the bus.","I will leave it on the bus.","Yes, I did.","It is blue."],0],
+  ["A: Did you see my phone?<br>B: ___",["Yes, it is.","No, I didn’t.","I will see it.","Don’t see it!"],1],
+  ["A: I can’t find my key!<br>B: ___",["Look in your bag!","You looked in your bag.","Yes, I found it.","I will find you."],0]]}
+];
+function viewRole(st){
+  let si=0;st.innerHTML="";
+  const top=el("div","row");SCENES.forEach((s,i)=>{const b=el("button","chip"+(si===i?" on":""),s.n);b.onclick=()=>{si=i;render()};top.append(b)});
+  const rnd=el("button","chip","🎲 抽情境");rnd.onclick=()=>{si=Math.random()*3|0;render()};top.append(rnd);
+  const body=el("div");st.append(top,body);
+  function render(){
+    [...top.children].forEach((b,i)=>{if(i<3)b.classList.toggle("on",i===si)});
+    const s=SCENES[si];body.innerHTML="";
+    const p=el("div","panel");p.append(el("h3","",s.n));
+    const sc=el("div","scene");sc.innerHTML="<b>句型框架</b><br>"+s.f.map(x=>"・"+x).join("<br>");
+    p.append(sc,el("p","hint","① via 示範一次完整對話（兩個角色）→ ② 兩人一組演一遍 → ③ 換搭檔、換情境再演一次（約 12 分）。不想先開口的學生先當記錄員，下一輪輪替。"));
+    const btn=el("button","big","做 3 題對話題（3 分）");const qa=el("div");
+    btn.onclick=()=>{btn.remove();let k=0;qa.innerHTML="";const box=el("div","panel c");qa.append(box);ask()
+      function ask(){box.innerHTML="";if(k>=3){box.append(el("div","sent","完成！"));return}
+        const [stem,opts,ci]=s.q[k++];const correct=opts[ci];const sent=el("div","q");sent.innerHTML=stem.replace("___",'<span class="blank"></span>');
+        const ow=el("div","opts"),msg=el("div","msg"),nx=el("button","big","下一題 ▶");nx.style.display="none";let done=false;
+        shuffle(opts).forEach(o=>{const b=el("button","opt",o);b.onclick=()=>{if(done)return;done=true;const ok=o===correct;[...ow.children].forEach(x=>{if(x.textContent===correct)x.classList.add("right")});if(!ok)b.classList.add("wrong");msg.className="msg "+(ok?"good":"bad");msg.textContent=ok?"對了！":"正確是："+correct;nx.style.display="";nx.onclick=ask};ow.append(b)});
+        box.append(el("div","status","<span></span>"),sent,ow,msg,nx)}
+    };
+    body.append(p,btn,qa);
+  }
+  render();
+}
+
+/* ---------- 切換 ---------- */
+const TABS=[["flow","① 流程計時",viewFlow],["cmd","② 口令（B）",viewCmd],["ask","③ 週末抽問（A）",viewAsk],["duel","④ 時間卡對戰（C）",viewDuel],["quiz","⑤ 題型小測",viewQuiz],["role","⑥ 角色扮演（E）",viewRole]];
+function setTab(k){tab=k;history.replaceState(null,"","?t="+k+"&p="+pool);
+  document.querySelectorAll("#tabs .chip").forEach(b=>b.classList.toggle("on",b.dataset.k===k));
+  document.querySelectorAll("#poolrow .chip").forEach(b=>b.classList.toggle("on",b.dataset.p===pool));
+  $("poolrow").style.display=(k==="flow"||k==="cmd"||k==="role")?"none":"";
+  const uses=["cmd","duel","quiz"].includes(k);
+  $("hintbtn").className="chip"+(hint?" on":"");$("hintbtn").textContent="中文提示："+(hint?"開":"關");
+  $("hintnote").textContent=uses?(hint?"畫面顯示中文（動詞意思／口令意思）":"只看英文，不顯示中文，學生直接用英文想"):"這個分頁沒有中文提示可切換";
+  TABS.find(t=>t[0]===k)[2]($("stage"));
+}
+$("hintbtn").onclick=()=>{hint=!hint;try{localStorage.setItem("vd_hint",hint?"1":"0")}catch(e){}setTab(tab)};
+TABS.forEach(([k,n])=>{const b=el("button","chip",n);b.dataset.k=k;b.onclick=()=>setTab(k);$("tabs").append(b)});
+$("poolrow").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;pool=b.dataset.p;setTab(tab)};
+(async()=>{
+  const u=new URLSearchParams(location.search);if(u.get("p")==="all")pool="all";
+  try{const d=await (await fetch("sets/verbs-irregular.json?v="+Date.now())).json();ALL=d.verbs}
+  catch(e){$("stage").innerHTML='<div class="panel">讀不到題庫，請確認網路後重新整理。</div>';return}
+  setTab(TABS.some(t=>t[0]===u.get("t"))?u.get("t"):"flow");
+})();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
