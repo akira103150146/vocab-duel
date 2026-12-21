@@ -346,7 +346,7 @@
  {
   "id": "verbs-irregular",
   "title": "國中不規則動詞三態",
-  "desc": "73 個動詞・過去式・過去分詞",
+  "desc": "92 個動詞・過去式・過去分詞（含 lie／lay、rise 等易混淆字）",
   "date": "",
   "level": "動詞三態",
   "file": "verbs-irregular.json"

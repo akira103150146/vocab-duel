@@ -44,7 +44,9 @@ git add -A && git commit -m "add lesson2" && git push
 
 ## 課堂模式（lesson.html）
 
-週一初級班「過去式反射訓練」的課堂工具：流程計時、口令、週末抽問、時間卡對戰、題型小測、角色扮演。
+週一初級班「過去式反射訓練」的課堂工具，共 18 個活動模式；老師按「⚙ 選擇今天的模式」勾選今天要用的活動（或套用「完整動詞變化」「本週：過去式反射」「會話練習」「全部」），選擇存在瀏覽器（`vd_modes`），流程計時會依勾選的活動排課表。
+- 活動：流程計時、三段回答、接話、週末抽問、先說再翻（含 30 秒速度回合）、時間機器三連句、說說看卡、關鍵字造問句、時間卡對戰、改錯、題型小測、-ed 發音、完成式與被動、動詞後面接什麼、拼字（-s／-ing／-ed）、易混淆動詞（lie／lay、rise／raise、sit／set 等）、口令、角色扮演。多數來自簡報 Monday Talk Weekend Stories（Upper A2）。
 - 動詞來自 `sets/verbs-irregular.json`（本週 24 字，或全部不規則動詞）；時間卡決定時態（過去約 6 成、現在與未來各約 2 成）。
-- 「中文提示」開關：關閉後只顯示英文，設定存在瀏覽器（`vd_hint`）。
-- 網址：`lesson.html?t=duel`（可用 t=flow／cmd／ask／duel／quiz／role 直接開某個分頁）。
+- 介面語言：預設英文（方便外師使用），右上角「中文／EN」按鈕切換，設定存在瀏覽器（`vd_lang`）；中文提示開關與介面語言互相獨立。
+- 「中文提示」開關：關閉後只顯示英文，設定存在瀏覽器（`vd_hint`）；星星計分在開關旁。
+- 網址：`lesson.html?t=duel`（t=flow／abq／keep／ask／flash／triple／say／kw／duel／fix／quiz／ed／cmd／role 直接開某個分頁）。

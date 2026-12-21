@@ -11,6 +11,11 @@
    "zh": "是"
   },
   {
+   "w": "begin",
+   "pos": "v",
+   "zh": "開始"
+  },
+  {
    "w": "bite",
    "pos": "v",
    "zh": "咬"
@@ -91,9 +96,19 @@
    "zh": "藏"
   },
   {
+   "w": "know",
+   "pos": "v",
+   "zh": "知道；認識"
+  },
+  {
    "w": "lie",
    "pos": "v",
    "zh": "躺"
+  },
+  {
+   "w": "lie",
+   "pos": "v",
+   "zh": "說謊"
   },
   {
    "w": "ride",
@@ -369,6 +384,86 @@
    "w": "read",
    "pos": "v",
    "zh": "閱讀"
+  },
+  {
+   "w": "understand",
+   "pos": "v",
+   "zh": "了解"
+  },
+  {
+   "w": "show",
+   "pos": "v",
+   "zh": "展示；顯示"
+  },
+  {
+   "w": "steal",
+   "pos": "v",
+   "zh": "偷"
+  },
+  {
+   "w": "freeze",
+   "pos": "v",
+   "zh": "結冰；凍結"
+  },
+  {
+   "w": "ring",
+   "pos": "v",
+   "zh": "響；打電話"
+  },
+  {
+   "w": "sink",
+   "pos": "v",
+   "zh": "下沉"
+  },
+  {
+   "w": "set",
+   "pos": "v",
+   "zh": "設定；放置"
+  },
+  {
+   "w": "shut",
+   "pos": "v",
+   "zh": "關上"
+  },
+  {
+   "w": "hang",
+   "pos": "v",
+   "zh": "懸掛"
+  },
+  {
+   "w": "tear",
+   "pos": "v",
+   "zh": "撕破"
+  },
+  {
+   "w": "bend",
+   "pos": "v",
+   "zh": "使彎曲"
+  },
+  {
+   "w": "shine",
+   "pos": "v",
+   "zh": "照耀"
+  },
+  {
+   "w": "rise",
+   "pos": "v",
+   "zh": "上升"
+  },
+  {
+   "w": "forgive",
+   "pos": "v",
+   "zh": "原諒"
+  },
+  {
+   "w": "lay",
+   "pos": "v",
+   "zh": "放置；下（蛋）"
+  },
+  {
+   "w": "spread",
+   "pos": "v",
+   "zh": "散布；塗抹"
   }
  ],
  "form": [
@@ -391,6 +486,26 @@
     "be"
    ],
    "note": "be → was / were → been"
+  },
+  {
+   "q": "begin（開始）的過去式：___",
+   "ans": "began",
+   "wrong": [
+    "begun",
+    "beginned",
+    "begin"
+   ],
+   "note": "begin → began → begun"
+  },
+  {
+   "q": "begin（開始）的過去分詞：___",
+   "ans": "begun",
+   "wrong": [
+    "began",
+    "beginned",
+    "begin"
+   ],
+   "note": "begin → began → begun"
   },
   {
    "q": "bite（咬）的過去式：___",
@@ -713,12 +828,32 @@
    "note": "hide → hid → hidden"
   },
   {
+   "q": "know（知道；認識）的過去式：___",
+   "ans": "knew",
+   "wrong": [
+    "known",
+    "knowed",
+    "know"
+   ],
+   "note": "know → knew → known"
+  },
+  {
+   "q": "know（知道；認識）的過去分詞：___",
+   "ans": "known",
+   "wrong": [
+    "knew",
+    "knowed",
+    "know"
+   ],
+   "note": "know → knew → known"
+  },
+  {
    "q": "lie（躺）的過去式：___",
    "ans": "lay",
    "wrong": [
     "lain",
-    "lie",
-    "layed"
+    "laid",
+    "lied"
    ],
    "note": "lie → lay → lain"
   },
@@ -727,10 +862,30 @@
    "ans": "lain",
    "wrong": [
     "lay",
-    "lie",
-    "lained"
+    "laid",
+    "lied"
    ],
    "note": "lie → lay → lain"
+  },
+  {
+   "q": "lie（說謊）的過去式：___",
+   "ans": "lied",
+   "wrong": [
+    "lay",
+    "laid",
+    "lain"
+   ],
+   "note": "lie → lied → lied（說謊）"
+  },
+  {
+   "q": "lie（說謊）的過去分詞：___",
+   "ans": "lied",
+   "wrong": [
+    "lay",
+    "laid",
+    "lain"
+   ],
+   "note": "lie → lied → lied（說謊）"
   },
   {
    "q": "ride（騎）的過去式：___",
@@ -1831,6 +1986,326 @@
     "reads"
    ],
    "note": "read → read → read"
+  },
+  {
+   "q": "understand（了解）的過去式：___",
+   "ans": "understood",
+   "wrong": [
+    "understanded",
+    "understands",
+    "understanding"
+   ],
+   "note": "understand → understood → understood"
+  },
+  {
+   "q": "understand（了解）的過去分詞：___",
+   "ans": "understood",
+   "wrong": [
+    "understanded",
+    "understands",
+    "understanding"
+   ],
+   "note": "understand → understood → understood"
+  },
+  {
+   "q": "show（展示；顯示）的過去式：___",
+   "ans": "showed",
+   "wrong": [
+    "shown",
+    "shows",
+    "showing"
+   ],
+   "note": "show → showed → shown"
+  },
+  {
+   "q": "show（展示；顯示）的過去分詞：___",
+   "ans": "shown",
+   "wrong": [
+    "showed",
+    "shows",
+    "showing"
+   ],
+   "note": "show → showed → shown"
+  },
+  {
+   "q": "steal（偷）的過去式：___",
+   "ans": "stole",
+   "wrong": [
+    "stolen",
+    "stealed",
+    "steals"
+   ],
+   "note": "steal → stole → stolen"
+  },
+  {
+   "q": "steal（偷）的過去分詞：___",
+   "ans": "stolen",
+   "wrong": [
+    "stole",
+    "stealed",
+    "steals"
+   ],
+   "note": "steal → stole → stolen"
+  },
+  {
+   "q": "freeze（結冰；凍結）的過去式：___",
+   "ans": "froze",
+   "wrong": [
+    "frozen",
+    "freezed",
+    "freezeed"
+   ],
+   "note": "freeze → froze → frozen"
+  },
+  {
+   "q": "freeze（結冰；凍結）的過去分詞：___",
+   "ans": "frozen",
+   "wrong": [
+    "froze",
+    "freezed",
+    "freezeed"
+   ],
+   "note": "freeze → froze → frozen"
+  },
+  {
+   "q": "ring（響；打電話）的過去式：___",
+   "ans": "rang",
+   "wrong": [
+    "rung",
+    "ringed",
+    "rings"
+   ],
+   "note": "ring → rang → rung"
+  },
+  {
+   "q": "ring（響；打電話）的過去分詞：___",
+   "ans": "rung",
+   "wrong": [
+    "rang",
+    "ringed",
+    "rings"
+   ],
+   "note": "ring → rang → rung"
+  },
+  {
+   "q": "sink（下沉）的過去式：___",
+   "ans": "sank",
+   "wrong": [
+    "sunk",
+    "sinked",
+    "sinks"
+   ],
+   "note": "sink → sank → sunk"
+  },
+  {
+   "q": "sink（下沉）的過去分詞：___",
+   "ans": "sunk",
+   "wrong": [
+    "sank",
+    "sinked",
+    "sinks"
+   ],
+   "note": "sink → sank → sunk"
+  },
+  {
+   "q": "set（設定；放置）的過去式：___",
+   "ans": "set",
+   "wrong": [
+    "setted",
+    "seted",
+    "sets"
+   ],
+   "note": "set → set → set"
+  },
+  {
+   "q": "set（設定；放置）的過去分詞：___",
+   "ans": "set",
+   "wrong": [
+    "setted",
+    "seted",
+    "sets"
+   ],
+   "note": "set → set → set"
+  },
+  {
+   "q": "shut（關上）的過去式：___",
+   "ans": "shut",
+   "wrong": [
+    "shutted",
+    "shuted",
+    "shuts"
+   ],
+   "note": "shut → shut → shut"
+  },
+  {
+   "q": "shut（關上）的過去分詞：___",
+   "ans": "shut",
+   "wrong": [
+    "shutted",
+    "shuted",
+    "shuts"
+   ],
+   "note": "shut → shut → shut"
+  },
+  {
+   "q": "hang（懸掛）的過去式：___",
+   "ans": "hung",
+   "wrong": [
+    "hanged",
+    "hangs",
+    "hanging"
+   ],
+   "note": "hang → hung → hung"
+  },
+  {
+   "q": "hang（懸掛）的過去分詞：___",
+   "ans": "hung",
+   "wrong": [
+    "hanged",
+    "hangs",
+    "hanging"
+   ],
+   "note": "hang → hung → hung"
+  },
+  {
+   "q": "tear（撕破）的過去式：___",
+   "ans": "tore",
+   "wrong": [
+    "torn",
+    "teared",
+    "tears"
+   ],
+   "note": "tear → tore → torn"
+  },
+  {
+   "q": "tear（撕破）的過去分詞：___",
+   "ans": "torn",
+   "wrong": [
+    "tore",
+    "teared",
+    "tears"
+   ],
+   "note": "tear → tore → torn"
+  },
+  {
+   "q": "bend（使彎曲）的過去式：___",
+   "ans": "bent",
+   "wrong": [
+    "bended",
+    "bends",
+    "bending"
+   ],
+   "note": "bend → bent → bent"
+  },
+  {
+   "q": "bend（使彎曲）的過去分詞：___",
+   "ans": "bent",
+   "wrong": [
+    "bended",
+    "bends",
+    "bending"
+   ],
+   "note": "bend → bent → bent"
+  },
+  {
+   "q": "shine（照耀）的過去式：___",
+   "ans": "shone",
+   "wrong": [
+    "shined",
+    "shineed",
+    "shines"
+   ],
+   "note": "shine → shone → shone"
+  },
+  {
+   "q": "shine（照耀）的過去分詞：___",
+   "ans": "shone",
+   "wrong": [
+    "shined",
+    "shineed",
+    "shines"
+   ],
+   "note": "shine → shone → shone"
+  },
+  {
+   "q": "rise（上升）的過去式：___",
+   "ans": "rose",
+   "wrong": [
+    "risen",
+    "rised",
+    "riseed"
+   ],
+   "note": "rise → rose → risen"
+  },
+  {
+   "q": "rise（上升）的過去分詞：___",
+   "ans": "risen",
+   "wrong": [
+    "rose",
+    "rised",
+    "riseed"
+   ],
+   "note": "rise → rose → risen"
+  },
+  {
+   "q": "forgive（原諒）的過去式：___",
+   "ans": "forgave",
+   "wrong": [
+    "forgiven",
+    "forgived",
+    "forgiveed"
+   ],
+   "note": "forgive → forgave → forgiven"
+  },
+  {
+   "q": "forgive（原諒）的過去分詞：___",
+   "ans": "forgiven",
+   "wrong": [
+    "forgave",
+    "forgived",
+    "forgiveed"
+   ],
+   "note": "forgive → forgave → forgiven"
+  },
+  {
+   "q": "lay（放置；下（蛋））的過去式：___",
+   "ans": "laid",
+   "wrong": [
+    "lay",
+    "lain",
+    "layed"
+   ],
+   "note": "lay → laid → laid"
+  },
+  {
+   "q": "lay（放置；下（蛋））的過去分詞：___",
+   "ans": "laid",
+   "wrong": [
+    "lay",
+    "lain",
+    "layed"
+   ],
+   "note": "lay → laid → laid"
+  },
+  {
+   "q": "spread（散布；塗抹）的過去式：___",
+   "ans": "spread",
+   "wrong": [
+    "spreaded",
+    "spreads",
+    "spreading"
+   ],
+   "note": "spread → spread → spread"
+  },
+  {
+   "q": "spread（散布；塗抹）的過去分詞：___",
+   "ans": "spread",
+   "wrong": [
+    "spreaded",
+    "spreads",
+    "spreading"
+   ],
+   "note": "spread → spread → spread"
   }
  ],
  "kind": "irregular",
@@ -1848,6 +2323,21 @@
    ],
    "ppOk": [
     "been"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "begin",
+   "zh": "開始",
+   "past": "began",
+   "pp": "begun",
+   "pastOk": [
+    "began"
+   ],
+   "ppOk": [
+    "begun"
    ],
    "types": [
     "ABC"
@@ -2100,6 +2590,21 @@
    ]
   },
   {
+   "v": "know",
+   "zh": "知道；認識",
+   "past": "knew",
+   "pp": "known",
+   "pastOk": [
+    "knew"
+   ],
+   "ppOk": [
+    "known"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
    "v": "lie",
    "zh": "躺",
    "past": "lay",
@@ -2112,6 +2617,21 @@
    ],
    "types": [
     "ABC"
+   ]
+  },
+  {
+   "v": "lie",
+   "zh": "說謊",
+   "past": "lied",
+   "pp": "lied",
+   "pastOk": [
+    "lied"
+   ],
+   "ppOk": [
+    "lied"
+   ],
+   "types": [
+    "ABB"
    ]
   },
   {
@@ -2936,6 +3456,246 @@
    ],
    "ppOk": [
     "read"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "understand",
+   "zh": "了解",
+   "past": "understood",
+   "pp": "understood",
+   "pastOk": [
+    "understood"
+   ],
+   "ppOk": [
+    "understood"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "show",
+   "zh": "展示；顯示",
+   "past": "showed",
+   "pp": "shown",
+   "pastOk": [
+    "showed"
+   ],
+   "ppOk": [
+    "shown"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "steal",
+   "zh": "偷",
+   "past": "stole",
+   "pp": "stolen",
+   "pastOk": [
+    "stole"
+   ],
+   "ppOk": [
+    "stolen"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "freeze",
+   "zh": "結冰；凍結",
+   "past": "froze",
+   "pp": "frozen",
+   "pastOk": [
+    "froze"
+   ],
+   "ppOk": [
+    "frozen"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "ring",
+   "zh": "響；打電話",
+   "past": "rang",
+   "pp": "rung",
+   "pastOk": [
+    "rang"
+   ],
+   "ppOk": [
+    "rung"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "sink",
+   "zh": "下沉",
+   "past": "sank",
+   "pp": "sunk",
+   "pastOk": [
+    "sank"
+   ],
+   "ppOk": [
+    "sunk"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "set",
+   "zh": "設定；放置",
+   "past": "set",
+   "pp": "set",
+   "pastOk": [
+    "set"
+   ],
+   "ppOk": [
+    "set"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "shut",
+   "zh": "關上",
+   "past": "shut",
+   "pp": "shut",
+   "pastOk": [
+    "shut"
+   ],
+   "ppOk": [
+    "shut"
+   ],
+   "types": [
+    "AAA"
+   ]
+  },
+  {
+   "v": "hang",
+   "zh": "懸掛",
+   "past": "hung",
+   "pp": "hung",
+   "pastOk": [
+    "hung"
+   ],
+   "ppOk": [
+    "hung"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "tear",
+   "zh": "撕破",
+   "past": "tore",
+   "pp": "torn",
+   "pastOk": [
+    "tore"
+   ],
+   "ppOk": [
+    "torn"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "bend",
+   "zh": "使彎曲",
+   "past": "bent",
+   "pp": "bent",
+   "pastOk": [
+    "bent"
+   ],
+   "ppOk": [
+    "bent"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "shine",
+   "zh": "照耀",
+   "past": "shone",
+   "pp": "shone",
+   "pastOk": [
+    "shone"
+   ],
+   "ppOk": [
+    "shone"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "rise",
+   "zh": "上升",
+   "past": "rose",
+   "pp": "risen",
+   "pastOk": [
+    "rose"
+   ],
+   "ppOk": [
+    "risen"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "forgive",
+   "zh": "原諒",
+   "past": "forgave",
+   "pp": "forgiven",
+   "pastOk": [
+    "forgave"
+   ],
+   "ppOk": [
+    "forgiven"
+   ],
+   "types": [
+    "ABC"
+   ]
+  },
+  {
+   "v": "lay",
+   "zh": "放置；下（蛋）",
+   "past": "laid",
+   "pp": "laid",
+   "pastOk": [
+    "laid"
+   ],
+   "ppOk": [
+    "laid"
+   ],
+   "types": [
+    "ABB"
+   ]
+  },
+  {
+   "v": "spread",
+   "zh": "散布；塗抹",
+   "past": "spread",
+   "pp": "spread",
+   "pastOk": [
+    "spread"
+   ],
+   "ppOk": [
+    "spread"
    ],
    "types": [
     "AAA"

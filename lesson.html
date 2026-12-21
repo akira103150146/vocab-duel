@@ -52,15 +52,22 @@ th,td{border:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-alig
 .cmd{font-size:clamp(34px,9vw,64px);font-weight:700;margin:14px 0}
 .ans b{color:var(--red)}
 .cv{color:var(--red);font-weight:700}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:10px}
+.kcard{background:#fff;border:2px solid var(--rule);border-radius:8px;padding:12px;text-align:left}
+.kcard .re{font-family:var(--f-ui);font-weight:700;font-size:26px;color:var(--red)}
+.kcard .fq{font-size:22px;margin-top:2px}.kcard .zh{font-size:15px}
+.kcard.right{border-color:var(--green);background:var(--green-soft)}.kcard.pickd{border-color:var(--blue);background:var(--blue-soft)}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header><h1>過去式反射訓練・課堂模式</h1><span><a href="./">單字對決</a>　<a href="verbs.html">動詞三態小遊戲</a></span></header>
+  <header><h1>過去式反射訓練・課堂模式</h1><span><button class="chip" id="langbtn">中文</button>　<a href="./">單字對決</a>　<a href="verbs.html">動詞三態小遊戲</a></span></header>
+  <div class="row"><button class="chip" id="modebtn">⚙ 選擇今天的模式</button><span class="hint">依今天的課勾選要用的活動</span></div>
+  <div class="panel" id="modepanel" style="display:none"></div>
   <div class="row" id="tabs"></div>
   <div class="row" id="poolrow"><span class="hint">字庫：</span>
     <button class="chip" data-p="w1">本週 24 字</button><button class="chip" data-p="all">全部不規則動詞</button></div>
-  <div class="row" id="hintrow"><button class="chip" id="hintbtn"></button><span class="hint" id="hintnote"></span></div>
+  <div class="row" id="hintrow"><button class="chip" id="hintbtn"></button><span class="hint" id="hintnote"></span><button class="chip" id="starbtn">★ 0</button><button class="chip" id="starreset">歸零</button></div>
   <div id="stage"></div>
 </div>
 
@@ -73,14 +80,14 @@ const W1="put cut hit read buy bring catch sleep leave meet tell make have find 
 const PH={put:"on a coat",cut:"a cake",hit:"a ball",read:"a book",buy:"a drink",bring:"lunch",catch:"a bus",sleep:"early",leave:"home early",meet:"a friend",tell:"a joke",make:"dinner",have:"breakfast",find:"a coin",go:"to the park",eat:"noodles",see:"a movie",take:"a bus",give:"a gift",write:"a letter",drive:"a car",speak:"English",know:"the answer",come:"to school"};
 const TIMES={past:["yesterday","last night","two days ago","last weekend"],pres:["every day","usually","on Mondays","every weekend"],fut:["tomorrow","next week","next weekend","tonight"]};
 const TLAB={past:"過去",pres:"現在",fut:"未來"};
-const DOUBLE=new Set("put cut hit get sit run swim let win dig forget".split(" "));
 let ALL=[],pool="w1",tab="flow";
 let hint=(()=>{try{return localStorage.getItem("vd_hint")!=="0"}catch(e){return true}})();
 
 /* ---------- 動詞形式 ---------- */
-const s3=v=>/(s|x|z|ch|sh|o)$/.test(v)?v+"es":/[^aeiou]y$/.test(v)?v.slice(0,-1)+"ies":v+"s";
-const ing=v=>v.endsWith("ie")?v.slice(0,-2)+"ying":/[^e]e$/.test(v)?v.slice(0,-1)+"ing":DOUBLE.has(v)?v+v.slice(-1)+"ing":v+"ing";
-const poolList=()=>ALL.filter(x=>pool==="w1"?W1.includes(x.v):!["be","lie"].includes(x.v));
+const s3=v=>v==="have"?"has":v==="be"?"is":/(s|x|z|ch|sh|o)$/.test(v)?v+"es":/[^aeiou]y$/.test(v)?v.slice(0,-1)+"ies":v+"s";
+const DOUBLE=new Set("begin forget prefer admit permit occur refer regret quit commit control".split(" "));
+const ing=v=>v==="be"?"being":v.endsWith("ie")?v.slice(0,-2)+"ying":/[^e]e$/.test(v)?v.slice(0,-1)+"ing":(DOUBLE.has(v)||/^[^aeiou]*[aeiou][^aeiouwxy]$/.test(v))?v+v.slice(-1)+"ing":v+"ing";
+const poolList=()=>ALL.filter(x=>pool==="w1"?W1.includes(x.v):!["be","lie","lay"].includes(x.v));
 const tense=()=>{const r=Math.random();return r<.6?"past":r<.8?"pres":"fut"};
 function makeQ(){
   const v=pick(poolList()),t=tense(),time=pick(TIMES[t]),subj=pick(["I","You","We","They","He","She"]),third=subj==="He"||subj==="She";
@@ -99,32 +106,6 @@ function say(text){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtter
 const plain=h=>h.replace(/<[^>]+>/g,"");
 
 /* ---------- ① 流程 ---------- */
-const SEG=[
- ["B 動作遊戲（暖身）",5,"祈使句＋過去式","口令控制在 10 個內；問 What did I do?","cmd"],
- ["A 週末分享",8,"三種時間卡的 Wh／Yes-No 問答","抽時間卡，依卡問；會考方向的學生先聽、指答案卡","ask"],
- ["C 闖關桌遊",12,"動詞卡配時間卡","小隊合作計分，不做個人排名","duel"],
- ["題型小測",5,"5 題混合時態選擇題","當場對答案，錯題進錯題本","quiz"],
- ["E 角色扮演（每組）",15,"情境對話＋3 題對話題","via 只記錄不打斷；演 12 分、做題 3 分","role"]];
-let tm={left:0,run:null,idx:0};
-function fmt(s){return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
-function viewFlow(st){
-  const p=el("div","panel c");
-  const seg=el("div","seg");
-  SEG.forEach((s,i)=>{const b=el("button","chip"+(tm.idx===i?" on":""),s[0]+" "+s[1]+"′");b.onclick=()=>{tm.idx=i;resetTimer();viewFlow(st)};seg.append(b)});
-  const t=el("div","timer",fmt(tm.left||SEG[tm.idx][1]*60));t.id="tm";
-  const s=SEG[tm.idx];
-  const info=el("div","zh",s[2]+"　｜　"+s[3]);
-  const ctl=el("div","row");ctl.style.justifyContent="center";
-  const go=el("button","big",tm.run?"暫停":"開始"),rs=el("button","big","重設"),jump=el("button","big","開啟這個活動 ▶");
-  go.onclick=()=>{if(tm.run){clearInterval(tm.run);tm.run=null}else{if(!tm.left)tm.left=SEG[tm.idx][1]*60;tm.run=setInterval(()=>{tm.left--;const e=$("tm");if(e)e.textContent=fmt(Math.max(0,tm.left));if(tm.left<=0){clearInterval(tm.run);tm.run=null;try{navigator.vibrate&&navigator.vibrate(300)}catch(e){}}},1000)}viewFlow(st)};
-  rs.onclick=()=>{resetTimer();viewFlow(st)};jump.onclick=()=>setTab(s[4]);
-  ctl.append(go,rs,jump);p.append(seg,t,info,ctl);
-  const tb=el("table");tb.innerHTML="<tr><th>時間</th><th>活動</th><th>混合內容</th></tr>"+[
-   ["全班 0–5","B 動作遊戲（暖身）","祈使句＋過去式"],["全班 5–13","A 週末分享","三種時間卡的 Wh／Yes-No 問答"],["全班 13–25","C 闖關桌遊","動詞卡配時間卡"],["全班 25–30","題型小測","5 題選擇題"],["分組 30–60","E 角色扮演（2＋2，每組 15 分）","情境對話＋3 題對話題"]].map(r=>"<tr><td>"+r.join("</td><td>")+"</td></tr>").join("");
-  const note=el("p","hint","時間卡：過去（yesterday…）約 6 成、現在（every day…）和未來（tomorrow…）各約 2 成；祈使句另在動作遊戲，Wh 與 Yes/No 問句貫穿所有時態。比例是起點，以小測正確率調整。");
-  st.innerHTML="";st.append(p,el("div","panel"),note);st.children[1].append(tb);
-}
-function resetTimer(){clearInterval(tm.run);tm.run=null;tm.left=0}
 
 /* ---------- ② 時間卡對戰（C） ---------- */
 let duel={mode:"solo"};
@@ -182,8 +163,25 @@ function viewAsk(st){
   const p=el("div","panel c"),tc=el("div","tc"),q=el("div","q"),a=el("div","zh"),ctl=el("div","row");
   ctl.style.justifyContent="center";
   const nx=el("button","big","抽一張 ▶"),sp=el("button","speak","🔊");
-  function go(){const x=askQ();tc.className="tc "+x.t;tc.textContent=x.time+"　（"+TLAB[x.t]+"）";q.textContent=x.q;q.style.fontSize="clamp(26px,6vw,44px)";a.textContent=x.ans?"回答：" + x.ans+"　再反問：同樣的問題問旁邊的人":"用完整句子回答，再反問旁邊的人";sp.onclick=()=>say(x.q)}
+  function go(){const x=askQ();tc.className="tc "+x.t;tc.textContent=x.time+(hint?"　（"+TLAB[x.t]+"）":"");q.textContent=x.q;q.style.fontSize="clamp(26px,6vw,44px)";a.textContent=x.ans?"回答：" + x.ans+"　再反問：同樣的問題問旁邊的人":"用完整句子回答，再反問旁邊的人";sp.onclick=()=>say(x.q)}
   nx.onclick=go;ctl.append(nx);p.append(tc,q,sp,a,ctl);st.innerHTML="";st.append(p,el("p","hint","時間卡決定時態：via 唸問題（🔊 可重播），學生用完整句回答，再用同一種問法反問。會考方向的學生可以只聽問題、指答案卡。"));go();
+}
+
+/* ---------- ③b 接話（Keep it going） ---------- */
+const KEEP=[["Really?","What did you do there?","真的嗎？","你在那裡做了什麼？"],["Cool!","Who did you go with?","酷！","你和誰一起去的？"],["Wow!","How long did you stay?","哇！","你待了多久？"],["Oh no!","What happened?","糟糕！","發生什麼事？"],["Nice!","Was it fun? Why?","不錯！","好玩嗎？為什麼？"]];
+const STORY=[["I went to Taichung on Saturday.",[0]],["I went to the beach on Sunday.",[0,1]],["I visited my grandma last weekend.",[0,1,2]],["I stayed at a hotel for three days.",[2,0]],["I lost my wallet at the night market.",[3]],["I fell off my bike.",[3]],["I watched a new movie with my cousin.",[4,1]],["I ate a big bowl of beef noodles.",[4]],["I got up late and missed the bus.",[3]],["I took a train to Tainan with my friends.",[1,2]]];
+function viewKeep(st){
+  let order=shuffle(STORY),i=0,cur=null,shown=false;
+  const p=el("div","panel c"),tag=el("div","tc pres","Keep it going!"),story=el("div","sent"),ctl=el("div","row"),grid=el("div","kgrid");
+  ctl.style.justifyContent="center";
+  const sp=el("button","speak","🔊"),nx=el("button","big","換一句 ▶"),rv=el("button","big","看建議");
+  const cards=KEEP.map((k,n)=>{const c=el("button","kcard");c.append(el("div","re",k[0]),el("div","fq",k[1]));if(hint)c.append(el("div","zh",k[2]+" "+k[3]));
+    c.onclick=()=>{cards.forEach(x=>x.classList.remove("pickd"));c.classList.add("pickd");say(k[0]+" "+k[1])};grid.append(c);return c});
+  function go(){if(i>=order.length){order=shuffle(STORY);i=0}cur=order[i++];story.textContent=cur[0];shown=false;cards.forEach(c=>c.classList.remove("right","pickd"));sp.onclick=()=>say(cur[0])}
+  nx.onclick=go;rv.onclick=()=>{cards.forEach((c,n)=>c.classList.toggle("right",cur[1].includes(n)))};
+  ctl.append(nx,rv);p.append(tag,story,sp,ctl);
+  st.innerHTML="";st.append(p,grid,el("p","hint","約 2 分鐘。先反應（Really? Cool! Wow!）再問。via 說一句短短的真實故事，學生為每一句選一個反應加一個追問；合理的答案不只一個，「看建議」只顯示其中最貼切的。"));
+  go();
 }
 
 /* ---------- ④ 口令（B） ---------- */
@@ -259,32 +257,491 @@ function viewRole(st){
         const [stem,opts,ci]=s.q[k++];const correct=opts[ci];const sent=el("div","q");sent.innerHTML=stem.replace("___",'<span class="blank"></span>');
         const ow=el("div","opts"),msg=el("div","msg"),nx=el("button","big","下一題 ▶");nx.style.display="none";let done=false;
         shuffle(opts).forEach(o=>{const b=el("button","opt",o);b.onclick=()=>{if(done)return;done=true;const ok=o===correct;[...ow.children].forEach(x=>{if(x.textContent===correct)x.classList.add("right")});if(!ok)b.classList.add("wrong");msg.className="msg "+(ok?"good":"bad");msg.textContent=ok?"對了！":"正確是："+correct;nx.style.display="";nx.onclick=ask};ow.append(b)});
-        box.append(el("div","status","<span></span>"),sent,ow,msg,nx)}
+        box.append(statEl("<span></span>"),sent,ow,msg,nx)}
     };
     body.append(p,btn,qa);
   }
   render();
 }
 
-/* ---------- 切換 ---------- */
-const TABS=[["flow","① 流程計時",viewFlow],["cmd","② 口令（B）",viewCmd],["ask","③ 週末抽問（A）",viewAsk],["duel","④ 時間卡對戰（C）",viewDuel],["quiz","⑤ 題型小測",viewQuiz],["role","⑥ 角色扮演（E）",viewRole]];
-function setTab(k){tab=k;history.replaceState(null,"","?t="+k+"&p="+pool);
+/* ---------- 新增模式（來自 Monday Talk 簡報） ---------- */
+let TICK=null;const clearTick=()=>{clearInterval(TICK);TICK=null};
+let stars=0;
+const statEl=h=>{const d=el("div","status");d.innerHTML=h;return d};
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function sentenceFor(v,t,time,subj){
+  const rest=PH[v.v]?" "+PH[v.v]:"",form=t==="past"?v.past:t==="pres"?(subj==="He"||subj==="She"?s3(v.v):v.v):"will "+v.v;
+  return time==="usually"?`${subj} usually ${form}${rest}.`:`${subj} ${form}${rest} ${time}.`;
+}
+
+/* 先說再翻＋30 秒速度回合（簡報 p11、p27） */
+function viewFlash(st){
+  clearTick();
+  let list=shuffle(poolList()),i=0,rev=false,ok=0,tot=0,speed=false,left=30,over=false;const missed=[];
+  const modes=el("div","row");
+  [[false,"自由練習"],[true,"30 秒速度回合"]].forEach(([k,n])=>{const b=el("button","chip"+(speed===k?" on":""),n);b.onclick=()=>{speed=k;clearTick();left=30;ok=tot=0;i=0;over=false;missed.length=0;list=shuffle(poolList());rev=false;modes.querySelectorAll(".chip").forEach((c,j)=>c.classList.toggle("on",(j===1)===speed));draw()};modes.append(b)});
+  const box=el("div","panel c");st.innerHTML="";st.append(modes,box,el("p","hint","學生先說過去式，再點「翻面」核對；老師按 ✓ 說對／✗ 沒說對。速度回合：按下第一個 ✓／✗ 開始倒數 30 秒，看答對幾個。"));
+  function draw(){
+    box.innerHTML="";
+    if(over){box.append(el("div","sent","30 秒答對 "+ok+" 個"),el("div","zh",missed.length?"沒說出來的：":"全部說對！"));
+      if(missed.length){const m=el("div","q");m.textContent=missed.map(v=>v.v+" – "+v.past+(v.pp!==v.past?" – "+v.pp:"")).join("、");box.append(m)}
+      const again=el("button","big","再來一輪");again.onclick=()=>{speed=true;left=30;ok=tot=0;i=0;over=false;missed.length=0;list=shuffle(poolList());rev=false;draw()};box.append(again);return}
+    if(i>=list.length){list=shuffle(poolList());i=0}
+    const v=list[i];
+    const stat=el("div","status");stat.innerHTML=`<span>${speed?"剩 "+left+" 秒":"第 "+(tot+1)+" 個"}</span><span>說對 ${ok} / ${tot}</span>`;
+    const tc=el("div","tc pres","Say the past!");
+    const w=el("div","cmd",v.v+" →");const z=el("div","zh",hint?v.zh:"");
+    const ans=el("div","sent");ans.style.minHeight="56px";
+    if(rev)ans.innerHTML='<span class="cv">'+v.past+'</span>'+(v.pp!==v.past?'<span class="zh"> (pp: '+v.pp+')</span>':"");
+    const ctl=el("div","row");ctl.style.justifyContent="center";
+    const flip=el("button","big","翻面"),good=el("button","big","✓ 說對"),bad=el("button","big","✗ 沒說對");
+    flip.onclick=()=>{rev=true;draw()};
+    function mark(isOk){
+      if(speed&&!TICK){TICK=setInterval(()=>{left--;if(left<=0){clearTick();over=true}draw()},1000)}
+      tot++;if(isOk)ok++;else missed.push(v);i++;rev=false;draw()}
+    good.onclick=()=>mark(true);bad.onclick=()=>mark(false);
+    ctl.append(flip,good,bad);box.append(stat,tc,w,z,ans,ctl);
+  }
+  draw();
+}
+
+/* 時間機器三連句（簡報 p9–10） */
+const TRIPLE=[["Last night","Every night","Tonight"],["Last Friday","Every Friday","Next Friday"],["Yesterday","Every day","Tomorrow"]];
+function viewTriple(st){
+  clearTick();
+  let v,rows,step;const box=el("div","panel c");st.innerHTML="";st.append(box,el("p","hint","Same story, three times：同一個動詞，過去、現在、未來各說一句。學生先說，再按「下一步」核對；最後問：What stays the same? What changes?"));
+  function pickVerb(){v=pick(ALL.filter(x=>W1.includes(x.v)));const T=pick(TRIPLE);
+    rows=[["past",T[0]+", I "+v.past+" "+PH[v.v]+".","過去"],["pres",T[1]+", I "+v.v+" "+PH[v.v]+".","現在"],["fut",T[2]+", I will "+v.v+" "+PH[v.v]+".","未來"]];step=0}
+  function draw(){
+    box.innerHTML="";const tc=el("div","tc pres","Same story, three times!"),big=el("div","cmd",v.v+" "+PH[v.v]);big.style.fontSize="clamp(28px,7vw,48px)";box.append(tc,big,el("div","zh",hint?v.zh:""));
+    rows.slice(0,Math.max(0,step)).forEach(r=>{const d=el("div","sent");d.style.textAlign="left";const t=el("span","tc "+r[0],hint?r[2]:r[0]==="past"?"Past":r[0]==="pres"?"Now":"Future");t.style.marginRight="10px";d.append(t);const s=el("span");s.innerHTML=r[1].replace(new RegExp("\\b("+v.past+"|will "+v.v+"|"+v.v+")\\b"),'<span class="cv">$1</span>');d.append(s);box.append(d)});
+    const q=el("div","q");if(step===3)q.textContent="What stays the same? What changes?";if(step>=4)q.innerHTML="<b>Only the verb changes!</b> The time word tells you which one.";box.append(q);
+    const ctl=el("div","row");ctl.style.justifyContent="center";
+    const nx=el("button","big",step===0?"說三句後，核對 ▶":step<4?"下一步 ▶":"換動詞 ▶");nx.onclick=()=>{if(step>=4)pickVerb();else step++;draw()};
+    const sp=el("button","speak","🔊");sp.onclick=()=>say(rows.slice(0,Math.max(1,Math.min(step,3))).map(r=>r[1]).join(" "));
+    ctl.append(nx,sp);box.append(ctl);
+  }
+  pickVerb();draw();
+}
+
+/* 說說看卡（簡報 p14–19） */
+const QCARDS=[["Who + meet","yesterday","Who did you meet yesterday?"],["eat out","How often?","How often do you eat out?"],["go on holiday","Where? · next summer","Where will you go on holiday next summer?"]];
+function viewSay(st){
+  clearTick();let card,rev=false;const box=el("div","panel c");st.innerHTML="";st.append(box,el("p","hint","學生看到動詞和時間詞，先說完整句再翻答案；之後問老師一個追問（What color? Where?）。問句卡：學生問老師，老師用「回答＋細節＋反問」回答。"));
+  function make(){if(Math.random()<.2){const q=pick(QCARDS);card={q:true,a:q[0],b:q[1],ans:q[2]};return}
+    const v=pick(ALL.filter(x=>W1.includes(x.v))),t=tense(),time=pick(TIMES[t]);card={q:false,v,t,a:v.v+" "+PH[v.v],b:time,ans:sentenceFor(v,t,time,"I")}}
+  function draw(){
+    box.innerHTML="";const tag=el("div","tc "+(card.q?"fut":card.t),card.q?"Ask a question!":"Say it in the right time!");
+    const a=el("div","cmd",card.a);a.style.fontSize="clamp(30px,7vw,52px)";const b=el("div","sent",card.b);b.style.color="var(--red)";
+    const z=el("div","zh",hint&&!card.q?card.v.zh:"");const ans=el("div","sent");if(rev)ans.innerHTML='<span class="cv">'+card.ans+'</span>';
+    const ctl=el("div","row");ctl.style.justifyContent="center";const flip=el("button","big",rev?"下一張 ▶":"翻面");
+    flip.onclick=()=>{if(rev){make();rev=false}else rev=true;draw()};const sp=el("button","speak","🔊");sp.onclick=()=>say(card.ans);
+    ctl.append(flip);if(rev)ctl.append(sp);box.append(tag,a,b,z,ans,ctl);
+  }
+  make();draw();
+}
+
+/* 關鍵字造問句（簡報 p25 Interview Via） */
+const KW=[["Where + go","last Saturday","Where did you go last Saturday?"],["Who + meet","last weekend","Who did you meet last weekend?"],["How long + stay","there","How long did you stay there?"],["Did + eat","anything special","Did you eat anything special?"],["What + do","next weekend","What will you do next weekend?"],["How often + play games","","How often do you play games?"]];
+function viewKw(st){
+  clearTick();let order=shuffle(KW),i=0,rev=false;const box=el("div","panel c");st.innerHTML="";st.append(box,el("p","hint","學生用關鍵字造出完整問句，問老師、記下回答，再追問一題；然後角色互換。第 5 題是未來（will），第 6 題是現在（do）。"));
+  function draw(){
+    box.innerHTML="";if(i>=order.length){order=shuffle(KW);i=0}const k=order[i];
+    const tag=el("div","tc pres","Interview! Ask a question");const a=el("div","cmd",k[0]);a.style.fontSize="clamp(28px,7vw,48px)";const b=el("div","sent",k[1]);b.style.color="var(--red)";
+    const ans=el("div","sent");if(rev)ans.innerHTML='<span class="cv">'+k[2]+'</span>';
+    const ctl=el("div","row");ctl.style.justifyContent="center";const flip=el("button","big",rev?"下一題 ▶":"翻面");
+    flip.onclick=()=>{if(rev){i++;rev=false}else rev=true;draw()};const sp=el("button","speak","🔊");sp.onclick=()=>say(k[2]);ctl.append(flip);if(rev)ctl.append(sp);
+    box.append(statEl("<span>第 "+(i+1)+" / "+order.length+" 題</span>"),tag,a,b,ans,ctl);
+  }
+  draw();
+}
+
+/* 改錯 Fix it（簡報 p23–24） */
+const FIX=[["Yesterday I go to the mall.","Yesterday I went to the mall.","yesterday ＝ 過去，go 要改成 went。"],["Did you went to school today?","Did you go to school today?","did 後面的動詞用原形 go。"],["What you did last night?","What did you do last night?","助動詞 did 要放在疑問詞後面、主詞前面。"],["She will goes to Taipei tomorrow.","She will go to Taipei tomorrow.","will 後面的動詞用原形 go。"],["Where you go every Sunday?","Where do you go every Sunday?","疑問詞後面要有助動詞 do。"],["I didn’t saw him last week.","I didn’t see him last week.","didn’t 後面的動詞用原形 see（最常犯的錯）。"],["We buyed a gift yesterday.","We bought a gift yesterday.","buy 是不規則動詞，過去式是 bought。"],["Do you saw the movie last night?","Did you see the movie last night?","last night ＝ 過去，用 Did，動詞用原形 see。"]];
+function viewFix(st){
+  clearTick();let order=shuffle(FIX),i=0,rev=false;const box=el("div","panel c");st.innerHTML="";st.append(box,el("p","hint","學生先找出錯誤並改正、說出理由，再翻面核對。理由用前面學過的規則：時間詞決定動詞形式、did 後面用原形、助動詞放在疑問詞後面。"));
+  function draw(){
+    box.innerHTML="";if(i>=order.length){order=shuffle(FIX);i=0}const f=order[i];
+    const tag=el("div","tc past","Fix it! Find the mistake.");const w=el("div","sent",f[0]);w.style.color="var(--red)";
+    const ans=el("div","sent");if(rev)ans.innerHTML='<span style="color:var(--green)">'+f[1]+'</span>';const why=el("div","zh",rev?"為什麼：":"");if(rev)why.textContent="為什麼："+f[2];
+    const ctl=el("div","row");ctl.style.justifyContent="center";const flip=el("button","big",rev?"下一句 ▶":"翻面");
+    flip.onclick=()=>{if(rev){i++;rev=false}else rev=true;draw()};const sp=el("button","speak","🔊");sp.onclick=()=>say(f[1]);ctl.append(flip);if(rev)ctl.append(sp);
+    box.append(statEl("<span>第 "+(i+1)+" / "+order.length+" 句</span>"),tag,w,ans,why,ctl);
+  }
+  draw();
+}
+
+/* 三段式回答 Answer + Detail + Question back（簡報 p5） */
+const ABQ=[["Did you have a good weekend?","Yes, I did!","I went hiking with my cousin.","How about you?"],["What did you do last weekend?","I watched a movie.","It was about a funny dog.","What did you do?"],["Do you like bubble tea?","Yes, I do.","I drink it every Friday.","Do you like it?"],["Did you see a movie last week?","No, I didn’t.","I stayed home and played games.","Did you see one?"],["What will you do tomorrow?","I will visit my grandma.","We will make dumplings together.","What will you do?"],["Will you play games tonight?","Yes, I will.","I will play with my cousin.","Will you play too?"],["Where did you go yesterday?","I went to the park.","I rode my bike there.","Where did you go?"],["How was your weekend?","It was great!","I ate a lot of beef noodles.","How was yours?"]];
+function viewAbq(st){
+  clearTick();let order=shuffle(ABQ),i=0,got=[false,false,false],rev=false;const box=el("div","panel c");st.innerHTML="";st.append(box,el("p","hint","只說一個字不算好對話。學生用三段回答：Answer（回答）＋ Detail（細節）＋ Question back（反問）。三段都說到，老師按「給星星」。"));
+  function draw(){
+    box.innerHTML="";if(i>=order.length){order=shuffle(ABQ);i=0}const q=order[i];
+    const tag=el("div","tc pres","Answer + Detail + Question back");const qq=el("div","sent",q[0]);const sp=el("button","speak","🔊");sp.onclick=()=>say(q[0]);
+    const parts=el("div","opts");parts.style.gridTemplateColumns="repeat(3,1fr)";
+    [["Answer","回答"],["Detail","細節"],["Question back","反問"]].forEach((p,n)=>{const b=el("button","opt"+(got[n]?" right":""));b.innerHTML=p[0]+"<small>"+(hint?p[1]+"　":"")+(got[n]?"✓":"點一下標記")+"</small>";if(rev){const m=el("div","zh",q[n+1]);m.style.marginTop="6px";b.append(m)}b.onclick=()=>{got[n]=!got[n];draw()};parts.append(b)});
+    const ctl=el("div","row");ctl.style.justifyContent="center";
+    const star=el("button","big","給星星 ★"),mod=el("button","big",rev?"收起範例":"看範例"),nx=el("button","big","下一題 ▶");
+    star.onclick=()=>{stars++;showStars();star.textContent="★ 已給";star.disabled=true};mod.onclick=()=>{rev=!rev;draw()};nx.onclick=()=>{i++;got=[false,false,false];rev=false;draw()};
+    if(!got.every(Boolean))star.disabled=true;
+    ctl.append(star,mod,nx);box.append(tag,qq,sp,parts,ctl);
+  }
+  draw();
+}
+
+/* -ed 三種發音（簡報 p13） */
+const ED={d:"played cleaned called opened lived listened stayed loved answered".split(" "),t:"watched helped walked cooked jumped washed asked stopped danced missed".split(" "),id:"wanted needed visited started decided waited painted ended".split(" ")};
+function viewEd(st){
+  clearTick();const words=shuffle(Object.entries(ED).flatMap(([k,a])=>a.map(w=>[w,k]))).slice(0,10);let i=0,right=0,busy=false;const box=el("div","panel c");
+  st.innerHTML="";st.append(box,el("p","hint","聽老師或 🔊 唸，把 -ed 的發音分到 /d/、/t/、/id/。規則：t、d 結尾再加一個音節 /id/；p k s sh ch f 結尾是 /t/；其他是 /d/。最常見的錯誤是把 played 唸成兩個音節。"));
+  function draw(){
+    busy=false;box.innerHTML="";if(i>=words.length){const again=el("button","big","再玩一次");again.onclick=()=>viewEd(st);box.append(el("div","sent","答對 "+right+" / "+words.length),again);return}
+    const [w]=words[i];const stat=el("div","status");stat.innerHTML=`<span>第 ${i+1} / ${words.length} 個</span><span>答對 ${right}</span>`;
+    const big=el("div","cmd",w);const sp=el("button","speak","🔊");sp.onclick=()=>say(w);const opts=el("div","opts");opts.style.gridTemplateColumns="repeat(3,1fr)";const msg=el("div","msg");const nx=el("button","big","下一個 ▶");nx.style.display="none";
+    [["d","/d/","played"],["t","/t/","watched"],["id","/id/","wanted"]].forEach(([k,lab,eg])=>{const b=el("button","opt",lab);b.innerHTML=lab+"<small>"+eg+"</small>";b.dataset.k=k;b.onclick=()=>{if(busy)return;busy=true;const ok=k===words[i][1];if(ok)right++;[...opts.children].forEach(x=>{if(x.dataset.k===words[i][1])x.classList.add("right")});if(!ok)b.classList.add("wrong");msg.className="msg "+(ok?"good":"bad");msg.textContent=ok?"對了！":"正確是 "+(words[i][1]==="id"?"/id/（多一個音節）":"/"+words[i][1]+"/");say(w);nx.style.display="";nx.onclick=()=>{i++;draw()}};opts.append(b)});
+    box.append(stat,big,sp,opts,msg,nx);
+  }
+  draw();
+}
+
+/* ---------- 補強覆蓋率：完成式與被動、動詞後面接什麼、-s／-ing／-ed 拼字 ---------- */
+const REGF=v=>/e$/.test(v)?v+"d":/[^aeiou]y$/.test(v)?v.slice(0,-1)+"ied":(DOUBLE.has(v)||/^[^aeiou]*[aeiou][^aeiouwxy]$/.test(v))?v+v.slice(-1)+"ed":v+"ed";
+function verbForms(v){const x=ALL.find(a=>a.v===v);return x?{base:v,past:x.past,pp:x.pp}:{base:v,past:REGF(v),pp:REGF(v)}}
+const TAG_PERF="現在完成式：have / has ＋ 過去分詞",TAG_PASS="被動語態：be ＋ 過去分詞";
+const PPI=[
+ ["I have ___ (do) my homework already.","do",TAG_PERF],["He has ___ (write) ten letters to her.","write",TAG_PERF],["We have ___ (see) that movie twice.","see",TAG_PERF],
+ ["They have ___ (have) breakfast already.","have",TAG_PERF],["Have you ever ___ (eat) sushi?","eat",TAG_PERF],["My brother has ___ (ride) his bike to school today.","ride",TAG_PERF],
+ ["I have never ___ (be) to Japan.","be",TAG_PERF],["She has just ___ (clean) her room.","clean",TAG_PERF],["He has ___ (lose) his keys!","lose",TAG_PERF],
+ ["We have ___ (live) here since 2020.","live",TAG_PERF],["Have you ___ (meet) my teacher yet?","meet",TAG_PERF],
+ ["The cake was ___ (make) by my mom.","make",TAG_PASS],["English is ___ (speak) in many countries.","speak",TAG_PASS],["The window was ___ (break) yesterday.","break",TAG_PASS],
+ ["This song was ___ (sing) by a famous singer.","sing",TAG_PASS],["The thief was ___ (catch) by the police.","catch",TAG_PASS],["Rice is ___ (grow) in Asia.","grow",TAG_PASS],
+ ["My phone was ___ (steal) on the bus.","steal",TAG_PASS],["The door is ___ (lock) at nine every night.","lock",TAG_PASS],["The letter was ___ (send) to me last week.","send",TAG_PASS],
+ ["These photos were ___ (take) by my uncle.","take",TAG_PASS],["Dinner is ___ (serve) at six every day.","serve",TAG_PASS]];
+function ppItems(){return PPI.map(([stem,v,tag])=>{const f=verbForms(v);let ans=f.pp,wr;
+  if(v==="be"){ans="been";wr=["be","was","being"]}else{wr=[...new Set([f.base,f.past,ing(v),s3(v)])].filter(x=>x!==ans).slice(0,3)}
+  return {stem,correct:ans,wrong:wr,tag}})}
+const T_BE="be 動詞",T_MOD="助動詞 ＋ 原形",T_ING="動詞 ＋ V-ing",T_TO="動詞 ＋ to V",T_LET="let / make ＋ 原形",T_PREP="介系詞 ＋ V-ing",T_PROG="進行式：be ＋ V-ing",T_AUX="do / does / did ＋ 原形";
+const PATI=[
+ ["She enjoys ___ to music.","listening",["to listen","listen","listened"],T_ING],["I want ___ a new phone.","to buy",["buying","buy","bought"],T_TO],
+ ["Mom let me ___ TV tonight.","watch",["to watch","watching","watched"],T_LET],["He can ___ the piano very well.","play",["plays","to play","playing"],T_MOD],
+ ["We decided ___ early.","to leave",["leaving","leave","left"],T_TO],["Please stop ___ in class.","talking",["to talk","talk","talked"],T_ING],
+ ["My dad makes me ___ my room.","clean",["to clean","cleaning","cleaned"],T_LET],["She is good at ___.","swimming",["to swim","swim","swam"],T_PREP],
+ ["I’m looking forward to ___ you.","seeing",["see","to see","saw"],T_PREP],["He hopes ___ a doctor.","to be",["being","be","is"],T_TO],
+ ["You should ___ your homework first.","finish",["to finish","finishing","finished"],T_MOD],["She is ___ a book now.","reading",["read","reads","to read"],T_PROG],
+ ["Would you like ___ some tea?","to have",["having","have","had"],T_TO],["They ___ at home last night.","were",["was","are","is"],T_BE],
+ ["I ___ a junior high school student.","am",["is","are","be"],T_BE],["He ___ playing games now.","is",["am","are","be"],T_PROG],
+ ["We will ___ you tomorrow.","call",["calls","calling","called"],T_MOD],["It ___ very cold yesterday.","was",["were","is","are"],T_BE],
+ ["She finished ___ her homework.","doing",["to do","do","did"],T_ING],["He must ___ up early tomorrow.","get",["gets","to get","getting"],T_MOD],
+ ["Does she ___ music?","like",["likes","liking","liked"],T_AUX],["She doesn’t ___ fish.","eat",["eats","eating","ate"],T_AUX]];
+const patItems=()=>PATI.map(([stem,correct,wrong,tag])=>({stem,correct,wrong,tag}));
+function viewMC(st,items,n,hintText,pre){
+  clearTick();const qs=shuffle(items).slice(0,n);let k=0,right=0,busy=false;const box=el("div","panel c");st.innerHTML="";if(pre)st.append(pre);st.append(box,el("p","hint",hintText));
+  function draw(){
+    busy=false;box.innerHTML="";
+    if(k>=qs.length){const again=el("button","big","再來一組");again.onclick=()=>viewMC(st,items,n,hintText,pre);box.append(el("div","sent","答對 "+right+" / "+qs.length),again);return}
+    const q=qs[k++];const stat=statEl(`<span>第 ${k} / ${qs.length} 題</span><span>答對 ${right}</span>`);
+    const sent=el("div","sent");sent.innerHTML=q.stem.replace("___",'<span class="blank"></span>');
+    const opts=el("div","opts"),msg=el("div","msg"),rule=el("div","zh"),nx=el("button","big",k<qs.length?"下一題 ▶":"看結果");nx.style.display="none";
+    shuffle([q.correct,...q.wrong]).forEach(o=>{const b=el("button","opt",o);b.onclick=()=>{
+      if(busy)return;busy=true;const ok=o===q.correct;[...opts.children].forEach(x=>{if(x.textContent===q.correct)x.classList.add("right")});
+      sent.innerHTML=q.stem.replace("___",'<span class="cv">'+q.correct+'</span>');
+      if(ok){right++;msg.className="msg good";msg.textContent="對了！"}else{b.classList.add("wrong");msg.className="msg bad";msg.textContent="正確是："+q.correct}
+      rule.textContent="規則："+q.tag;nx.style.display="";nx.onclick=draw};opts.append(b)});
+    box.append(stat,sent,opts,msg,rule,nx);
+  }
+  draw();
+}
+const viewPP=st=>viewMC(st,ppItems(),10,"現在完成式與被動語態都要用過去分詞。學生選出正確形式，答完顯示規則（have / has ＋ 過去分詞，或 be ＋ 過去分詞）。");
+const viewPat=st=>viewMC(st,patItems(),10,"be 動詞、助動詞、do / does / did 後面接原形，以及 V-ing、to V 的搭配。學生選出正確形式，答完顯示規則。");
+
+/* 拼字：-s／-es／-ies、-ing、-ed（自己打出來） */
+const RS1="子音＋y：去 y 加 -ies",RS2="字尾是 s、x、z、ch、sh、o：加 -es",RS3="母音＋y：直接加 -s",RS4="一般動詞：直接加 -s";
+const RI1="e 結尾：去 e 加 -ing",RI2="ie 結尾：ie 變 y 再加 -ing",RI3="短母音＋子音（重音在最後）：重複字尾再加 -ing",RI4="ee 結尾：不去 e，直接加 -ing",RI5="重音不在最後一個音節：不重複字尾",RI6="一般動詞：直接加 -ing",RI7="y 結尾：y 不變，直接加 -ing";
+const RD1="e 結尾：只加 -d",RD2="子音＋y：去 y 加 -ied",RD3="短母音＋子音：重複字尾再加 -ed",RD4="母音＋y：直接加 -ed",RD5="一般動詞：直接加 -ed";
+const SPL=[
+ ["s","study","studies",RS1],["s","try","tries",RS1],["s","fly","flies",RS1],["s","carry","carries",RS1],["s","watch","watches",RS2],["s","wash","washes",RS2],["s","teach","teaches",RS2],["s","pass","passes",RS2],["s","fix","fixes",RS2],["s","go","goes",RS2],["s","do","does",RS2],["s","finish","finishes",RS2],
+ ["s","play","plays",RS3],["s","enjoy","enjoys",RS3],["s","buy","buys",RS3],["s","eat","eats",RS4],["s","come","comes",RS4],["s","have","has","不規則：have → has"],
+ ["ing","make","making",RI1],["ing","take","taking",RI1],["ing","write","writing",RI1],["ing","drive","driving",RI1],["ing","have","having",RI1],["ing","die","dying",RI2],["ing","lie","lying",RI2],
+ ["ing","run","running",RI3],["ing","swim","swimming",RI3],["ing","sit","sitting",RI3],["ing","stop","stopping",RI3],["ing","plan","planning",RI3],["ing","begin","beginning",RI3],["ing","see","seeing",RI4],
+ ["ing","visit","visiting",RI5],["ing","open","opening",RI5],["ing","listen","listening",RI5],["ing","play","playing",RI7],["ing","study","studying",RI7],["ing","eat","eating",RI6],
+ ["ed","like","liked",RD1],["ed","live","lived",RD1],["ed","dance","danced",RD1],["ed","agree","agreed",RD1],["ed","study","studied",RD2],["ed","try","tried",RD2],["ed","cry","cried",RD2],["ed","carry","carried",RD2],
+ ["ed","stop","stopped",RD3],["ed","plan","planned",RD3],["ed","drop","dropped",RD3],["ed","play","played",RD4],["ed","enjoy","enjoyed",RD4],["ed","stay","stayed",RD4],["ed","visit","visited",RD5],["ed","open","opened",RD5],["ed","listen","listened",RD5],["ed","want","wanted",RD5],["ed","look","looked",RD5]];
+const SPK={s:"第三人稱單數現在式（-s／-es／-ies）",ing:"現在分詞（-ing）",ed:"過去式（-ed）"};
+function viewSpell(st){
+  clearTick();const qs=shuffle(["s","ing","ed"].flatMap(k=>shuffle(SPL.filter(x=>x[0]===k)).slice(0,4)));let k=0,right=0,state="answer";const box=el("form","panel c");box.autocomplete="off";
+  st.innerHTML="";st.append(box,el("p","hint","學生自己打出變化。拼錯時顯示正確拼法和規則（e 結尾、y 結尾、重複字尾等）。每輪 12 題：-s、-ing、-ed 各 4 題。"));
+  let inp,msg,rule,btn;
+  function draw(){
+    state="answer";box.innerHTML="";
+    if(k>=qs.length){const h=el("div","sent","答對 "+right+" / "+qs.length),again=el("button","big","再玩一次");again.type="button";again.onclick=()=>viewSpell(st);box.append(h,again);return}
+    const q=qs[k++];const stat=statEl(`<span>第 ${k} / ${qs.length} 題</span><span>答對 ${right}</span>`);
+    const tag=el("div","tc "+(q[0]==="ed"?"past":q[0]==="ing"?"fut":"pres"),SPK[q[0]]);const w=el("div","cmd",q[1]);w.style.fontSize="clamp(32px,8vw,54px)";
+    inp=el("input");inp.type="text";inp.autocomplete="off";inp.autocapitalize="off";inp.spellcheck=false;inp.style.cssText="font-size:28px;text-align:center;border:0;border-bottom:3px solid var(--rule);background:transparent;width:260px;outline:none;font-family:var(--f-body)";
+    msg=el("div","msg");rule=el("div","zh");btn=el("button","big","確定");btn.type="submit";
+    box.append(stat,tag,w,inp,msg,rule,btn);inp.focus();
+  }
+  box.onsubmit=e=>{e.preventDefault();const q=qs[k-1];
+    if(state==="answer"){const v=inp.value.trim().toLowerCase();if(!v)return;const ok=v===q[2];inp.readOnly=true;
+      if(ok){right++;msg.className="msg good";msg.textContent="對了！"}else{msg.className="msg bad";msg.textContent="正確是："+q[2]}
+      rule.textContent="規則："+q[3];btn.textContent="下一個 ▶";state="next";btn.focus()}
+    else draw()};
+  draw();
+}
+const NEWTR=[
+ ["完成式與被動","Perfect & passive"],["動詞後面接什麼","What follows the verb?"],["拼字：-s／-ing／-ed","Spelling: -s / -ing / -ed"],
+ ["現在完成式與被動語態：選出正確的過去分詞","Present perfect and passive voice: choose the correct past participle"],
+ ["be、助動詞、V-ing、to V、原形：選出正確形式","be, modals, V-ing, to V, base form: choose the correct form"],
+ ["自己打出 -s、-ing、-ed 的拼法","Type the -s, -ing and -ed spellings yourself"],
+ [TAG_PERF,"Present perfect: have / has + past participle"],[TAG_PASS,"Passive voice: be + past participle"],
+ [T_BE,"be verb"],[T_MOD,"Modal + base form"],[T_ING,"Verb + V-ing"],[T_TO,"Verb + to V"],[T_LET,"let / make + base form"],[T_PREP,"Preposition + V-ing"],[T_PROG,"Progressive: be + V-ing"],[T_AUX,"do / does / did + base form"],
+ ["規則：","Rule: "],["正確是：","Correct: "],["確定","Check"],
+ ["現在完成式與被動語態都要用過去分詞。學生選出正確形式，答完顯示規則（have / has ＋ 過去分詞，或 be ＋ 過去分詞）。","Both the present perfect and the passive voice need the past participle. Students choose the correct form; the rule is shown after answering (have / has + past participle, or be + past participle)."],
+ ["be 動詞、助動詞、do / does / did 後面接原形，以及 V-ing、to V 的搭配。學生選出正確形式，答完顯示規則。","Patterns after be verbs, modals, and do / does / did (base form), plus V-ing and to V. Students choose the correct form; the rule is shown after answering."],
+ ["學生自己打出變化。拼錯時顯示正確拼法和規則（e 結尾、y 結尾、重複字尾等）。每輪 12 題：-s、-ing、-ed 各 4 題。","Students type the form themselves. A wrong spelling shows the correct form and the rule (e-ending, y-ending, doubling, etc.). 12 questions per round: four each of -s, -ing, -ed."],
+ [SPK.s,"Third-person singular (-s / -es / -ies)"],[SPK.ing,"Present participle (-ing)"],[SPK.ed,"Past tense (-ed)"],
+ [RS1,"consonant + y: drop y, add -ies"],[RS2,"ends in s, x, z, ch, sh or o: add -es"],[RS3,"vowel + y: just add -s"],[RS4,"regular verbs: just add -s"],["不規則：have → has","irregular: have → has"],
+ [RI1,"ends in e: drop e, add -ing"],[RI2,"ends in ie: change ie to y, add -ing"],[RI3,"short vowel + consonant (stress on the last syllable): double the last letter, add -ing"],[RI4,"ends in ee: keep the e, add -ing"],[RI5,"stress not on the last syllable: do not double the final letter"],[RI6,"most verbs: just add -ing"],[RI7,"ends in y: keep the y, add -ing"],
+ [RD1,"ends in e: add only -d"],[RD2,"consonant + y: drop y, add -ied"],[RD3,"short vowel + consonant: double the last letter, add -ed"],[RD4,"vowel + y: just add -ed"],[RD5,"regular verbs: just add -ed"],
+ ["最常見的錯誤","Most common mistake"]
+];
+const FIX2=[
+ ["She don’t like it.","She doesn’t like it.","she（第三人稱單數）要用 doesn’t。"],["I am agree with you.","I agree with you.","agree 是一般動詞，不需要 be 動詞。"],["He can swims very fast.","He can swim very fast.","can 後面的動詞用原形 swim。"],
+ ["She are tall.","She is tall.","she 搭配 is。"],["They was late for school.","They were late for school.","they 搭配 were。"],["He have a new bike.","He has a new bike.","he 搭配 has。"],
+ ["My mother go to work by bus every day.","My mother goes to work by bus every day.","第三人稱單數現在式的動詞要加 -es。"],["I have saw that movie.","I have seen that movie.","have 後面要用過去分詞 seen。"],
+ ["The window was broke by Tom.","The window was broken by Tom.","被動語態是 be ＋ 過去分詞 broken。"],["She is study English now.","She is studying English now.","is 後面接現在分詞 studying。"],
+ ["I enjoy to swim.","I enjoy swimming.","enjoy 後面接動名詞 V-ing。"],["He wants go home.","He wants to go home.","want 後面接 to ＋ 原形。"],
+ ["Mom let me to play games.","Mom let me play games.","let 後面用原形動詞，不加 to。"],["You should to study harder.","You should study harder.","should 後面用原形動詞。"],
+ ["Does she likes music?","Does she like music?","does 後面的動詞用原形。"],["He doesn’t likes fish.","He doesn’t like fish.","doesn’t 後面的動詞用原形。"],
+ ["Was you at home last night?","Were you at home last night?","you 搭配 were。"],["I am lived in Taipei.","I live in Taipei.","live 是一般動詞，不用 am。"]];
+const FIXTR=[
+ ["she（第三人稱單數）要用 doesn’t。","she (third person singular) needs doesn’t."],["agree 是一般動詞，不需要 be 動詞。","agree is an ordinary verb—no be verb is needed."],["can 後面的動詞用原形 swim。","After can, the verb stays in its base form: swim."],
+ ["she 搭配 is。","she goes with is."],["they 搭配 were。","they goes with were."],["he 搭配 has。","he goes with has."],["第三人稱單數現在式的動詞要加 -es。","A third-person singular verb in the present tense needs -es."],
+ ["have 後面要用過去分詞 seen。","After have, use the past participle: seen."],["被動語態是 be ＋ 過去分詞 broken。","The passive is be + past participle: broken."],["is 後面接現在分詞 studying。","After is, use the present participle: studying."],
+ ["enjoy 後面接動名詞 V-ing。","enjoy is followed by a gerund (V-ing)."],["want 後面接 to ＋ 原形。","want is followed by to + base form."],["let 後面用原形動詞，不加 to。","After let, use the base form—no to."],
+ ["should 後面用原形動詞。","After should, use the base form."],["does 後面的動詞用原形。","After does, the verb stays in its base form."],["doesn’t 後面的動詞用原形。","After doesn’t, the verb stays in its base form."],
+ ["you 搭配 were。","you goes with were."],["live 是一般動詞，不用 am。","live is an ordinary verb—no am."]];
+NEWTR.push(...FIXTR);
+FIX.push(...FIX2);
+
+/* ---------- 易混淆動詞（lie／lay、rise／raise、sit／set、hang、find／found、fly／flee） ---------- */
+const C_LIE="lie（躺）：lie – lay – lain",C_LIED="lie（說謊）：lie – lied – lied",C_LAY="lay（放置、下蛋）：lay – laid – laid",C_RISE="rise（上升，不接受詞）：rise – rose – risen",C_RAISE="raise（舉起、提高，要接受詞）：raise – raised – raised",C_SIT="sit（坐）：sit – sat – sat",C_SET="set（放置、設定）：set – set – set",C_HANG="hang（懸掛）：hang – hung – hung",C_HANGED="hang（處以絞刑）：hang – hanged – hanged",C_FIND="find（找到）：find – found – found",C_FOUND="found（創辦）：found – founded – founded",C_FLY="fly（飛）：fly – flew – flown",C_FLEE="flee（逃走）：flee – fled – fled";
+const CONFI=[
+ ["I ___ on the sofa all afternoon yesterday.","lay",["lied","laid","lain"],C_LIE],["She has ___ in bed since nine o’clock.","lain",["lay","laid","lied"],C_LIE],
+ ["The cat is ___ on the sofa right now.","lying",["laying","lieing","lain"],C_LIE],["Don’t ___ on the wet grass.","lie",["lay","lain","laid"],C_LIE],
+ ["He ___ to his mother about the test yesterday.","lied",["lay","laid","lain"],C_LIED],["Don’t ___ to me! I know the truth.","lie",["lay","lied","laid"],C_LIED],["He is ___. I can see it in his eyes.","lying",["laying","lied","lain"],C_LIED],
+ ["She ___ the book on the table yesterday.","laid",["lay","lain","lied"],C_LAY],["The hen has ___ three eggs this morning.","laid",["lay","lain","lied"],C_LAY],["Chickens ___ eggs every day.","lay",["lie","lain","laid"],C_LAY],
+ ["The sun ___ in the east.","rises",["raises","rose","risen"],C_RISE],["Please ___ your hand if you know the answer.","raise",["rise","rose","risen"],C_RAISE],
+ ["The price of eggs has ___ again.","risen",["raised","rose","rised"],C_RISE],["He ___ his hand and asked a question.","raised",["rose","risen","raise"],C_RAISE],
+ ["Please ___ down and have some tea.","sit",["set","sat","seat"],C_SIT],["She ___ the table for dinner an hour ago.","set",["sat","sit","seated"],C_SET],["He ___ on the bench for an hour yesterday.","sat",["set","sit","seated"],C_SIT],
+ ["The picture ___ on the wall of my room.","hangs",["hung","hang","hanged"],C_HANG],["We ___ the picture on the wall yesterday.","hung",["hanged","hang","hanging"],C_HANG],["The prisoner was ___ in 1850.","hanged",["hung","hang","hanging"],C_HANGED],
+ ["I ___ my lost keys under the sofa yesterday.","found",["founded","find","finded"],C_FIND],["Mr. Lin ___ this school in 1990.","founded",["found","find","finded"],C_FOUND],
+ ["The bird ___ away when the cat came.","flew",["flown","fled","fly"],C_FLY],["The thief ___ from the police station last night.","fled",["flew","flown","flowed"],C_FLEE]];
+const CONFT=[["lie","躺","lie","lay","lain","lying"],["lie","說謊","lie","lied","lied","lying"],["lay","放置；下蛋","lay","laid","laid","laying"],["rise","上升（不接受詞）","rise","rose","risen","rising"],["raise","舉起（要接受詞）","raise","raised","raised","raising"],["sit","坐","sit","sat","sat","sitting"],["set","放置；設定","set","set","set","setting"],["hang","懸掛","hang","hung","hung","hanging"],["hang","處以絞刑","hang","hanged","hanged","hanging"],["find","找到","find","found","found","finding"],["found","創辦","found","founded","founded","founding"],["fly","飛","fly","flew","flown","flying"],["flee","逃走","flee","fled","fled","fleeing"]];
+const MEAN_EN={"躺":"lie down","說謊":"tell a lie","放置；下蛋":"put down; produce eggs","上升（不接受詞）":"go up (no object)","舉起（要接受詞）":"lift (needs an object)","坐":"sit down","放置；設定":"put; arrange; set up","懸掛":"hang a picture","處以絞刑":"execute by hanging","找到":"discover","創辦":"establish","飛":"fly","逃走":"run away"};
+function viewConf(st){
+  const det=document.createElement("details");det.className="panel";const sm=el("summary","","對照表：易混淆動詞三態");sm.style.cssText="cursor:pointer;font-family:var(--f-ui);font-weight:700";det.append(sm);
+  const tb=el("table");tb.innerHTML="<tr><th>Meaning</th><th>Base</th><th>Past</th><th>Past participle</th><th>-ing</th></tr>"+CONFT.map(r=>"<tr><td>"+r[0]+" – "+"<span class='mean' data-zh='"+r[1]+"'></span></td><td><b>"+r[2]+"</b></td><td><b>"+r[3]+"</b></td><td><b>"+r[4]+"</b></td><td>"+r[5]+"</td></tr>").join("");
+  det.append(tb);
+  tb.querySelectorAll(".mean").forEach(m=>{const z=m.dataset.zh;m.textContent=MEAN_EN[z]+(hint?"（"+z+"）":"")});
+  viewMC(st,confItems(),10,"台灣考試很愛考的易混淆動詞：lie 的兩個意思（躺／說謊）、lay、rise／raise、sit／set、hang、find／found、fly／flee。先看對照表或直接作答，答完顯示規則。",det);
+}
+const confItems=()=>CONFI.map(([stem,correct,wrong,tag])=>({stem,correct,wrong,tag}));
+const CONFTR=[["易混淆動詞","Confusing verbs"],["台灣考試愛考的易混淆動詞：lie／lay、rise／raise、sit／set、hang、find／found、fly／flee","Verbs often confused on Taiwan exams: lie / lay, rise / raise, sit / set, hang, find / found, fly / flee"],
+ ["對照表：易混淆動詞三態","Comparison table: easily confused verbs"],
+ ["台灣考試很愛考的易混淆動詞：lie 的兩個意思（躺／說謊）、lay、rise／raise、sit／set、hang、find／found、fly／flee。先看對照表或直接作答，答完顯示規則。","Verbs that Taiwan exams love to test: the two meanings of lie (recline / tell a lie), lay, rise / raise, sit / set, hang, find / found, fly / flee. Look at the comparison table first or just answer; the rule is shown afterwards."],
+ [C_LIE,"lie (recline): lie – lay – lain"],[C_LIED,"lie (tell a lie): lie – lied – lied"],[C_LAY,"lay (put down; lay eggs): lay – laid – laid"],[C_RISE,"rise (go up, no object): rise – rose – risen"],[C_RAISE,"raise (lift; needs an object): raise – raised – raised"],[C_SIT,"sit: sit – sat – sat"],[C_SET,"set (put, arrange): set – set – set"],[C_HANG,"hang (a picture): hang – hung – hung"],[C_HANGED,"hang (execute): hang – hanged – hanged"],[C_FIND,"find: find – found – found"],[C_FOUND,"found (establish): found – founded – founded"],[C_FLY,"fly: fly – flew – flown"],[C_FLEE,"flee (run away): flee – fled – fled"]];
+NEWTR.push(...CONFTR);
+
+/* ---------- 切換與模式選擇 ---------- */
+const TABS=[
+ ["flow","流程計時",viewFlow,"倒數計時，依今天選的模式排課表"],
+ ["abq","三段回答",viewAbq,"簡報 p5：Answer＋Detail＋反問，給星星"],
+ ["keep","接話",viewKeep,"簡報 p6：反應＋追問"],
+ ["ask","週末抽問",viewAsk,"抽時間卡，三種時態的 Wh／Yes-No 問答"],
+ ["flash","先說再翻",viewFlash,"簡報 p11、p27：先說過去式再翻面；30 秒速度回合"],
+ ["triple","時間機器三連句",viewTriple,"簡報 p9–10：同一個動詞說過去、現在、未來三句"],
+ ["say","說說看卡",viewSay,"簡報 p14–19：動詞＋時間詞說完整句；問句卡"],
+ ["kw","關鍵字造問句",viewKw,"簡報 p25：看關鍵字問出完整問句"],
+ ["duel","時間卡對戰",viewDuel,"選擇題：動詞配時間卡；單人、兩隊、Boss"],
+ ["fix","改錯",viewFix,"簡報 p23–24：找錯、改正、說理由"],
+ ["quiz","題型小測",viewQuiz,"5 題混合時態選擇題"],
+ ["ed","-ed 發音",viewEd,"簡報 p13：/d/ /t/ /id/ 分類"],
+ ["pp","完成式與被動",viewPP,"現在完成式與被動語態：選出正確的過去分詞"],
+ ["pat","動詞後面接什麼",viewPat,"be、助動詞、V-ing、to V、原形：選出正確形式"],
+ ["spell","拼字：-s／-ing／-ed",viewSpell,"自己打出 -s、-ing、-ed 的拼法"],
+ ["conf","易混淆動詞",viewConf,"台灣考試愛考的易混淆動詞：lie／lay、rise／raise、sit／set、hang、find／found、fly／flee"],
+ ["cmd","口令",viewCmd,"祈使句＋過去式"],
+ ["role","角色扮演",viewRole,"點餐、邀約、找失物＋對話題"]];
+const MIN={abq:5,keep:2,ask:8,flash:5,triple:5,say:6,kw:6,duel:12,fix:4,quiz:5,ed:3,cmd:5,role:15,pp:5,pat:5,spell:6,conf:6};
+const PRESETS={"完整動詞變化":["flow","flash","spell","ed","pp","pat","conf","fix","quiz"],"本週：過去式反射":["flow","flash","triple","say","duel","fix","quiz","role"],"會話練習":["flow","abq","keep","ask","kw","role","cmd"],"全部":TABS.map(t=>t[0])};
+let enabled=(()=>{try{const a=JSON.parse(localStorage.getItem("vd_modes"));if(Array.isArray(a)&&a.length)return new Set(a.filter(k=>TABS.some(t=>t[0]===k)))}catch(e){}return new Set(PRESETS["全部"])})();
+const saveModes=()=>{try{localStorage.setItem("vd_modes",JSON.stringify([...enabled]))}catch(e){}};
+const USES_HINT=["conf","cmd","duel","quiz","keep","flash","triple","say","abq"];
+const NO_POOL=["flow","cmd","role","keep","abq","kw","fix","ed","pp","pat","spell","conf"];
+
+/* 流程計時：依今天選的模式 */
+let tm={left:0,run:null,key:null,add:{}};
+function fmt(s){return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+const segs=()=>TABS.filter(t=>t[0]!=="flow"&&enabled.has(t[0]));
+const segMin=k=>(MIN[k]||5)+(tm.add[k]||0);
+function resetTimer(){clearInterval(tm.run);tm.run=null;tm.left=0}
+function viewFlow(st){
+  const L=segs();st.innerHTML="";
+  if(!L.length){st.append(el("div","panel","先在「選擇今天的模式」勾選至少一個活動。"));return}
+  if(!tm.key||!L.some(t=>t[0]===tm.key))tm.key=L[0][0];
+  const cur=L.find(t=>t[0]===tm.key);
+  const p=el("div","panel c"),seg=el("div","seg");
+  L.forEach(t=>{const b=el("button","chip"+(tm.key===t[0]?" on":""),t[1]+" "+segMin(t[0])+"′");b.onclick=()=>{tm.key=t[0];resetTimer();viewFlow(st)};seg.append(b)});
+  const t=el("div","timer",fmt(tm.left||segMin(cur[0])*60));t.id="tm";
+  const info=el("div","zh",cur[3]);
+  const ctl=el("div","row");ctl.style.justifyContent="center";
+  const go=el("button","big",tm.run?"暫停":"開始"),rs=el("button","big","重設"),jump=el("button","big","開啟這個活動 ▶");
+  const m1=el("button","chip","−1′"),p1=el("button","chip","＋1′");
+  m1.onclick=()=>{tm.add[cur[0]]=(tm.add[cur[0]]||0)-1;if(segMin(cur[0])<1)tm.add[cur[0]]=1-(MIN[cur[0]]||5);resetTimer();viewFlow(st)};p1.onclick=()=>{tm.add[cur[0]]=(tm.add[cur[0]]||0)+1;resetTimer();viewFlow(st)};
+  go.onclick=()=>{if(tm.run){clearInterval(tm.run);tm.run=null}else{if(!tm.left)tm.left=segMin(cur[0])*60;tm.run=setInterval(()=>{tm.left--;const e=$("tm");if(e)e.textContent=fmt(Math.max(0,tm.left));if(tm.left<=0){clearInterval(tm.run);tm.run=null;try{navigator.vibrate&&navigator.vibrate(300)}catch(e){}}},1000)}viewFlow(st)};
+  rs.onclick=()=>{resetTimer();viewFlow(st)};jump.onclick=()=>setTab(cur[0]);
+  ctl.append(m1,go,rs,p1,jump);p.append(seg,t,info,ctl);
+  const total=L.reduce((a,x)=>a+segMin(x[0]),0);
+  const note=el("p","hint","今天選了 "+L.length+" 個活動，合計約 "+total+" 分鐘（每個活動時間可用 −1′／＋1′ 調整）。用上方「選擇今天的模式」增減活動。時間卡：過去約 6 成、現在與未來各約 2 成；比例是起點，以小測正確率調整。");
+  st.append(p,note);
+}
+
+function showStars(){$("starbtn").textContent="★ "+stars}
+function buildTabs(){
+  $("tabs").innerHTML="";
+  TABS.filter(t=>enabled.has(t[0])).forEach(([k,n])=>{const b=el("button","chip",n);b.dataset.k=k;b.onclick=()=>setTab(k);$("tabs").append(b)});
+}
+function buildPanel(){
+  const pn=$("modepanel");pn.innerHTML="";
+  const pr=el("div","row");pr.append(el("span","hint","快速套用："));
+  Object.entries(PRESETS).forEach(([n,a])=>{const b=el("button","chip",n);b.onclick=()=>{enabled=new Set(a);saveModes();afterModes()};pr.append(b)});
+  pn.append(pr);
+  TABS.forEach(([k,n,,d])=>{const l=el("label");l.style.cssText="display:flex;gap:8px;align-items:baseline;margin:4px 0;font-family:var(--f-zh);font-size:16px";
+    const c=el("input");c.type="checkbox";c.checked=enabled.has(k);c.onchange=()=>{c.checked?enabled.add(k):enabled.delete(k);if(!enabled.size)enabled.add("flow");saveModes();afterModes(true)};
+    const s=el("span");s.innerHTML="<b>"+n+"</b>　<span class='hint'>"+d+"</span>";l.append(c,s);pn.append(l)});
+}
+function afterModes(keepPanel){buildTabs();if(!keepPanel)buildPanel();setTab(enabled.has(tab)?tab:[...enabled][0])}
+function setTab(k){clearTick();tab=k;history.replaceState(null,"","?t="+k+"&p="+pool);
   document.querySelectorAll("#tabs .chip").forEach(b=>b.classList.toggle("on",b.dataset.k===k));
   document.querySelectorAll("#poolrow .chip").forEach(b=>b.classList.toggle("on",b.dataset.p===pool));
-  $("poolrow").style.display=(k==="flow"||k==="cmd"||k==="role")?"none":"";
-  const uses=["cmd","duel","quiz"].includes(k);
+  $("poolrow").style.display=NO_POOL.includes(k)?"none":"";
+  const uses=USES_HINT.includes(k);
   $("hintbtn").className="chip"+(hint?" on":"");$("hintbtn").textContent="中文提示："+(hint?"開":"關");
-  $("hintnote").textContent=uses?(hint?"畫面顯示中文（動詞意思／口令意思）":"只看英文，不顯示中文，學生直接用英文想"):"這個分頁沒有中文提示可切換";
+  $("hintnote").textContent=uses?(hint?"畫面顯示中文（動詞意思／口令意思／接話卡／回答段落名稱）":"只看英文，不顯示中文，學生直接用英文想"):"這個分頁沒有中文提示可切換";
   TABS.find(t=>t[0]===k)[2]($("stage"));
 }
 $("hintbtn").onclick=()=>{hint=!hint;try{localStorage.setItem("vd_hint",hint?"1":"0")}catch(e){}setTab(tab)};
-TABS.forEach(([k,n])=>{const b=el("button","chip",n);b.dataset.k=k;b.onclick=()=>setTab(k);$("tabs").append(b)});
+$("starbtn").onclick=()=>{stars++;showStars()};$("starreset").onclick=()=>{stars=0;showStars()};
+$("modebtn").onclick=()=>{const pn=$("modepanel");pn.style.display=pn.style.display==="none"?"":"none"};
 $("poolrow").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;pool=b.dataset.p;setTab(tab)};
+/* ---------- 介面語言（預設英文，可切換中文） ---------- */
+const EXACT=[
+["過去式反射訓練・課堂模式","Past-Tense Reflex Training · Classroom Mode"],["單字對決","Vocab Duel"],["動詞三態小遊戲","Verb Forms Games"],
+["選擇今天的模式","Choose today’s modes"],["依今天的課勾選要用的活動","Tick the activities you want for today’s lesson"],
+["字庫：","Word list:"],["本週 24 字","This week’s 24 verbs"],["全部不規則動詞","All irregular verbs"],["歸零","Reset"],
+["快速套用：","Quick presets:"],["本週：過去式反射","This week: past-tense reflex"],["完整動詞變化","Full verb-form coverage"],["會話練習","Conversation practice"],["全部","All"],
+["流程計時","Lesson timer"],["三段回答","Answer + Detail + Question"],["接話","Keep it going"],["週末抽問","Weekend questions"],["先說再翻","Say it, then flip"],
+["時間機器三連句","Time Machine triples"],["說說看卡","Say-it cards"],["關鍵字造問句","Keyword questions"],["時間卡對戰","Time-card duel"],["改錯","Fix it"],
+["題型小測","Mini quiz"],["-ed 發音","-ed sounds"],["口令","Commands"],["角色扮演","Role-play"],
+["倒數計時，依今天選的模式排課表","Countdown timer; builds today’s schedule from the chosen modes"],
+["簡報 p5：Answer＋Detail＋反問，給星星","Slides p5: Answer + Detail + Question back; award a star"],
+["簡報 p6：反應＋追問","Slides p6: reaction + follow-up question"],
+["抽時間卡，三種時態的 Wh／Yes-No 問答","Draw a time card; Wh / Yes-No questions in three tenses"],
+["簡報 p11、p27：先說過去式再翻面；30 秒速度回合","Slides p11, p27: say the past form, then flip; 30-second speed round"],
+["簡報 p9–10：同一個動詞說過去、現在、未來三句","Slides p9–10: one verb, three sentences (past, now, future)"],
+["簡報 p14–19：動詞＋時間詞說完整句；問句卡","Slides p14–19: verb + time word → full sentence; question cards"],
+["簡報 p25：看關鍵字問出完整問句","Slides p25: build a full question from keywords"],
+["選擇題：動詞配時間卡；單人、兩隊、Boss","Multiple choice: verb + time card; solo, two teams, Boss"],
+["簡報 p23–24：找錯、改正、說理由","Slides p23–24: find the mistake, correct it, say why"],
+["5 題混合時態選擇題","5 mixed-tense multiple-choice questions"],["簡報 p13：/d/ /t/ /id/ 分類","Slides p13: sort into /d/ /t/ /id/"],
+["祈使句＋過去式","Imperatives + past tense"],["點餐、邀約、找失物＋對話題","Ordering food, invitations, lost items + dialogue questions"],
+["先在「選擇今天的模式」勾選至少一個活動。","First tick at least one activity under “Choose today’s modes”."],
+["暫停","Pause"],["開始","Start"],["重設","Reset"],["開啟這個活動 ▶","Open this activity ▶"],
+["畫面顯示中文（動詞意思／口令意思／接話卡／回答段落名稱）","Chinese glosses are shown on screen (verb meanings / command meanings / reaction cards / answer-part names)"],
+["只看英文，不顯示中文，學生直接用英文想","English only—no Chinese shown, so students think directly in English"],
+["這個分頁沒有中文提示可切換","This tab has no Chinese hints to toggle"],
+["單人","Solo"],["兩隊輪流","Two teams, alternating"],["全班打 Boss","Whole class vs. Boss"],["Boss 倒下了！","Boss defeated!"],["平手","Tie"],["紅隊","Red team"],["藍隊","Blue team"],["獲勝"," wins"],
+["再玩一次","Play again"],["下一題 ▶","Next ▶"],["對了！","Correct!"],["造句加分 +1（老師按）","Sentence bonus +1 (teacher clicks)"],["已加分","Bonus added"],
+["抽一張 ▶","Draw a card ▶"],["用完整句子回答，再反問旁邊的人","Answer in a full sentence, then ask the person next to you the same question"],
+["時間卡決定時態：via 唸問題（🔊 可重播），學生用完整句回答，再用同一種問法反問。會考方向的學生可以只聽問題、指答案卡。","The time card decides the tense: via reads the question (🔊 replays it), the student answers in a full sentence, then asks the same question back. An exam-focused student can simply listen and point to an answer card."],
+["換一句 ▶","Next sentence ▶"],["看建議","Show suggestion"],
+["約 2 分鐘。先反應（Really? Cool! Wow!）再問。via 說一句短短的真實故事，學生為每一句選一個反應加一個追問；合理的答案不只一個，「看建議」只顯示其中最貼切的。","About 2 minutes. React first (Really? Cool! Wow!), then ask. via tells a short true story; for each sentence the student picks one reaction plus one follow-up question. More than one answer can work—“Show suggestion” only highlights the best fit."],
+["下一個口令 ▶","Next command ▶"],
+["發口令，學生做動作；做完問 What did I do?，學生說完整過去式句子。Don’t 口令：學生停住不動，再說 You didn’t …","gives a command and students act it out; afterwards ask “What did I do?” and students answer with a full past-tense sentence. For “Don’t” commands, students freeze, then say “You didn’t …”"],
+["5 題 5 分鐘。題型比照統測／會考的單題選擇與對話選擇。","5 questions, 5 minutes. Formats follow the Taiwan exams: single-sentence and dialogue multiple choice."],
+["再來一組","Another set"],["全對！","All correct!"],["看結果","See result"],
+["做 3 題對話題（3 分）","Do 3 dialogue questions (3 min)"],["完成！","Done!"],["句型框架","Sentence frames"],["抽情境","Random scene"],
+["情境 1　餐廳點餐","Scene 1: At a restaurant"],["情境 2　週末邀約","Scene 2: Weekend invitation"],["情境 3　找失物","Scene 3: Lost item"],
+["① via 示範一次完整對話（兩個角色）→ ② 兩人一組演一遍 → ③ 換搭檔、換情境再演一次（約 12 分）。不想先開口的學生先當記錄員，下一輪輪替。","① via models one full dialogue (both roles) → ② pairs act it out once → ③ swap partners and scenes and act again (about 12 min). A student who prefers not to speak first can be the note-taker, then swap in the next round."],
+["自由練習","Free practice"],["30 秒速度回合","30-second speed round"],
+["學生先說過去式，再點「翻面」核對；老師按 ✓ 說對／✗ 沒說對。速度回合：按下第一個 ✓／✗ 開始倒數 30 秒，看答對幾個。","The student says the past form first, then click “Flip” to check; the teacher clicks ✓ / ✗. Speed round: the first ✓ / ✗ starts a 30-second countdown—count how many are correct."],
+["沒說出來的：","Missed:"],["全部說對！","All correct!"],["再來一輪","Another round"],["翻面","Flip"],["✓ 說對","✓ Said it right"],["✗ 沒說對","✗ Missed it"],
+["：同一個動詞，過去、現在、未來各說一句。學生先說，再按「下一步」核對；最後問：","—one verb, one sentence each in past, present, and future. The student speaks first, then click “Next step” to check; finally ask: "],
+["說三句後，核對 ▶","Check after saying three sentences ▶"],["下一步 ▶","Next step ▶"],["換動詞 ▶","New verb ▶"],
+["學生看到動詞和時間詞，先說完整句再翻答案；之後問老師一個追問（What color? Where?）。問句卡：學生問老師，老師用「回答＋細節＋反問」回答。","The student sees a verb and a time word, says a full sentence, then flips to check; then asks the teacher one follow-up question (What color? Where?). Question cards: the student asks the teacher, who answers with Answer + Detail + Question back."],
+["下一張 ▶","Next card ▶"],
+["學生用關鍵字造出完整問句，問老師、記下回答，再追問一題；然後角色互換。第 5 題是未來（will），第 6 題是現在（do）。","The student builds a full question from the keywords, asks the teacher, notes the answer, and asks one follow-up; then swap roles. Question 5 is future (will); question 6 is present (do)."],
+["學生先找出錯誤並改正、說出理由，再翻面核對。理由用前面學過的規則：時間詞決定動詞形式、did 後面用原形、助動詞放在疑問詞後面。","The student finds and corrects the mistake and says why, then flips to check. Use the rules already taught: the time word decides the verb form; after did the verb stays simple; the helper verb comes right after the question word."],
+["下一句 ▶","Next sentence ▶"],["為什麼：","Why: "],
+["yesterday ＝ 過去，go 要改成 went。","“yesterday” means past, so go must become went."],["did 後面的動詞用原形 go。","After did, the verb stays in its base form: go."],
+["助動詞 did 要放在疑問詞後面、主詞前面。","The helper did goes after the question word and before the subject."],["will 後面的動詞用原形 go。","After will, the verb stays in its base form: go."],
+["疑問詞後面要有助動詞 do。","A helper verb (do) is needed after the question word."],["didn’t 後面的動詞用原形 see（最常犯的錯）。","After didn’t, the verb stays in its base form: see (the most common mistake)."],
+["buy 是不規則動詞，過去式是 bought。","buy is irregular; its past form is bought."],["last night ＝ 過去，用 Did，動詞用原形 see。","“last night” means past: use Did, and keep the verb in its base form: see."],
+["只說一個字不算好對話。學生用三段回答：Answer（回答）＋ Detail（細節）＋ Question back（反問）。三段都說到，老師按「給星星」。","A one-word answer is not a good conversation. Students answer in three parts: Answer + Detail + Question back. When all three parts are said, click “Give a star”."],
+["點一下標記","Click to mark"],["給星星 ★","Give a star ★"],["★ 已給","★ given"],["看範例","Show model answer"],["收起範例","Hide model answer"],["下一題 ▶","Next ▶"],
+["聽老師或 🔊 唸，把 -ed 的發音分到 /d/、/t/、/id/。規則：t、d 結尾再加一個音節 /id/；p k s sh ch f 結尾是 /t/；其他是 /d/。最常見的錯誤是把 played 唸成兩個音節。","Listen to the teacher or 🔊 and sort the -ed ending into /d/, /t/, /id/. Rule: after t or d, add a syllable /id/; after p k s sh ch f it is /t/; otherwise /d/. The most common mistake is saying “played” as two syllables."],
+["（多一個音節）"," (one extra syllable)"],["下一個 ▶","Next ▶"],
+["讀不到題庫，請確認網路後重新整理。","Couldn’t load the verb list. Check your connection and refresh."]
+].concat(NEWTR).sort((a,b)=>b[0].length-a[0].length);
+const TEN={"過去":"past","現在":"present","未來":"future"};
+const RX=[
+ [/^第 (\d+) \/ (\d+) 題$/,m=>`Question ${m[1]} / ${m[2]}`],[/^第 (\d+) 題$/,m=>`Question ${m[1]}`],[/^第 (\d+) \/ (\d+) 個$/,m=>`Item ${m[1]} / ${m[2]}`],[/^第 (\d+) 個$/,m=>`Item ${m[1]}`],[/^第 (\d+) \/ (\d+) 句$/,m=>`Sentence ${m[1]} / ${m[2]}`],
+ [/^答對 (\d+)$/,m=>`Correct ${m[1]}`],[/^答對 (\d+) \/ (\d+)$/,m=>`Correct ${m[1]} / ${m[2]}`],[/^說對 (\d+) \/ (\d+)$/,m=>`Said right ${m[1]} / ${m[2]}`],
+ [/^剩 (\d+) 秒$/,m=>`${m[1]} s left`],[/^30 秒答對 (\d+) 個$/,m=>`${m[1]} correct in 30 seconds`],[/^紅 (\d+)$/,m=>`Red ${m[1]}`],[/^藍 (\d+)$/,m=>`Blue ${m[1]}`],
+ [/^中文提示：(開|關)$/,m=>`Chinese hints: ${m[1]==="開"?"On":"Off"}`],
+ [/^正確是 (.*)　（看時間卡：「(.*)」＝(過去|現在|未來)）$/,m=>`Correct: ${m[1]} (look at the time card: “${m[2]}” = ${TEN[m[3]]})`],
+ [/^正確是 (.*)。看時間卡[「：](.*?)」?＝(過去|現在|未來)$/,m=>`Correct: ${m[1]}. Look at the time card: “${m[2]}” = ${TEN[m[3]]}`],
+ [/^正確是：(.*)$/,m=>`Correct: ${m[1]}`],[/^正確是 (.*)$/,m=>`Correct: ${tr(m[1])}`],
+ [/^錯的題目：第 (.*) 題（記進錯題本）$/,m=>`Missed: question ${m[1].replace(/、/g,", ")} (add to the mistake notebook)`],
+ [/^今天選了 (\d+) 個活動，合計約 (\d+) 分鐘（每個活動時間可用 −1′／＋1′ 調整）。用上方「選擇今天的模式」增減活動。時間卡：過去約 6 成、現在與未來各約 2 成；比例是起點，以小測正確率調整。$/,m=>`You picked ${m[1]} activities, about ${m[2]} minutes in total (adjust each with −1′ / +1′). Use “Choose today’s modes” above to add or remove activities. Time cards: about 60% past, 20% present, 20% future; the ratio is a starting point—adjust it by quiz accuracy.`],
+ [/^回答：(.*)　再反問：同樣的問題問旁邊的人$/,m=>`Answer: ${m[1]}  Then ask back: put the same question to the person next to you`],
+ [/^為什麼：(.*)$/,m=>`Why: ${tr(m[1])}`]
+];
+function tr(s){
+  for(const [re,fn] of RX){const m=s.match(re);if(m)return fn(m)}
+  let o=s;for(const [zh,en] of EXACT)if(o.includes(zh))o=o.split(zh).join(en);return o;
+}
+let lang=(()=>{try{return localStorage.getItem("vd_lang")==="zh"?"zh":"en"}catch(e){return "en"}})();
+const CJK=/[　-〿一-鿿＀-￯]/;
+function locNode(n){
+  const par=n.parentNode;if(!par||(par.closest&&par.closest("#langbtn,script,style")))return;
+  const orig=n.__zh!==undefined?n.__zh:n.data;
+  if(n.__zh===undefined&&!CJK.test(n.data))return;
+  const want=lang==="en"?tr(orig):orig;
+  if(n.data!==want){n.__zh=orig;n.data=want}
+}
+function locWalk(root){
+  if(root.nodeType===3){locNode(root);return}
+  if(root.nodeType!==1)return;
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const a=[];while(w.nextNode())a.push(w.currentNode);a.forEach(locNode);
+}
+const mo=new MutationObserver(ms=>{mo.disconnect();try{for(const m of ms){m.addedNodes.forEach(locWalk);if(m.type==="characterData")locNode(m.target)}}finally{mo.observe(document.body,{childList:true,subtree:true,characterData:true})}});
+function applyLang(){
+  document.documentElement.lang=lang==="en"?"en":"zh-Hant";
+  document.title=lang==="en"?"Past-Tense Reflex Training · Classroom Mode":"過去式反射訓練・課堂模式";
+  $("langbtn").textContent=lang==="en"?"中文":"EN";$("langbtn").title=lang==="en"?"Switch interface to Chinese":"Switch interface to English";
+  mo.disconnect();locWalk(document.body);mo.observe(document.body,{childList:true,subtree:true,characterData:true});
+}
+$("langbtn").onclick=()=>{lang=lang==="en"?"zh":"en";try{localStorage.setItem("vd_lang",lang)}catch(e){}applyLang()};
+
 (async()=>{
   const u=new URLSearchParams(location.search);if(u.get("p")==="all")pool="all";
   try{const d=await (await fetch("sets/verbs-irregular.json?v="+Date.now())).json();ALL=d.verbs}
   catch(e){$("stage").innerHTML='<div class="panel">讀不到題庫，請確認網路後重新整理。</div>';return}
-  setTab(TABS.some(t=>t[0]===u.get("t"))?u.get("t"):"flow");
+  const want=u.get("t");if(want&&TABS.some(t=>t[0]===want))enabled.add(want);
+  buildTabs();buildPanel();showStars();
+  applyLang();
+  setTab(TABS.some(t=>t[0]===want)?want:(enabled.has("flow")?"flow":[...enabled][0]));
 })();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
