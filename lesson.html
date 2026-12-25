@@ -620,7 +620,7 @@ const TABS=[
  ["cmd","口令",viewCmd,"祈使句＋過去式"],
  ["role","角色扮演",viewRole,"點餐、邀約、找失物＋對話題"]];
 const MIN={abq:5,keep:2,ask:8,flash:5,triple:5,say:6,kw:6,duel:12,fix:4,quiz:5,ed:3,cmd:5,role:15,pp:5,pat:5,spell:6,conf:6};
-const PRESETS={"完整動詞變化":["flow","flash","spell","ed","pp","pat","conf","fix","quiz"],"本週：過去式反射":["flow","flash","triple","say","duel","fix","quiz","role"],"會話練習":["flow","abq","keep","ask","kw","role","cmd"],"全部":TABS.map(t=>t[0])};
+const PRESETS={"完整動詞變化":["flow","flash","spell","ed","pp","pat","conf","fix","quiz"],"本週：過去式反射":["flow","flash","triple","say","duel","fix","quiz","role"],"會話練習":["flow","abq","keep","ask","kw","role","cmd"],"中級班週課表":["flow","abq","pp","pat","conf","quiz"],"初級班週課表":["flow","keep","role","pat","spell","fix"],"全部":TABS.map(t=>t[0])};
 let enabled=(()=>{try{const a=JSON.parse(localStorage.getItem("vd_modes"));if(Array.isArray(a)&&a.length)return new Set(a.filter(k=>TABS.some(t=>t[0]===k)))}catch(e){}return new Set(PRESETS["全部"])})();
 const saveModes=()=>{try{localStorage.setItem("vd_modes",JSON.stringify([...enabled]))}catch(e){}};
 const USES_HINT=["conf","cmd","duel","quiz","keep","flash","triple","say","abq"];
@@ -788,7 +788,7 @@ const EXACT=[
 ["過去式反射訓練・課堂模式","Past-Tense Reflex Training · Classroom Mode"],["單字對決","Vocab Duel"],["動詞三態小遊戲","Verb Forms Games"],
 ["選擇今天的模式","Choose today’s modes"],["依今天的課勾選要用的活動","Tick the activities you want for today’s lesson"],
 ["字庫：","Word list:"],["本週 24 字","This week’s 24 verbs"],["全部不規則動詞","All irregular verbs"],["歸零","Reset"],
-["快速套用：","Quick presets:"],["本週：過去式反射","This week: past-tense reflex"],["完整動詞變化","Full verb-form coverage"],["會話練習","Conversation practice"],["全部","All"],
+["快速套用：","Quick presets:"],["本週：過去式反射","This week: past-tense reflex"],["完整動詞變化","Full verb-form coverage"],["會話練習","Conversation practice"],["中級班週課表","Intermediate weekly plan"],["初級班週課表","Beginner weekly plan"],["全部","All"],
 ["流程計時","Lesson timer"],["三段回答","Answer + Detail + Question"],["接話","Keep it going"],["週末抽問","Weekend questions"],["先說再翻","Say it, then flip"],
 ["時間機器三連句","Time Machine triples"],["說說看卡","Say-it cards"],["關鍵字造問句","Keyword questions"],["時間卡對戰","Time-card duel"],["改錯","Fix it"],
 ["題型小測","Mini quiz"],["-ed 發音","-ed sounds"],["口令","Commands"],["角色扮演","Role-play"],
