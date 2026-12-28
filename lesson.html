@@ -46,6 +46,7 @@ th,td{border:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-alig
 .timer{font-family:var(--f-ui);font-weight:700;font-size:clamp(54px,14vw,110px);line-height:1;margin:6px 0}
 .seg{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
 .q{font-size:clamp(20px,4.5vw,28px);line-height:1.6;margin:8px 0}
+.nospeech .speak{display:none!important}
 .speak{font-size:20px;background:#fff;border:1.5px solid var(--rule);border-radius:50%;width:42px;height:42px;margin-left:8px}
 .scene{border-left:6px solid var(--blue);padding-left:12px;margin:6px 0 10px;text-align:left}
 .scene b{font-family:var(--f-ui)}
@@ -154,7 +155,9 @@ function makeQ(){
     stem:`${subj} ${pre}<span class="blank"></span> (${v.v})${mid}${post}.`,
     full:`${subj} ${pre}<span class="cv">${correct}</span>${mid}${post}.`};
 }
-function say(text){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+const SPEECH=false;   // 瀏覽器發音不準，先關掉（🔊 按鈕也藏起來）。要恢復改成 true
+if(!SPEECH)document.documentElement.classList.add("nospeech");
+function say(text){if(!SPEECH)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
 const plain=h=>h.replace(/<[^>]+>/g,"");
 
 /* ---------- ① 流程 ---------- */

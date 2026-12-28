@@ -16,7 +16,10 @@ function letterOrders(items,seed){
   }
   return items.map(q=>({opts:[q.ans,...q.wrong],key:"A"}));
 }
-function say(text){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text.replace(/___/g,"blank"));u.lang="en-US";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+/* 瀏覽器朗讀：發音不準，先關掉（🔊 按鈕也藏起來）。要恢復改成 true */
+const SPEECH=false;
+if(!SPEECH)document.documentElement.classList.add("nospeech");
+function say(text){if(!SPEECH)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text.replace(/___/g,"blank"));u.lang="en-US";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v===null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 const niceDate=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};

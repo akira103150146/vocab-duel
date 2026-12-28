@@ -85,3 +85,4 @@ body.on #page{display:none}body.on #player{display:flex;flex-direction:column;he
 .teams span{border:3px solid;border-radius:30px;padding:2px 24px;opacity:.45}.teams .r{color:var(--red)}.teams .b{color:var(--blue)}.teams .turn{opacity:1;background:#fff;box-shadow:0 0 0 5px #ffe9a8}
 .hearts{font-size:28px;letter-spacing:3px;color:var(--red);text-align:center}
 @media (min-width:1500px) and (min-height:800px){#page{zoom:1.45}}
+.nospeech .speak,.nospeech button.listen{display:none!important}   /* 朗讀關掉時藏起 🔊 */

@@ -163,8 +163,8 @@ const R = {
     const x = a.items[i]; box.append(p); options(box, mix([x.ans, ...x.wrong], run.seed + cid()), x.ans); box.append(el("div", "why" + (st().pick ? "" : " hid"), x.why || "·")); }},
   listen: {n: a => a.items.length, pick: true, key: (a, i) => a.items[i].k || a.items[i].ans, draw(box, a, i) {   // 先聽再選；選完才出現文字
     const x = a.items[i], s = st(), b = el("button", "listen", "🔊 Listen"); b.onclick = () => talk(x.script);
-    box.append(el("div", "why", "Listen twice, then choose."), b, el("div", "mid", x.q)); options(box, mix([x.ans, ...x.wrong], run.seed + cid()), x.ans);
-    const d = el("div", "script" + (s.pick ? "" : " hid"), x.script); box.append(d); }},
+    box.append(el("div", "why", SPEECH ? "Listen twice, then choose." : "Read the script aloud twice, then students choose."), b, el("div", "mid", x.q)); options(box, mix([x.ans, ...x.wrong], run.seed + cid()), x.ans);
+    const d = el("div", "script" + (s.pick || !SPEECH ? "" : " hid"), x.script); box.append(d); }},   // 朗讀關掉時 via 自己唸
   read: {n: a => a.items.length, pick: true, key: (a, i) => a.items[i].k || a.items[i].ans, draw(box, a, i) {
     const x = a.items[i], p = el("div", "para note"); if (a.head) p.append(el("b", "", a.head)); p.append(el("div", "", a.text.replace(/\n\s*\n/g, "\n")));
     const two = el("div", "two"), q = el("div"); two.append(p, q); box.append(two); q.append(el("div", "mid", x.q)); options(q, mix([x.ans, ...x.wrong], run.seed + cid()), x.ans); q.append(el("div", "why" + (st().pick ? "" : " hid"), x.why || "·")); }},
