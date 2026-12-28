@@ -60,7 +60,7 @@ button{cursor:pointer}
 </head>
 <body>
 <div class="wrap">
-  <header><h1>動詞三態小遊戲</h1><a href="./" id="back">← 回單字對決</a></header>
+  <header><h1>動詞三態小遊戲</h1><a href="duel.html" id="back">← 回單字對決</a></header>
   <div class="row" id="sets">
     <button class="chip" data-set="verbs-irregular">不規則動詞</button>
     <button class="chip" data-set="verbs-regular">規則動詞</button>
@@ -238,7 +238,7 @@ function begin(){
   run++;
   document.querySelectorAll("#sets .chip").forEach(b=>b.classList.toggle("on",b.dataset.set===setId));
   document.querySelectorAll("#games .chip").forEach(b=>b.classList.toggle("on",b.dataset.g===game));
-  $("how").textContent=HOW[game];$("back").href="./?set="+setId;
+  $("how").textContent=HOW[game];$("back").href="duel.html?set="+setId;
   history.replaceState(null,"","?set="+setId+"&g="+game);
   ({sort:startSort,flip:startFlip,spell:startSpell})[game]();
 }

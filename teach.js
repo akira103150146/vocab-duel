@@ -36,7 +36,7 @@ function allLessons() {
   p.append(top);
   // 每班最近的一堂：今天或之後最近的，沒有就用最後一堂
   const side = el("div", "side"), row = el("div", "hometop");
-  side.innerHTML = `<a href="./"><b>Word duel</b><small>All word lists. Students can play on their phones.</small></a><a href="lesson.html"><b>Verb drills</b><small>18 whiteboard games for tenses and verb forms.</small></a><a href="verbs.html"><b>Verb games</b><small>Three quick games for one player.</small></a>`;
+  side.innerHTML = `<a href="duel.html"><b>Word duel</b><small>All word lists. Students can play on their phones.</small></a><a href="lesson.html"><b>Verb drills</b><small>18 whiteboard games for tenses and verb forms.</small></a><a href="verbs.html"><b>Verb games</b><small>Three quick games for one player.</small></a>`;
   const next = CFG.classes.map(c => { const a = INDEX.filter(l => l.class === c.id).sort((x, y) => x.date < y.date ? -1 : 1); return a.find(l => l.date >= t) || a[a.length - 1]; })
     .filter(Boolean).sort((x, y) => Math.abs(new Date(x.date) - new Date(t)) - Math.abs(new Date(y.date) - new Date(t)));
   if (!next.length) p.append(el("div", "card", "No lesson yet. Ask the agent to prepare one."));
