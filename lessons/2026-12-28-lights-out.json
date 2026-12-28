@@ -672,6 +672,270 @@
      ]
     },
     {
+     "type": "mc",
+     "title": "Extra: Which tense?",
+     "items": [
+      {
+       "q": "I ___ breakfast at home tomorrow.",
+       "ans": "will eat",
+       "wrong": [
+        "ate",
+        "eat",
+        "have eaten"
+       ],
+       "why": "tomorrow → will + base verb.",
+       "k": "will"
+      },
+      {
+       "q": "My father ___ in Huwei last year.",
+       "ans": "worked",
+       "wrong": [
+        "works",
+        "has worked",
+        "is working"
+       ],
+       "why": "last year → past. Not has worked: there is a past time word.",
+       "k": "past simple"
+      },
+      {
+       "q": "Tom ___ to school yesterday. He was sick.",
+       "ans": "didn't come",
+       "wrong": [
+        "doesn't come",
+        "hasn't come",
+        "didn't came"
+       ],
+       "why": "yesterday → didn't + base verb.",
+       "k": "past simple"
+      },
+      {
+       "q": "Listen! My sister ___ the piano.",
+       "ans": "is playing",
+       "wrong": [
+        "plays",
+        "played",
+        "has played"
+       ],
+       "why": "Listen! → happening now → is + V-ing.",
+       "k": "present continuous"
+      },
+      {
+       "q": "At 9 p.m. last night, Leo ___ TV, so he didn't hear the phone.",
+       "ans": "was watching",
+       "wrong": [
+        "watches",
+        "is watching",
+        "has watched"
+       ],
+       "why": "At 9 p.m. last night → in the middle of it → was + V-ing.",
+       "k": "past continuous"
+      },
+      {
+       "q": "Leo ___ two movies last night.",
+       "ans": "watched",
+       "wrong": [
+        "watches",
+        "has watched",
+        "will watch"
+       ],
+       "why": "last night, two movies (finished) → past simple.",
+       "k": "past simple"
+      },
+      {
+       "q": "I ___ home when it started to rain.",
+       "ans": "was walking",
+       "wrong": [
+        "walk",
+        "am walking",
+        "have walked"
+       ],
+       "why": "Long action (walking) + short action (started) → was walking.",
+       "k": "was …ing when …"
+      },
+      {
+       "q": "I ___ Taipei 101 twice so far.",
+       "ans": "have visited",
+       "wrong": [
+        "visited",
+        "visit",
+        "was visiting"
+       ],
+       "why": "so far → up to now → have + V3.",
+       "k": "present perfect"
+      },
+      {
+       "q": "My uncle ___ in Yunlin since 2015.",
+       "ans": "has lived",
+       "wrong": [
+        "lived",
+        "lives",
+        "is living"
+       ],
+       "why": "since → from then up to now → has + V3.",
+       "k": "since"
+      },
+      {
+       "q": "Mr. Chen isn't here. He ___ to Japan on business.",
+       "ans": "has gone",
+       "wrong": [
+        "has been",
+        "goes",
+        "was going"
+       ],
+       "why": "He is not here → he is still there → has gone.",
+       "k": "been / gone"
+      },
+      {
+       "q": "Lisa ___ lunch yet. She is very hungry.",
+       "ans": "hasn't eaten",
+       "wrong": [
+        "haven't eaten",
+        "doesn't eat",
+        "wasn't eat"
+       ],
+       "why": "yet + not → hasn't + V3 (Lisa → has).",
+       "k": "yet"
+      },
+      {
+       "q": "___ you take a plane last year?",
+       "ans": "Did",
+       "wrong": [
+        "Have",
+        "Do",
+        "Were"
+       ],
+       "why": "last year → Did + base verb.",
+       "k": "Did …?"
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "title": "Extra: Fix it",
+     "items": [
+      {
+       "bad": "She go to the gym every Saturday.",
+       "good": "She goes to the gym every Saturday.",
+       "why": "She → goes.",
+       "k": "present simple"
+      },
+      {
+       "bad": "Did you saw the game last night?",
+       "good": "Did you see the game last night?",
+       "why": "After Did, use the base verb.",
+       "k": "Did …?"
+      },
+      {
+       "bad": "They was playing basketball at 5 p.m. yesterday.",
+       "good": "They were playing basketball at 5 p.m. yesterday.",
+       "why": "They → were.",
+       "k": "past continuous"
+      },
+      {
+       "bad": "I am knowing her phone number.",
+       "good": "I know her phone number.",
+       "why": "know is not used with -ing.",
+       "k": "know"
+      },
+      {
+       "bad": "I have seen that movie last week.",
+       "good": "I saw that movie last week.",
+       "why": "last week → past simple, not have + V3.",
+       "k": "present perfect"
+      },
+      {
+       "bad": "She has lived here since three years.",
+       "good": "She has lived here for three years.",
+       "why": "three years is a length of time → for.",
+       "k": "since / for"
+      },
+      {
+       "bad": "He hasn't finish his lunch yet.",
+       "good": "He hasn't finished his lunch yet.",
+       "why": "After hasn't, use V3.",
+       "k": "yet"
+      },
+      {
+       "bad": "I have already did my homework.",
+       "good": "I have already done my homework.",
+       "why": "have + V3: do → did → done.",
+       "k": "already"
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "title": "Extra: Word order",
+     "items": [
+      {
+       "chunks": [
+        "When the phone rang,",
+        "I",
+        "was taking",
+        "a shower"
+       ],
+       "ans": "When the phone rang, I was taking a shower.",
+       "k": "was …ing when …"
+      },
+      {
+       "chunks": [
+        "Have you",
+        "ever",
+        "lost",
+        "your keys"
+       ],
+       "ans": "Have you ever lost your keys?",
+       "k": "Have you ever …?"
+      },
+      {
+       "chunks": [
+        "My brother",
+        "watched",
+        "two movies",
+        "last night"
+       ],
+       "ans": "My brother watched two movies last night.",
+       "k": "past simple"
+      }
+     ]
+    },
+    {
+     "type": "trans",
+     "title": "Extra: Write it in English",
+     "items": [
+      {
+       "zh": "我昨天晚上八點正在寫功課。",
+       "hint": "was doing",
+       "en": "I was doing my homework at eight last night.",
+       "alt": [
+        "At eight last night, I was doing my homework.",
+        "I was doing my homework at 8 p.m. last night."
+       ],
+       "k": "past continuous"
+      },
+      {
+       "zh": "我哥哥每天騎腳踏車上學。",
+       "hint": "rides, every day",
+       "en": "My brother rides his bike to school every day.",
+       "alt": [
+        "My brother rides a bike to school every day.",
+        "My brother goes to school by bike every day."
+       ],
+       "k": "present simple"
+      },
+      {
+       "zh": "我們下星期要去台中。",
+       "hint": "will / be going to",
+       "en": "We will go to Taichung next week.",
+       "alt": [
+        "We are going to go to Taichung next week.",
+        "We're going to Taichung next week."
+       ],
+       "k": "will"
+      }
+     ]
+    },
+    {
      "type": "cloze",
      "title": "Cloze",
      "swap": true,
@@ -747,7 +1011,7 @@
     }
    ],
    "guide": {
-    "do": "Start with “Last week's tenses”: students find the time word first, then choose. Then the dialogue questions. For word order and translation, they write on Handout Part 3 before you show the answer.",
+    "do": "Required first: “Last week's tenses”, then Dialogue, Word order and translation (students write on Handout Part 3). Then the Extra activities as time allows; when time is up, tap 5 Duel on the top bar to move on. Students choose silently first, then show 1–4 fingers.",
     "say": [
      "Read the line after the blank first.",
      "Is there a time word? Yesterday, last …, at eight …?",
