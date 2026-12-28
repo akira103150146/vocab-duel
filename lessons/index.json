@@ -30,16 +30,6 @@
   "minutes": 60
  },
  {
-  "id": "2026-12-28-lights-out",
-  "class": "mon-beginner",
-  "date": "2026-12-28",
-  "title": "When the Lights Went Out",
-  "exam": "tcte",
-  "focus": "past continuous + present perfect",
-  "words": 14,
-  "minutes": 60
- },
- {
   "id": "2027-01-18-night-market",
   "class": "mon-beginner",
   "date": "2027-01-18",
@@ -47,6 +37,16 @@
   "exam": "tcte",
   "focus": "past tense",
   "words": 12,
+  "minutes": 60
+ },
+ {
+  "id": "2026-12-28-lights-out",
+  "class": "mon-beginner",
+  "date": "2026-12-28",
+  "title": "When the Lights Went Out",
+  "exam": "tcte",
+  "focus": "past continuous + present perfect",
+  "words": 14,
   "minutes": 60
  }
 ]

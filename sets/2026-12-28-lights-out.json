@@ -206,6 +206,46 @@
     "seeing"
    ],
    "note": "see → saw → seen；has 後面用 V3"
+  },
+  {
+   "q": "Every morning, my mom ___ breakfast for us. She is in the kitchen now. (make)",
+   "ans": "makes",
+   "wrong": [
+    "made",
+    "make",
+    "will make"
+   ],
+   "note": "every morning＋現在 → makes（三單）"
+  },
+  {
+   "q": "I ___ my keys yesterday, but I found them later. (lose)",
+   "ans": "lost",
+   "wrong": [
+    "lose",
+    "will lose",
+    "have lost"
+   ],
+   "note": "yesterday → 過去式 lost"
+  },
+  {
+   "q": "We ___ Grandma next weekend. (visit)",
+   "ans": "will visit",
+   "wrong": [
+    "visited",
+    "visit",
+    "have visited"
+   ],
+   "note": "next weekend → will＋原形"
+  },
+  {
+   "q": "Did you ___ the news last night? (hear)",
+   "ans": "hear",
+   "wrong": [
+    "heard",
+    "hears",
+    "will hear"
+   ],
+   "note": "Did 後面用原形"
   }
  ],
  "poly": [],

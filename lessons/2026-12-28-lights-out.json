@@ -8,195 +8,1135 @@
  "focus": "past continuous + present perfect",
  "goal": "Say what you were doing when something happened, and ask a friend “Have you ever …?”",
  "words": [
-  {"w": "happen", "pos": "v", "zh": "發生", "pic": "❓💥", "def": "to take place, often when no one planned it", "ex": "What happened when the lights went out?", "forms": "happen – happened – happened"},
-  {"w": "break", "pos": "v", "zh": "打破；弄斷", "pic": "💔", "def": "to make something go into pieces or stop working", "ex": "I have never broken a window.", "forms": "break – broke – broken"},
-  {"w": "lose", "pos": "v", "zh": "遺失；弄丟", "pic": "🔍", "def": "to not be able to find something", "ex": "Have you ever lost your phone?", "forms": "lose – lost – lost"},
-  {"w": "fall", "pos": "v", "zh": "掉落；跌倒", "pic": "🍂", "def": "to go down to the ground by accident", "ex": "I was running to school when I fell.", "forms": "fall – fell – fallen"},
-  {"w": "see", "pos": "v", "zh": "看見", "pic": "👀", "def": "to notice something with your eyes", "ex": "Have you ever seen a typhoon this big?", "forms": "see – saw – seen"},
-  {"w": "eat", "pos": "v", "zh": "吃", "pic": "🍙", "def": "to have food", "ex": "I have never eaten stinky tofu.", "forms": "eat – ate – eaten"},
-  {"w": "ride", "pos": "v", "zh": "騎", "pic": "🐴", "def": "to sit on a bike or a horse and make it move", "ex": "Have you ever ridden a horse?", "forms": "ride – rode – ridden"},
-  {"w": "take a shower", "pos": "v", "zh": "洗澡（淋浴）", "pic": "🚿", "def": "to wash your body under running water", "ex": "I was taking a shower when the lights went out.", "forms": "take – took – taken"},
-  {"w": "storm", "pos": "n", "zh": "暴風雨", "pic": "⛈️", "def": "very bad weather with strong wind and heavy rain", "ex": "There was a big storm last night."},
-  {"w": "candle", "pos": "n", "zh": "蠟燭", "pic": "🕯️", "def": "a thing that gives a small light when you burn it", "ex": "There were six candles on the birthday cake."},
-  {"w": "flashlight", "pos": "n", "zh": "手電筒", "pic": "🔦", "def": "a small light that you hold in your hand", "ex": "I looked for my flashlight under the bed."},
-  {"w": "dark", "pos": "adj", "zh": "黑暗的", "pic": "🌑", "def": "with little or no light", "ex": "It was so dark that I couldn’t see anything."},
-  {"w": "scared", "pos": "adj", "zh": "害怕的", "pic": "😱", "def": "afraid of something", "ex": "My little brother was scared of the storm."},
-  {"w": "suddenly", "pos": "adv", "zh": "突然", "pic": "⚡", "def": "very quickly, when you do not expect it", "ex": "Suddenly, the lights went out."}
+  {
+   "w": "happen",
+   "pos": "v",
+   "zh": "發生",
+   "pic": "❓💥",
+   "def": "to take place, often when no one planned it",
+   "ex": "What happened when the lights went out?",
+   "forms": "happen – happened – happened"
+  },
+  {
+   "w": "break",
+   "pos": "v",
+   "zh": "打破；弄斷",
+   "pic": "💔",
+   "def": "to make something go into pieces or stop working",
+   "ex": "I have never broken a window.",
+   "forms": "break – broke – broken"
+  },
+  {
+   "w": "lose",
+   "pos": "v",
+   "zh": "遺失；弄丟",
+   "pic": "🔍",
+   "def": "to not be able to find something",
+   "ex": "Have you ever lost your phone?",
+   "forms": "lose – lost – lost"
+  },
+  {
+   "w": "fall",
+   "pos": "v",
+   "zh": "掉落；跌倒",
+   "pic": "🍂",
+   "def": "to go down to the ground by accident",
+   "ex": "I was running to school when I fell.",
+   "forms": "fall – fell – fallen"
+  },
+  {
+   "w": "see",
+   "pos": "v",
+   "zh": "看見",
+   "pic": "👀",
+   "def": "to notice something with your eyes",
+   "ex": "Have you ever seen a typhoon this big?",
+   "forms": "see – saw – seen"
+  },
+  {
+   "w": "eat",
+   "pos": "v",
+   "zh": "吃",
+   "pic": "🍙",
+   "def": "to have food",
+   "ex": "I have never eaten stinky tofu.",
+   "forms": "eat – ate – eaten"
+  },
+  {
+   "w": "ride",
+   "pos": "v",
+   "zh": "騎",
+   "pic": "🐴",
+   "def": "to sit on a bike or a horse and make it move",
+   "ex": "Have you ever ridden a horse?",
+   "forms": "ride – rode – ridden"
+  },
+  {
+   "w": "take a shower",
+   "pos": "v",
+   "zh": "洗澡（淋浴）",
+   "pic": "🚿",
+   "def": "to wash your body under running water",
+   "ex": "I was taking a shower when the lights went out.",
+   "forms": "take – took – taken"
+  },
+  {
+   "w": "storm",
+   "pos": "n",
+   "zh": "暴風雨",
+   "pic": "⛈️",
+   "def": "very bad weather with strong wind and heavy rain",
+   "ex": "There was a big storm last night."
+  },
+  {
+   "w": "candle",
+   "pos": "n",
+   "zh": "蠟燭",
+   "pic": "🕯️",
+   "def": "a thing that gives a small light when you burn it",
+   "ex": "There were six candles on the birthday cake."
+  },
+  {
+   "w": "flashlight",
+   "pos": "n",
+   "zh": "手電筒",
+   "pic": "🔦",
+   "def": "a small light that you hold in your hand",
+   "ex": "I looked for my flashlight under the bed."
+  },
+  {
+   "w": "dark",
+   "pos": "adj",
+   "zh": "黑暗的",
+   "pic": "🌑",
+   "def": "with little or no light",
+   "ex": "It was so dark that I couldn’t see anything."
+  },
+  {
+   "w": "scared",
+   "pos": "adj",
+   "zh": "害怕的",
+   "pic": "😱",
+   "def": "afraid of something",
+   "ex": "My little brother was scared of the storm."
+  },
+  {
+   "w": "suddenly",
+   "pos": "adv",
+   "zh": "突然",
+   "pic": "⚡",
+   "def": "very quickly, when you do not expect it",
+   "ex": "Suddenly, the lights went out."
+  }
  ],
  "patterns": [
-  {"p": "What were you doing when …? – I was …ing.", "zh": "…的時候你正在做什麼？（過去進行式）"},
-  {"p": "Have you ever + V3? – Yes, I have. / No, I haven’t. I’ve never …", "zh": "你曾經…過嗎？（現在完成式：經驗）"},
-  {"p": "When did you …? – I … last year.", "zh": "說了「有」之後問什麼時候 → 改用過去式"}
+  {
+   "p": "What were you doing when …? – I was …ing.",
+   "zh": "…的時候你正在做什麼？（過去進行式）"
+  },
+  {
+   "p": "Have you ever + V3? – Yes, I have. / No, I haven’t. I’ve never …",
+   "zh": "你曾經…過嗎？（現在完成式：經驗）"
+  },
+  {
+   "p": "When did you …? – I … last year.",
+   "zh": "說了「有」之後問什麼時候 → 改用過去式"
+  }
  ],
  "steps": [
   {
-   "key": "warm", "min": 5,
+   "key": "warm",
+   "min": 5,
    "acts": [
-    {"type": "flip", "title": "From last time", "ask": "Say the past form!", "items": []},
-    {"type": "flip", "title": "Which question word?", "ask": "Read the answer. Which question word fits?", "items": [
-     {"front": "___ did you go with? – My cousin.", "back": "Who", "zh": "誰"},
-     {"front": "___ did you eat? – Beef noodles.", "back": "What", "zh": "什麼"},
-     {"front": "___ did you get home? – At nine.", "back": "When", "zh": "什麼時候"},
-     {"front": "___ were you last night? – At the library.", "back": "Where", "zh": "哪裡"},
-     {"front": "___ were you late? – Because it rained.", "back": "Why", "zh": "為什麼"},
-     {"front": "___ did you get there? – By bus.", "back": "How", "zh": "怎麼（方法）"},
-     {"front": "___ was the movie? – It was great!", "back": "How", "zh": "如何（感覺）"},
-     {"front": "___ were you doing at eight? – I was watching TV.", "back": "What", "zh": "正在做什麼"}]},
-    {"type": "drill", "title": "Key words to questions", "t": "kw", "p": "w1", "how": "Look at the key words and ask a full question. Then a friend answers it.", "swap": true}
+    {
+     "type": "flip",
+     "title": "From last time",
+     "ask": "Say the past form!",
+     "items": []
+    },
+    {
+     "type": "flip",
+     "title": "Which question word?",
+     "ask": "Read the answer. Which question word fits?",
+     "items": [
+      {
+       "front": "___ did you go with? – My cousin.",
+       "back": "Who",
+       "zh": "誰"
+      },
+      {
+       "front": "___ did you eat? – Beef noodles.",
+       "back": "What",
+       "zh": "什麼"
+      },
+      {
+       "front": "___ did you get home? – At nine.",
+       "back": "When",
+       "zh": "什麼時候"
+      },
+      {
+       "front": "___ were you last night? – At the library.",
+       "back": "Where",
+       "zh": "哪裡"
+      },
+      {
+       "front": "___ were you late? – Because it rained.",
+       "back": "Why",
+       "zh": "為什麼"
+      },
+      {
+       "front": "___ did you get there? – By bus.",
+       "back": "How",
+       "zh": "怎麼（方法）"
+      },
+      {
+       "front": "___ was the movie? – It was great!",
+       "back": "How",
+       "zh": "如何（感覺）"
+      },
+      {
+       "front": "___ were you doing at eight? – I was watching TV.",
+       "back": "What",
+       "zh": "正在做什麼"
+      }
+     ]
+    },
+    {
+     "type": "drill",
+     "title": "Key words to questions",
+     "t": "kw",
+     "p": "w1",
+     "how": "Look at the key words and ask a full question. Then a friend answers it.",
+     "swap": true
+    }
    ],
    "guide": {
     "do": "Read the answer on the card. Students say the question word first, then the whole question. Then they ask a partner the same question with a new answer.",
-    "say": ["Listen to the answer. Who, what, when, where, why or how?", "Now say the whole question.", "Ask your partner. Use your own answer."],
+    "say": [
+     "Listen to the answer. Who, what, when, where, why or how?",
+     "Now say the whole question.",
+     "Ask your partner. Use your own answer."
+    ],
     "watch": "This is the 5W+1H review you started last time. Let students who need more help say just the question word first; then say the whole question together. The last card (“What were you doing …?”) leads into today’s new grammar.",
-    "exam": "In the dialogue part, students often see B’s answer and must choose A’s question. The answer tells you the question word: a time → When, a place → Where, a reason → Why."}
+    "exam": "In the dialogue part, students often see B’s answer and must choose A’s question. The answer tells you the question word: a time → When, a place → Where, a reason → Why."
+   }
   },
   {
-   "key": "words", "min": 10,
+   "key": "words",
+   "min": 10,
    "acts": [
-    {"type": "forms", "title": "Chant the three forms", "groups": [
-     {"name": "The third form ends in -en", "words": ["break", "eat", "fall", "ride", "take a shower"], "say": "break, broke, broken. eat, ate, eaten. fall, fell, fallen. ride, rode, ridden. take, took, taken."},
-     {"name": "The past and the third form are the same", "words": ["lose", "happen"]},
-     {"name": "Careful: saw is the past, seen is the third form", "words": ["see"], "say": "see, saw, seen. I saw it yesterday. I have seen it before."}]},
-    {"type": "words", "title": "Word cards"},
-    {"type": "match", "title": "Matching", "swap": true}
+    {
+     "type": "forms",
+     "title": "Chant the three forms",
+     "groups": [
+      {
+       "name": "The third form ends in -en",
+       "words": [
+        "break",
+        "eat",
+        "fall",
+        "ride",
+        "take a shower"
+       ],
+       "say": "break, broke, broken. eat, ate, eaten. fall, fell, fallen. ride, rode, ridden. take, took, taken."
+      },
+      {
+       "name": "The past and the third form are the same",
+       "words": [
+        "lose",
+        "happen"
+       ]
+      },
+      {
+       "name": "Careful: saw is the past, seen is the third form",
+       "words": [
+        "see"
+       ],
+       "say": "see, saw, seen. I saw it yesterday. I have seen it before."
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Word cards"
+    },
+    {
+     "type": "match",
+     "title": "Matching",
+     "swap": true
+    }
    ],
    "guide": {
     "do": "Chant the three forms together: first read, then cover the third form and say it. Then show the word cards: picture first, students guess, everyone repeats the word and the example twice.",
-    "say": ["Read all three forms.", "Now I hide the third one. Say it!", "Have you ever …? Use the third form."],
+    "say": [
+     "Read all three forms.",
+     "Now I hide the third one. Say it!",
+     "Have you ever …? Use the third form."
+    ],
     "watch": "The third form (V3) is new for some students. Write on the board: Have you ever + V3? Students often say “Have you ever eat …?” or “I have saw …”. Point to the third column.",
-    "exam": "Verb forms are tested in the cloze part, and a wrong verb form loses points in the translation. saw / seen and ate / eaten are the most common mistakes."}
+    "exam": "Verb forms are tested in the cloze part, and a wrong verb form loses points in the translation. saw / seen and ate / eaten are the most common mistakes."
+   }
   },
   {
-   "key": "say", "min": 20,
+   "key": "say",
+   "min": 20,
    "acts": [
-    {"type": "role", "title": "Ask and answer", "scenes": [
-     {"title": "When the lights went out", "a": "You", "b": "Your friend",
-      "lines": [["b", "There was a big storm last night. What were you doing when the lights went out?"], ["a", "I was [[taking a shower]]."], ["b", "Oh no! What did you do then?"], ["a", "I [[looked for my flashlight]]. What about you?"], ["b", "I was [[playing a game]] with my brother. He was [[scared]]!"]],
-      "ideas": ["eating dinner", "doing my homework", "watching TV", "sleeping", "found a candle", "called my mom", "went to bed", "so happy"]},
-     {"title": "Have you ever …?", "a": "You", "b": "Your friend",
-      "lines": [["a", "Have you ever [[ridden a horse]]?"], ["b", "Yes, I have."], ["a", "Really? When did you [[ride]] one?"], ["b", "I [[rode]] one [[last summer]]."], ["a", "How was it?"], ["b", "It was [[scary]], but fun! Have you ever [[ridden a horse]]?"], ["a", "No, I haven’t. I’ve never [[ridden]] one."]],
-      "ideas": ["eaten stinky tofu → eat → ate", "lost your phone → lose → lost", "broken a bone → break → broke", "fallen off a bike → fall → fell", "seen a ghost → see → saw", "two years ago", "great", "terrible"]}]},
-    {"type": "keep", "title": "Keep it going", "swap": true, "items": [
-     {"line": "I was sleeping when the earthquake happened.", "react": "Oh no!", "ask": "What did you do?"},
-     {"line": "I was riding my bike when it started to rain.", "react": "Oh no!", "ask": "Where were you going?"},
-     {"line": "I have never eaten stinky tofu.", "react": "Really?", "ask": "Do you want to try it?"},
-     {"line": "I have lost my phone three times.", "react": "Wow!", "ask": "Where did you lose it?"},
-     {"line": "I have seen a ghost!", "react": "No way!", "ask": "When did you see it?"}]},
-    {"type": "chain", "title": "Story chain", "swap": true, "items": [
-     {"pic": "🌙📚", "verb": "do", "model": "Last night, Amy was doing her homework."},
-     {"pic": "⛈️", "verb": "rain", "model": "It was raining hard outside."},
-     {"pic": "⚡🌑", "verb": "go out", "model": "Suddenly, the lights went out."},
-     {"pic": "😱", "verb": "be", "model": "Amy was scared."},
-     {"pic": "🔦❓", "verb": "look for", "model": "She looked for her flashlight, but she couldn’t find it."},
-     {"pic": "👨🕯️", "verb": "come in", "model": "Then her dad came in with a candle."}]}
+    {
+     "type": "role",
+     "title": "Ask and answer",
+     "scenes": [
+      {
+       "title": "When the lights went out",
+       "a": "You",
+       "b": "Your friend",
+       "lines": [
+        [
+         "b",
+         "There was a big storm last night. What were you doing when the lights went out?"
+        ],
+        [
+         "a",
+         "I was [[taking a shower]]."
+        ],
+        [
+         "b",
+         "Oh no! What did you do then?"
+        ],
+        [
+         "a",
+         "I [[looked for my flashlight]]. What about you?"
+        ],
+        [
+         "b",
+         "I was [[playing a game]] with my brother. He was [[scared]]!"
+        ]
+       ],
+       "ideas": [
+        "eating dinner",
+        "doing my homework",
+        "watching TV",
+        "sleeping",
+        "found a candle",
+        "called my mom",
+        "went to bed",
+        "so happy"
+       ]
+      },
+      {
+       "title": "Have you ever …?",
+       "a": "You",
+       "b": "Your friend",
+       "lines": [
+        [
+         "a",
+         "Have you ever [[ridden a horse]]?"
+        ],
+        [
+         "b",
+         "Yes, I have."
+        ],
+        [
+         "a",
+         "Really? When did you [[ride]] one?"
+        ],
+        [
+         "b",
+         "I [[rode]] one [[last summer]]."
+        ],
+        [
+         "a",
+         "How was it?"
+        ],
+        [
+         "b",
+         "It was [[scary]], but fun! Have you ever [[ridden a horse]]?"
+        ],
+        [
+         "a",
+         "No, I haven’t. I’ve never [[ridden]] one."
+        ]
+       ],
+       "ideas": [
+        "eaten stinky tofu → eat → ate",
+        "lost your phone → lose → lost",
+        "broken a bone → break → broke",
+        "fallen off a bike → fall → fell",
+        "seen a ghost → see → saw",
+        "two years ago",
+        "great",
+        "terrible"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "keep",
+     "title": "Keep it going",
+     "swap": true,
+     "items": [
+      {
+       "line": "I was sleeping when the earthquake happened.",
+       "react": "Oh no!",
+       "ask": "What did you do?"
+      },
+      {
+       "line": "I was riding my bike when it started to rain.",
+       "react": "Oh no!",
+       "ask": "Where were you going?"
+      },
+      {
+       "line": "I have never eaten stinky tofu.",
+       "react": "Really?",
+       "ask": "Do you want to try it?"
+      },
+      {
+       "line": "I have lost my phone three times.",
+       "react": "Wow!",
+       "ask": "Where did you lose it?"
+      },
+      {
+       "line": "I have seen a ghost!",
+       "react": "No way!",
+       "ask": "When did you see it?"
+      }
+     ]
+    },
+    {
+     "type": "chain",
+     "title": "Story chain",
+     "swap": true,
+     "items": [
+      {
+       "pic": "🌙📚",
+       "verb": "do",
+       "model": "Last night, Amy was doing her homework."
+      },
+      {
+       "pic": "⛈️",
+       "verb": "rain",
+       "model": "It was raining hard outside."
+      },
+      {
+       "pic": "⚡🌑",
+       "verb": "go out",
+       "model": "Suddenly, the lights went out."
+      },
+      {
+       "pic": "😱",
+       "verb": "be",
+       "model": "Amy was scared."
+      },
+      {
+       "pic": "🔦❓",
+       "verb": "look for",
+       "model": "She looked for her flashlight, but she couldn’t find it."
+      },
+      {
+       "pic": "👨🕯️",
+       "verb": "come in",
+       "model": "Then her dad came in with a candle."
+      }
+     ]
+    }
    ],
    "guide": {
     "do": "Read scene 1 together once, then act it with one student. In pairs, students change the red words. Then scene 2: students ask three “Have you ever …?” questions. If the answer is yes, they ask “When did you …?” Swap partners.",
-    "say": ["What were you doing at eight last night?", "Ask your partner three Have you ever questions.", "Yes? Then ask: When did you …?"],
+    "say": [
+     "What were you doing at eight last night?",
+     "Ask your partner three Have you ever questions.",
+     "Yes? Then ask: When did you …?"
+    ],
     "watch": "Seat the students who need more help near your desk. Pair a stronger student with one who needs more help: the helper may say the first word, not the whole sentence. Write down two mistakes and fix them at the end, for example “I was take a shower” (needs -ing) and “I have seen it yesterday” (with yesterday, use the past: I saw it yesterday).",
-    "exam": "The dialogue part often tests Have you ever …? – Yes, I have / No, I haven’t, and the change to the past tense when a time is given (When did you …?)."}
+    "exam": "The dialogue part often tests Have you ever …? – Yes, I have / No, I haven’t, and the change to the past tense when a time is given (When did you …?)."
+   }
   },
   {
-   "key": "exam", "min": 15,
+   "key": "exam",
+   "min": 15,
    "acts": [
-    {"type": "mc", "title": "Dialogue", "items": [
-     {"q": "A: What were you doing at nine last night?\nB: ___", "ans": "I was watching TV with my sister.", "wrong": ["I watch TV with my sister every day.", "I will watch TV with my sister.", "Yes, I was with my sister."], "why": "What were you doing at …? asks about one time in the past → was + V-ing.", "k": "What were you doing …?"},
-     {"q": "A: Have you ever tried stinky tofu?\nB: ___\nA: How was it?", "ans": "Yes, I have. I tried it last year.", "wrong": ["No, I haven’t. I don’t like the smell.", "Yes, I do. I eat it every day.", "No, I didn’t. I was too busy."], "why": "Read the next line: “How was it?” means B has tried it. Have you …? → Yes, I have.", "k": "Have you ever …?"},
-     {"q": "A: Why didn’t you answer my call last night?\nB: Sorry. ___", "ans": "I was taking a shower.", "wrong": ["I take a shower.", "I will take a shower.", "I have a shower every day."], "why": "At the time of the call, B was in the middle of something → was taking.", "k": "take a shower"},
-     {"q": "A: ___\nB: It happened at about ten. I was already in bed.", "ans": "When did the earthquake happen?", "wrong": ["Where did the earthquake happen?", "Have you ever felt an earthquake?", "Why were you in bed?"], "why": "B gives a time (at about ten) → When.", "k": "When did …?"},
-     {"q": "A: I lost my wallet at the train station.\nB: ___\nA: Yes. A kind man found it for me.", "ans": "Did you get it back?", "wrong": ["Where were you going?", "Have you ever lost your phone?", "What did you buy there?"], "why": "Read the next line: “Yes … found it for me” answers a Yes/No question about getting the wallet back.", "k": "lose"}]},
-    {"type": "order", "title": "Put the words in order", "items": [
-     {"chunks": ["What", "were you", "doing", "at eight last night"], "ans": "What were you doing at eight last night?", "k": "What were you doing …?"},
-     {"chunks": ["Have you", "ever", "eaten", "stinky tofu"], "ans": "Have you ever eaten stinky tofu?", "k": "Have you ever …?"},
-     {"chunks": ["My sister", "has never", "ridden", "a bike"], "ans": "My sister has never ridden a bike.", "k": "ride"}]},
-    {"type": "trans", "title": "Write it in English", "items": [
-     {"zh": "昨晚停電的時候，我正在洗澡。", "hint": "was taking, when the lights went out", "en": "I was taking a shower when the lights went out last night.", "alt": ["When the lights went out last night, I was taking a shower.", "Last night, when the lights went out, I was taking a shower.", "I was taking a shower when the power went out last night."], "k": "take a shower"},
-     {"zh": "你曾經弄丟過手機嗎？", "hint": "Have you ever", "en": "Have you ever lost your phone?", "alt": ["Have you ever lost your cell phone?"], "k": "lose"}]},
-    {"type": "cloze", "title": "Cloze", "swap": true,
+    {
+     "type": "mc",
+     "title": "Last week's tenses",
+     "items": [
+      {
+       "q": "My dad ___ to work by bus every day, but today he is driving.",
+       "ans": "goes",
+       "wrong": [
+        "went",
+        "will go",
+        "has gone"
+       ],
+       "why": "every day → a habit now → goes (he + -es).",
+       "k": "present simple"
+      },
+      {
+       "q": "We ___ our grandparents last Sunday.",
+       "ans": "visited",
+       "wrong": [
+        "visit",
+        "will visit",
+        "have visited"
+       ],
+       "why": "last Sunday → past → visited. Not have visited: there is a past time word.",
+       "k": "past simple"
+      },
+      {
+       "q": "I ___ you tomorrow. I promise!",
+       "ans": "will call",
+       "wrong": [
+        "called",
+        "call",
+        "was calling"
+       ],
+       "why": "tomorrow → future → will + base verb.",
+       "k": "will"
+      },
+      {
+       "q": "A: ___ you see the fireworks last night?\nB: Yes, I did. They were beautiful!",
+       "ans": "Did",
+       "wrong": [
+        "Do",
+        "Have",
+        "Will"
+       ],
+       "why": "last night + “Yes, I did.” → Did + base verb.",
+       "k": "Did …?"
+      },
+      {
+       "q": "When I was a child, I ___ in Tainan. Now I live in Huwei.",
+       "ans": "lived",
+       "wrong": [
+        "live",
+        "will live",
+        "have lived"
+       ],
+       "why": "When I was a child → past → lived.",
+       "k": "past simple"
+      },
+      {
+       "q": "She ___ coffee. She only drinks tea.",
+       "ans": "doesn't drink",
+       "wrong": [
+        "don't drink",
+        "didn't drink",
+        "not drink"
+       ],
+       "why": "A fact now, she → doesn't + base verb.",
+       "k": "present simple"
+      },
+      {
+       "q": "Look at those dark clouds! It ___ soon.",
+       "ans": "is going to rain",
+       "wrong": [
+        "rained",
+        "rains",
+        "has rained"
+       ],
+       "why": "We can see it coming → be going to.",
+       "k": "be going to"
+      },
+      {
+       "q": "Next week, my class ___ a trip to Kenting.",
+       "ans": "will take",
+       "wrong": [
+        "took",
+        "has taken",
+        "was taking"
+       ],
+       "why": "next week → future → will + base verb.",
+       "k": "will"
+      }
+     ]
+    },
+    {
+     "type": "mc",
+     "title": "Dialogue",
+     "items": [
+      {
+       "q": "A: What were you doing at nine last night?\nB: ___",
+       "ans": "I was watching TV with my sister.",
+       "wrong": [
+        "I watch TV with my sister every day.",
+        "I will watch TV with my sister.",
+        "Yes, I was with my sister."
+       ],
+       "why": "What were you doing at …? asks about one time in the past → was + V-ing.",
+       "k": "What were you doing …?"
+      },
+      {
+       "q": "A: Have you ever tried stinky tofu?\nB: ___\nA: How was it?",
+       "ans": "Yes, I have. I tried it last year.",
+       "wrong": [
+        "No, I haven’t. I don’t like the smell.",
+        "Yes, I do. I eat it every day.",
+        "No, I didn’t. I was too busy."
+       ],
+       "why": "Read the next line: “How was it?” means B has tried it. Have you …? → Yes, I have.",
+       "k": "Have you ever …?"
+      },
+      {
+       "q": "A: Why didn’t you answer my call last night?\nB: Sorry. ___",
+       "ans": "I was taking a shower.",
+       "wrong": [
+        "I take a shower.",
+        "I will take a shower.",
+        "I have a shower every day."
+       ],
+       "why": "At the time of the call, B was in the middle of something → was taking.",
+       "k": "take a shower"
+      },
+      {
+       "q": "A: ___\nB: It happened at about ten. I was already in bed.",
+       "ans": "When did the earthquake happen?",
+       "wrong": [
+        "Where did the earthquake happen?",
+        "Have you ever felt an earthquake?",
+        "Why were you in bed?"
+       ],
+       "why": "B gives a time (at about ten) → When.",
+       "k": "When did …?"
+      },
+      {
+       "q": "A: I lost my wallet at the train station.\nB: ___\nA: Yes. A kind man found it for me.",
+       "ans": "Did you get it back?",
+       "wrong": [
+        "Where were you going?",
+        "Have you ever lost your phone?",
+        "What did you buy there?"
+       ],
+       "why": "Read the next line: “Yes … found it for me” answers a Yes/No question about getting the wallet back.",
+       "k": "lose"
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "chunks": [
+        "What",
+        "were you",
+        "doing",
+        "at eight last night"
+       ],
+       "ans": "What were you doing at eight last night?",
+       "k": "What were you doing …?"
+      },
+      {
+       "chunks": [
+        "Have you",
+        "ever",
+        "eaten",
+        "stinky tofu"
+       ],
+       "ans": "Have you ever eaten stinky tofu?",
+       "k": "Have you ever …?"
+      },
+      {
+       "chunks": [
+        "My sister",
+        "has never",
+        "ridden",
+        "a bike"
+       ],
+       "ans": "My sister has never ridden a bike.",
+       "k": "ride"
+      }
+     ]
+    },
+    {
+     "type": "trans",
+     "title": "Write it in English",
+     "items": [
+      {
+       "zh": "昨晚停電的時候，我正在洗澡。",
+       "hint": "was taking, when the lights went out",
+       "en": "I was taking a shower when the lights went out last night.",
+       "alt": [
+        "When the lights went out last night, I was taking a shower.",
+        "Last night, when the lights went out, I was taking a shower.",
+        "I was taking a shower when the power went out last night."
+       ],
+       "k": "take a shower"
+      },
+      {
+       "zh": "你曾經弄丟過手機嗎？",
+       "hint": "Have you ever",
+       "en": "Have you ever lost your phone?",
+       "alt": [
+        "Have you ever lost your cell phone?"
+       ],
+       "k": "lose"
+      }
+     ]
+    },
+    {
+     "type": "cloze",
+     "title": "Cloze",
+     "swap": true,
      "text": "Last Friday, there was a big storm in Yunlin. At eight, Tom (1) dinner with his family. Suddenly, the lights went out. It was so (2) that Tom couldn’t see his food. His little sister was (3), so she started to cry. Tom found a (4) and turned it on. “Don’t worry,” he said. “I (5) a storm like this before. The lights will come back soon.”",
      "items": [
-      {"ans": "was eating", "wrong": ["eats", "has eaten", "will eat"], "why": "At eight + something suddenly happened → was eating.", "k": "eat"},
-      {"ans": "dark", "wrong": ["bright", "quiet", "cheap"], "why": "No lights → he couldn’t see.", "k": "dark"},
-      {"ans": "scared", "wrong": ["happy", "bright", "lucky"], "why": "She started to cry.", "k": "scared"},
-      {"ans": "flashlight", "wrong": ["candle", "storm", "shower"], "why": "You turn on a flashlight. You do not turn on a candle.", "k": "flashlight"},
-      {"ans": "have seen", "wrong": ["see", "was seeing", "will see"], "why": "before → experience → have + V3.", "k": "see"}]},
-    {"type": "drill", "title": "Choose the third form", "t": "pp", "p": "w1", "how": "Choose the third form (V3) after have / has. Some cards are passive (be + V3): just look for V3.", "swap": true}
+      {
+       "ans": "was eating",
+       "wrong": [
+        "eats",
+        "has eaten",
+        "will eat"
+       ],
+       "why": "At eight + something suddenly happened → was eating.",
+       "k": "eat"
+      },
+      {
+       "ans": "dark",
+       "wrong": [
+        "bright",
+        "quiet",
+        "cheap"
+       ],
+       "why": "No lights → he couldn’t see.",
+       "k": "dark"
+      },
+      {
+       "ans": "scared",
+       "wrong": [
+        "happy",
+        "bright",
+        "lucky"
+       ],
+       "why": "She started to cry.",
+       "k": "scared"
+      },
+      {
+       "ans": "flashlight",
+       "wrong": [
+        "candle",
+        "storm",
+        "shower"
+       ],
+       "why": "You turn on a flashlight. You do not turn on a candle.",
+       "k": "flashlight"
+      },
+      {
+       "ans": "have seen",
+       "wrong": [
+        "see",
+        "was seeing",
+        "will see"
+       ],
+       "why": "before → experience → have + V3.",
+       "k": "see"
+      }
+     ]
+    },
+    {
+     "type": "drill",
+     "title": "Choose the third form",
+     "t": "pp",
+     "p": "w1",
+     "how": "Choose the third form (V3) after have / has. Some cards are passive (be + V3): just look for V3.",
+     "swap": true
+    },
+    {
+     "type": "drill",
+     "title": "Last week's verbs: mini quiz",
+     "t": "quiz",
+     "p": "w1",
+     "how": "Five mixed questions with last week's 24 verbs: now, past or future. Students show 1 to 4 fingers before you tap.",
+     "swap": true
+    }
    ],
    "guide": {
-    "do": "Students choose silently first, then show 1–4 fingers. Tap the answer most of them chose. For word order and translation, they write on Handout Part 3 before you show the answer.",
-    "say": ["Read the line after the blank first.", "Is there a time word? Yesterday, last …, at eight …?", "Have, has → which form?"],
-    "watch": "Three rules to repeat: at eight / when … → was / were + V-ing. ever / never / before → have + V3. yesterday / last … / ago → past tense, not have + V3.",
-    "exam": "Written part of the exam: word order (6 points) and Chinese-to-English translation (6 points). One missing word or a wrong verb form loses points, so students must write whole sentences."}
+    "do": "Start with “Last week's tenses”: students find the time word first, then choose. Then the dialogue questions. For word order and translation, they write on Handout Part 3 before you show the answer.",
+    "say": [
+     "Read the line after the blank first.",
+     "Is there a time word? Yesterday, last …, at eight …?",
+     "Have, has → which form?"
+    ],
+    "watch": "Five tenses now. Ask: “What is the time word?” every day → goes / does. yesterday, last …, ago → past. tomorrow, next … → will. at eight / when … → was / were + V-ing. ever / never / before → have + V3.",
+    "exam": "Written part of the exam: word order (6 points) and Chinese-to-English translation (6 points). One missing word or a wrong verb form loses points, so students must write whole sentences."
+   }
   },
   {
-   "key": "duel", "min": 10,
+   "key": "duel",
+   "min": 10,
    "acts": [
-    {"type": "duel", "title": "Two teams", "mode": "teams", "n": 12},
-    {"type": "duel", "title": "Beat the boss", "mode": "boss", "n": 12, "swap": true}
+    {
+     "type": "duel",
+     "title": "Two teams",
+     "mode": "teams",
+     "n": 12
+    },
+    {
+     "type": "duel",
+     "title": "Beat the boss",
+     "mode": "boss",
+     "n": 12,
+     "swap": true
+    }
    ],
    "guide": {
     "do": "Two teams take turns. If a team is wrong, the answer is shown and the other team goes next. Mix stronger students and students who need more help in each team.",
-    "say": ["Team Red, your turn!", "Talk to your partner first. Five seconds!"],
+    "say": [
+     "Team Red, your turn!",
+     "Talk to your partner first. Five seconds!"
+    ],
     "watch": "One student may answer everything. Ask a different student to tap each time, and give the quieter students the first turn.",
-    "exam": "Words and verb forms that were wrong today come back in the next warm-up."}
+    "exam": "Words and verb forms that were wrong today come back in the next warm-up."
+   }
   }
  ],
  "duel": {
   "cloze": [
-   {"q": "It was so ___ in the room that I couldn’t find the door.", "ans": "dark", "wrong": ["scared", "full", "cheap"]},
-   {"q": "Please turn on your ___. I can’t see the stairs.", "ans": "flashlight", "wrong": ["candle", "storm", "shower"]},
-   {"q": "My dog is ___ of thunder. It always hides under the bed.", "ans": "scared", "wrong": ["dark", "full", "cheap"]},
-   {"q": "There was a big ___ last night, and many trees fell down.", "ans": "storm", "wrong": ["candle", "flashlight", "shower"]},
-   {"q": "I was reading a book. ___, someone knocked on the door.", "ans": "Suddenly", "wrong": ["Never", "Ever", "Before"]},
-   {"q": "What ___ at school today? Why is everyone so quiet?", "ans": "happened", "wrong": ["lost", "took", "rode"]}
+   {
+    "q": "It was so ___ in the room that I couldn’t find the door.",
+    "ans": "dark",
+    "wrong": [
+     "scared",
+     "full",
+     "cheap"
+    ]
+   },
+   {
+    "q": "Please turn on your ___. I can’t see the stairs.",
+    "ans": "flashlight",
+    "wrong": [
+     "candle",
+     "storm",
+     "shower"
+    ]
+   },
+   {
+    "q": "My dog is ___ of thunder. It always hides under the bed.",
+    "ans": "scared",
+    "wrong": [
+     "dark",
+     "full",
+     "cheap"
+    ]
+   },
+   {
+    "q": "There was a big ___ last night, and many trees fell down.",
+    "ans": "storm",
+    "wrong": [
+     "candle",
+     "flashlight",
+     "shower"
+    ]
+   },
+   {
+    "q": "I was reading a book. ___, someone knocked on the door.",
+    "ans": "Suddenly",
+    "wrong": [
+     "Never",
+     "Ever",
+     "Before"
+    ]
+   },
+   {
+    "q": "What ___ at school today? Why is everyone so quiet?",
+    "ans": "happened",
+    "wrong": [
+     "lost",
+     "took",
+     "rode"
+    ]
+   }
   ],
   "form": [
-   {"q": "I have never ___ a horse. (ride)", "ans": "ridden", "wrong": ["rode", "ride", "riding"], "note": "ride → rode → ridden；have 後面用 V3"},
-   {"q": "Have you ever ___ your phone? (lose)", "ans": "lost", "wrong": ["lose", "losed", "losing"], "note": "lose → lost → lost"},
-   {"q": "At ten last night, I ___ TV. (watch)", "ans": "was watching", "wrong": ["watch", "have watched", "am watching"], "note": "過去某個時間點正在做 → was／were + V-ing"},
-   {"q": "We ___ dinner when the lights went out. (eat)", "ans": "were eating", "wrong": ["was eating", "have eaten", "eat"], "note": "We → were + V-ing"},
-   {"q": "Tom ___ his leg last year. (break)", "ans": "broke", "wrong": ["has broken", "breaks", "broken"], "note": "last year → 過去式，不用 have + V3"},
-   {"q": "She has ___ that movie three times. (see)", "ans": "seen", "wrong": ["saw", "see", "seeing"], "note": "see → saw → seen；has 後面用 V3"}
+   {
+    "q": "I have never ___ a horse. (ride)",
+    "ans": "ridden",
+    "wrong": [
+     "rode",
+     "ride",
+     "riding"
+    ],
+    "note": "ride → rode → ridden；have 後面用 V3"
+   },
+   {
+    "q": "Have you ever ___ your phone? (lose)",
+    "ans": "lost",
+    "wrong": [
+     "lose",
+     "losed",
+     "losing"
+    ],
+    "note": "lose → lost → lost"
+   },
+   {
+    "q": "At ten last night, I ___ TV. (watch)",
+    "ans": "was watching",
+    "wrong": [
+     "watch",
+     "have watched",
+     "am watching"
+    ],
+    "note": "過去某個時間點正在做 → was／were + V-ing"
+   },
+   {
+    "q": "We ___ dinner when the lights went out. (eat)",
+    "ans": "were eating",
+    "wrong": [
+     "was eating",
+     "have eaten",
+     "eat"
+    ],
+    "note": "We → were + V-ing"
+   },
+   {
+    "q": "Tom ___ his leg last year. (break)",
+    "ans": "broke",
+    "wrong": [
+     "has broken",
+     "breaks",
+     "broken"
+    ],
+    "note": "last year → 過去式，不用 have + V3"
+   },
+   {
+    "q": "She has ___ that movie three times. (see)",
+    "ans": "seen",
+    "wrong": [
+     "saw",
+     "see",
+     "seeing"
+    ],
+    "note": "see → saw → seen；has 後面用 V3"
+   },
+   {
+    "q": "Every morning, my mom ___ breakfast for us. She is in the kitchen now. (make)",
+    "ans": "makes",
+    "wrong": [
+     "made",
+     "make",
+     "will make"
+    ],
+    "note": "every morning＋現在 → makes（三單）"
+   },
+   {
+    "q": "I ___ my keys yesterday, but I found them later. (lose)",
+    "ans": "lost",
+    "wrong": [
+     "lose",
+     "will lose",
+     "have lost"
+    ],
+    "note": "yesterday → 過去式 lost"
+   },
+   {
+    "q": "We ___ Grandma next weekend. (visit)",
+    "ans": "will visit",
+    "wrong": [
+     "visited",
+     "visit",
+     "have visited"
+    ],
+    "note": "next weekend → will＋原形"
+   },
+   {
+    "q": "Did you ___ the news last night? (hear)",
+    "ans": "hear",
+    "wrong": [
+     "heard",
+     "hears",
+     "will hear"
+    ],
+    "note": "Did 後面用原形"
+   }
   ],
   "modal": [
-   {"q": "A: Have you ever eaten snake?  B: No, I ___.", "ans": "haven’t", "wrong": ["don’t", "didn’t", "wasn’t"], "note": "Have you …? → Yes, I have.／No, I haven’t.", "k": "Have you ever …?"},
-   {"q": "A: ___ were you doing at seven?  B: I was cooking.", "ans": "What", "wrong": ["Where", "Who", "When"], "note": "問正在做什麼 → What", "k": "What were you doing …?"},
-   {"q": "A: ___ did you see the movie?  B: Last Sunday.", "ans": "When", "wrong": ["What", "Who", "Why"], "note": "回答是時間 → When", "k": "When did …?"},
-   {"q": "I was sleeping ___ the earthquake happened.", "ans": "when", "wrong": ["so", "but", "because"], "note": "正在做某事 ＋ when ＋ 突然發生的事", "k": "was …ing when …"}
+   {
+    "q": "A: Have you ever eaten snake?  B: No, I ___.",
+    "ans": "haven’t",
+    "wrong": [
+     "don’t",
+     "didn’t",
+     "wasn’t"
+    ],
+    "note": "Have you …? → Yes, I have.／No, I haven’t.",
+    "k": "Have you ever …?"
+   },
+   {
+    "q": "A: ___ were you doing at seven?  B: I was cooking.",
+    "ans": "What",
+    "wrong": [
+     "Where",
+     "Who",
+     "When"
+    ],
+    "note": "問正在做什麼 → What",
+    "k": "What were you doing …?"
+   },
+   {
+    "q": "A: ___ did you see the movie?  B: Last Sunday.",
+    "ans": "When",
+    "wrong": [
+     "What",
+     "Who",
+     "Why"
+    ],
+    "note": "回答是時間 → When",
+    "k": "When did …?"
+   },
+   {
+    "q": "I was sleeping ___ the earthquake happened.",
+    "ans": "when",
+    "wrong": [
+     "so",
+     "but",
+     "because"
+    ],
+    "note": "正在做某事 ＋ when ＋ 突然發生的事",
+    "k": "was …ing when …"
+   }
   ]
  },
  "sheet": {
   "bank": {
-   "words": ["broken", "candle", "dark", "eaten", "flashlight", "happened", "lost", "scared", "storm", "suddenly"],
+   "words": [
+    "broken",
+    "candle",
+    "dark",
+    "eaten",
+    "flashlight",
+    "happened",
+    "lost",
+    "scared",
+    "storm",
+    "suddenly"
+   ],
    "items": [
-    {"q": "My sister was only one year old, so there was just one ___ on her birthday cake.", "ans": "candle"},
-    {"q": "My little brother is ___ of big dogs, so he always walks behind me when we see one.", "ans": "scared"},
-    {"q": "I couldn’t find the keys in my bag because it was too ___ outside the house.", "ans": "dark"},
-    {"q": "Grandpa keeps a ___ next to his bed, so he can turn it on and find the bathroom at night.", "ans": "flashlight"},
-    {"q": "The ___ was so strong last night that many trees fell down on the road to school.", "ans": "storm"},
-    {"q": "Everything in the classroom was quiet, and then ___ the baby next door started to cry.", "ans": "suddenly"},
-    {"q": "Have you ever ___ your bus card? I can’t find mine anywhere this morning.", "ans": "lost"},
-    {"q": "“What ___ to your arm?” “I fell off my bike on the way home yesterday.”", "ans": "happened"}]},
+    {
+     "q": "My sister was only one year old, so there was just one ___ on her birthday cake.",
+     "ans": "candle"
+    },
+    {
+     "q": "My little brother is ___ of big dogs, so he always walks behind me when we see one.",
+     "ans": "scared"
+    },
+    {
+     "q": "I couldn’t find the keys in my bag because it was too ___ outside the house.",
+     "ans": "dark"
+    },
+    {
+     "q": "Grandpa keeps a ___ next to his bed, so he can turn it on and find the bathroom at night.",
+     "ans": "flashlight"
+    },
+    {
+     "q": "The ___ was so strong last night that many trees fell down on the road to school.",
+     "ans": "storm"
+    },
+    {
+     "q": "Everything in the classroom was quiet, and then ___ the baby next door started to cry.",
+     "ans": "suddenly"
+    },
+    {
+     "q": "Have you ever ___ your bus card? I can’t find mine anywhere this morning.",
+     "ans": "lost"
+    },
+    {
+     "q": "“What ___ to your arm?” “I fell off my bike on the way home yesterday.”",
+     "ans": "happened"
+    }
+   ]
+  },
   "verbs": {
    "text": "Last Saturday night, my parents and I (1) {watch} a movie at home when a big storm (2) {come}. Suddenly, the lights (3) {go} out. My little sister (4) {start} to cry because she was scared. “Don’t worry,” my dad said. “I (5) {see} many storms like this before.” He (6) {find} a flashlight, and we all (7) {sit} together in the dark. Now my sister always says, “I (8) {never, be} so scared in my life!” But I (9) {love} that night.",
-   "ans": ["were watching", "came", "went", "started", "have seen", "found", "sat", "have never been", "loved"]},
+   "ans": [
+    "were watching",
+    "came",
+    "went",
+    "started",
+    "have seen",
+    "found",
+    "sat",
+    "have never been",
+    "loved"
+   ]
+  },
   "reading": {
    "title": "A Night Without Lights",
    "paras": [
     "Mia lives with her grandma in a small town in Yunlin. Last Thursday, a strong storm came in the evening. At about eight, Mia was doing her math homework in her room, and Grandma was cooking soup in the kitchen.",
     "Suddenly, all the lights went out. The house was very dark, and Mia could hear the wind outside. She was scared, but Grandma was not. “I have seen many storms in my life,” Grandma said. She took a flashlight out of a drawer and found two candles.",
     "They could not watch TV or use the computer, so Grandma told Mia stories about her own childhood. When Grandma was young, her family did not have a TV at all. Every night, they sat outside and looked at the stars. Mia had never heard these stories before, and she loved them.",
-    "The lights came back at eleven, but Mia did not want to turn them on. “Can we turn off all the lights again next Thursday?” she asked. Grandma laughed and said yes."],
+    "The lights came back at eleven, but Mia did not want to turn them on. “Can we turn off all the lights again next Thursday?” she asked. Grandma laughed and said yes."
+   ],
    "items": [
-    {"q": "What was Mia doing when the lights went out?", "ans": "She was doing her homework.", "wrong": ["She was cooking soup.", "She was watching TV.", "She was looking at the stars."], "why": "Paragraph 1: At about eight, Mia was doing her math homework."},
-    {"q": "Why wasn’t Grandma scared?", "ans": "She has seen many storms before.", "wrong": ["She had a new computer.", "She was busy cooking soup.", "The storm was very small."], "why": "Paragraph 2: “I have seen many storms in my life.”"},
-    {"q": "What do we learn about Grandma’s childhood?", "ans": "Her family did not have a TV.", "wrong": ["She lived in a big city.", "She was scared of storms.", "She did math homework every night."], "why": "Paragraph 3"},
-    {"q": "What does Mia want to do next Thursday?", "ans": "Spend another evening without the lights.", "wrong": ["Watch a movie with Grandma.", "Buy more candles at the store.", "Finish her math homework early."], "why": "Paragraph 4: turn off all the lights again"}]},
+    {
+     "q": "What was Mia doing when the lights went out?",
+     "ans": "She was doing her homework.",
+     "wrong": [
+      "She was cooking soup.",
+      "She was watching TV.",
+      "She was looking at the stars."
+     ],
+     "why": "Paragraph 1: At about eight, Mia was doing her math homework."
+    },
+    {
+     "q": "Why wasn’t Grandma scared?",
+     "ans": "She has seen many storms before.",
+     "wrong": [
+      "She had a new computer.",
+      "She was busy cooking soup.",
+      "The storm was very small."
+     ],
+     "why": "Paragraph 2: “I have seen many storms in my life.”"
+    },
+    {
+     "q": "What do we learn about Grandma’s childhood?",
+     "ans": "Her family did not have a TV.",
+     "wrong": [
+      "She lived in a big city.",
+      "She was scared of storms.",
+      "She did math homework every night."
+     ],
+     "why": "Paragraph 3"
+    },
+    {
+     "q": "What does Mia want to do next Thursday?",
+     "ans": "Spend another evening without the lights.",
+     "wrong": [
+      "Watch a movie with Grandma.",
+      "Buy more candles at the store.",
+      "Finish her math homework early."
+     ],
+     "why": "Paragraph 4: turn off all the lights again"
+    }
+   ]
+  },
   "notice": {
    "title": "POWER CUT NOTICE",
-   "lines": ["Sunday, January 3: no power from 9:00 a.m. to 3:00 p.m.", "Area: Main Street, No. 1 – No. 200", "The elevators will not work during this time.", "Please charge your phones before 9:00 a.m.", "Questions? Call the Town Power Office: 05-555-0123"],
+   "lines": [
+    "Sunday, January 3: no power from 9:00 a.m. to 3:00 p.m.",
+    "Area: Main Street, No. 1 – No. 200",
+    "The elevators will not work during this time.",
+    "Please charge your phones before 9:00 a.m.",
+    "Questions? Call the Town Power Office: 05-555-0123"
+   ],
    "items": [
-    {"q": "Ken lives at No. 150, Main Street. When can’t he use the elevator?", "ans": "At 11:00 a.m. on Sunday.", "wrong": ["At 8:00 a.m. on Sunday.", "At 4:00 p.m. on Sunday.", "At 11:00 a.m. on Saturday."], "why": "No power on Sunday from 9:00 a.m. to 3:00 p.m."},
-    {"q": "What should people do before 9:00 a.m.?", "ans": "Charge their phones.", "wrong": ["Call the power office.", "Move to another street.", "Turn off the elevators."], "why": "Please charge your phones before 9:00 a.m."}]}
+    {
+     "q": "Ken lives at No. 150, Main Street. When can’t he use the elevator?",
+     "ans": "At 11:00 a.m. on Sunday.",
+     "wrong": [
+      "At 8:00 a.m. on Sunday.",
+      "At 4:00 p.m. on Sunday.",
+      "At 11:00 a.m. on Saturday."
+     ],
+     "why": "No power on Sunday from 9:00 a.m. to 3:00 p.m."
+    },
+    {
+     "q": "What should people do before 9:00 a.m.?",
+     "ans": "Charge their phones.",
+     "wrong": [
+      "Call the power office.",
+      "Move to another street.",
+      "Turn off the elevators."
+     ],
+     "why": "Please charge your phones before 9:00 a.m."
+    }
+   ]
+  }
  }
 }
