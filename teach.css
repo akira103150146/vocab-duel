@@ -34,23 +34,24 @@ textarea{width:100%;height:150px;font:14px/1.5 monospace;border:1.5px solid var(
 /* ---- 上課畫面 ---- */
 #player{display:none}
 body.on{height:100vh;height:100dvh;overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none}
-body.on #page{display:none}body.on #player{display:flex;flex-direction:column;height:100%}
+body.on #page{display:none}body.on #player{display:flex;flex-direction:column;height:100%;--u:min(1vh,1.3vw)}   /* --u：按鈕大小跟著螢幕「比較短」的那一邊，直立平板也放得下 */
 #rail{display:grid;grid-template-columns:repeat(5,1fr);background:var(--ink)}
-#rail button{border:0;background:none;color:#b9c3d9;font-weight:700;font-size:clamp(14px,2.4vh,54px);padding:1.5vh .4vw;border-right:1px solid #3a4666}
+#rail{padding-top:env(safe-area-inset-top)}
+#rail button{border:0;background:none;color:#b9c3d9;font-weight:700;font-size:clamp(13px,calc(2.4*var(--u)),54px);padding:calc(1.5*var(--u)) .4vw;border-right:1px solid #3a4666}
 #rail .ok{color:#93d8ab}#rail .now{background:var(--red);color:#fff}
 #fit{flex:1;min-height:0;overflow:auto;display:flex}#stage{margin:auto;font-family:var(--hand)}
 #drill{display:none;flex:1;min-height:0;flex-direction:column}body.drill #fit{display:none}body.drill #drill{display:flex}
 #drill p{margin:0;padding:.9vh 2vh;background:#fff;border-bottom:2px solid var(--rule);font-size:clamp(14px,2.3vh,52px);color:var(--soft)}#drill p b{color:var(--ink);margin-right:1.2vh}
 #drill iframe{flex:1;width:100%;min-height:0;border:0;display:block}
-#foot{display:flex;gap:1vh;padding:1vh;background:var(--ink);font-size:clamp(14px,2.4vh,54px);align-items:stretch}
-#foot button{min-height:7.6vh;min-width:7.4vh;padding:0 1.7vh;border:0;border-radius:1.2vh;background:#34405f;color:#fff;font-weight:700;white-space:nowrap}
+#foot{display:flex;flex-wrap:wrap;gap:var(--u);padding:var(--u);padding-left:max(var(--u),env(safe-area-inset-left));padding-right:max(var(--u),env(safe-area-inset-right));padding-bottom:max(var(--u),env(safe-area-inset-bottom),8px);background:var(--ink);font-size:clamp(14px,calc(2.4*var(--u)),54px);align-items:stretch}   /* 平板的導覽列／Home 條不會蓋住按鈕；太窄時換行 */
+#foot button{min-height:max(44px,calc(7.6*var(--u)));min-width:max(44px,calc(7.4*var(--u)));padding:0 calc(1.7*var(--u));border:0;border-radius:calc(1.2*var(--u));background:#34405f;color:#fff;font-weight:700;white-space:nowrap}
 #foot button:active{background:#55607a}#foot button:disabled{opacity:.35}
 #foot #btime{font-variant-numeric:tabular-nums;font-size:1.2em}#foot #btime.over{background:var(--red)}#foot #btime.off{opacity:.6}
 #foot #bstar{color:#ffd75e}#foot #bhint.on{background:#fff;color:var(--ink)}#foot #bflag.on{background:#ffd75e;color:var(--ink)}
-#foot #bnext{margin-left:auto;background:var(--red);font-size:1.2em;padding:0 3vh;min-width:24vh}
+#foot #bnext{margin-left:auto;background:var(--red);font-size:1.2em;padding:0 calc(3*var(--u));min-width:calc(24*var(--u))}
 #sheet{display:none;position:fixed;inset:0;background:rgba(29,39,66,.6);z-index:5;align-items:flex-end;justify-content:center;font-size:clamp(16px,2.7vh,58px)}
 #sheet.open{display:flex}
-#sheet>div{background:var(--paper);border-radius:2.4vh 2.4vh 0 0;padding:3vh 3vw;width:min(100%,120vh);max-height:88vh;overflow:auto}
+#sheet>div{background:var(--paper);border-radius:2.4vh 2.4vh 0 0;padding:3vh 3vw;padding-bottom:max(3vh,env(safe-area-inset-bottom));width:min(100%,120vh);max-height:88vh;overflow:auto}
 #sheet h3{margin:0 0 1.6vh;font-size:1.3em}
 #sheet button{display:block;width:100%;min-height:8vh;margin-top:1.2vh;background:#fff;border:.3vh solid var(--rule);border-radius:1.2vh;font-weight:700;text-align:left;padding:.8vh 2.4vh}
 #sheet button.on{border-color:var(--red);color:var(--red);background:var(--red-soft)}#sheet button.main{background:var(--red);border-color:var(--red);color:#fff;text-align:center}
