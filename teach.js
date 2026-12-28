@@ -18,17 +18,19 @@ function todayLesson() {
   return {pick, label: pick ? dayLabel(pick.date) : "", choices};
 }
 const dayLabel = d => d === today() ? "Today" : d > today() ? "Next: " + niceDate(d) : niceDate(d);
+const SITE = "九章英文教學系統";   // 分頁標題
+const SHOW_ALL = false;   // 外師畫面先不顯示 All lessons 入口（過去的課、之後的課、單字對決、動詞遊戲）；老師自己打 ?all=1 還是能開。要恢復改 true
 const minor = (cls, ...kids) => { const d = el("div", "minor" + (cls ? " " + cls : "")); d.append(...kids); return d; };
 function chooseClass(list) {   // 今天有兩班以上的課
-  document.title = "Today's lessons";
+  document.title = SITE;
   const p = $("page"); p.innerHTML = "";
   const top = el("div", "top"); top.append(el("h1", "", "Today's lessons"), el("span", "soft", niceDate(today()))); p.append(top);
   list.forEach(l => { const b = link("", "row", () => go("l=" + l.id)); b.innerHTML = `<b>${esc(clsOf(l.class).name)}</b><small>${esc(l.title)} · ${l.minutes} min</small>`; p.append(b); });
-  p.append(minor("end", link("All lessons ›", "", () => go("all=1"))));
+  if (SHOW_ALL) p.append(minor("end", link("All lessons ›", "", () => go("all=1"))));
 }
 
 function allLessons() {
-  document.title = "All lessons";
+  document.title = SITE;
   const p = $("page"), t = today();
   p.innerHTML = "";
   const top = el("div", "top");
@@ -58,7 +60,7 @@ function allLessons() {
 /* ================= 課程總覽 ================= */
 const lastReview = () => { const r = store.get("vt_review_" + L.class, null); return r && r.lesson !== L.id ? r.items : []; };
 function overview() {
-  document.title = L.title;
+  document.title = SITE;
   const p = $("page"), mins = L.steps.reduce((a, s) => a + s.min, 0), back = lastReview(); p.innerHTML = "";
   const top = el("div", "top"); top.append(el("h1", "", L.title), el("span", "soft", `${clsOf(L.class).name} · ${dayLabel(L.date)} · ${mins} min`)); p.append(top);
   const c = el("div", "card"); c.append(el("div", "", "Goal: " + L.goal));
@@ -80,7 +82,7 @@ function overview() {
   if (L.source && /^https?:/.test(L.source.url || "")) k.append("·", a("Source", L.source.url));
   p.append(k);
   if (L.paper) p.append(minor("", "On paper: " + L.paper.join(" · ")));
-  p.append(minor("end", link("All lessons ›", "", () => go("all=1"))));
+  if (SHOW_ALL) p.append(minor("end", link("All lessons ›", "", () => go("all=1"))));
 }
 
 /* ================= 上課 ================= */
@@ -327,7 +329,7 @@ async function route() {
   if (param("all")) { L = null; allLessons(); return; }
   let id = param("l");
   if (!id) { const T = todayLesson(); if (T.choices.length >= 2) { L = null; chooseClass(T.choices); return; } if (!T.pick) { L = null; allLessons(); return; } id = T.pick.id; }
-  if (!L || L.id !== id) { try { L = await getJSON("lessons/" + id + ".json"); } catch (e) { L = null; $("page").innerHTML = '<div class="card">This lesson could not be found.</div>'; $("page").append(link("All lessons", "btn", () => go("all=1"))); return; } }
+  if (!L || L.id !== id) { try { L = await getJSON("lessons/" + id + ".json"); } catch (e) { L = null; $("page").innerHTML = '<div class="card">This lesson could not be found.</div>'; $("page").append(link("Today's lesson", "btn", () => go(""))); return; } }
   overview(); scrollTo(0, 0);
 }
 addEventListener("popstate", () => {

@@ -77,6 +77,7 @@ def build(L):
         a = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []; dump(p, [x for x in a if x["id"] != ent["id"]] + [ent])
     upsert(ROOT / "sets" / "index.json", {"id": L["id"], "title": L["title"], "desc": f"{len(L['words'])} 字・{L['focus']}・" + "、".join(x["w"] for x in L["words"][:4]) + "…", "date": L["date"][:7], "level": L["level"].replace("–", "-"), "file": f"{L['id']}.json"})
     upsert(ROOT / "lessons" / "index.json", {"id": L["id"], "class": L["class"], "date": L["date"], "title": L["title"], "exam": L["exam"], "focus": L["focus"], "words": len(L["words"]), "minutes": m})
+    (ROOT / "index.html").write_bytes((ROOT / "teach.html").read_bytes())   # 首頁＝今天的課（index.html 和 teach.html 同一份）
     print(f"OK：{L['title']}　{len(L['words'])} 字、{m} 分鐘 → lessons/index.json、sets/{L['id']}.json")
 
 def pdf(L, out):

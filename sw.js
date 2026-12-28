@@ -1,5 +1,5 @@
 // 離線可玩：自己的檔案「先抓網路、抓不到用快取」，所以更新後馬上看得到新版；字型抓過一次就用快取
-const CACHE="vd-v16";
+const CACHE="vd-v17";
 const CORE=["./","duel.html","verbs.html","lesson.html","teach.html","teach.css","teach.js","lesson-core.js","guide.html","sheet.html","lessons/config.json","lessons/index.json","manifest.json","icon.svg","sets/index.json"];
 const keyOf=u=>{const x=new URL(u,self.location);return x.origin===self.location.origin?x.origin+x.pathname.replace(/index\.html$/,""):x.href};
 async function save(c,url){const r=await fetch(url,{cache:"no-store"});if(r.ok)await c.put(keyOf(url),r.clone());return r}

@@ -1,13 +1,33 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Today's lesson</title>
-<link rel="icon" href="icon.svg">
-<script>
-/* 首頁＝今天的課（teach.html）。舊的單字對決連結（?set=…）轉到 duel.html，學生手上的連結照樣能用 */
-(function(){var q=location.search;location.replace((/[?&]set=/.test(q)?"duel.html":"teach.html")+q+location.hash)})();
-</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>九章英文教學系統</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#1d2742">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="teach.css">
+<script>if(/[?&]set=/.test(location.search))location.replace("duel.html"+location.search)</script>   <!-- 舊的單字對決連結（首頁?set=…）照樣能用 -->
 </head>
-<body><p><a href="teach.html">Today's lesson</a> · <a href="duel.html">Word duel</a></p></body>
+<body>
+<main id="page"></main>
+<div id="player">
+  <nav id="rail"></nav>
+  <div id="fit"><div id="stage"></div></div>
+  <div id="drill"></div>
+  <div id="foot">
+    <button id="bback" aria-label="Back">❮</button>
+    <button id="btime"></button>
+    <button id="bstar" aria-label="Add a star">★ 0</button>
+    <button id="bhint"></button>
+    <button id="bflag"></button>
+    <button id="bswap">Swap activity</button>
+    <button id="bmore" aria-label="More">⋯</button>
+    <button id="bnext"></button>
+  </div>
+  <div id="sheet"></div>
+</div>
+<script src="lesson-core.js"></script>
+<script src="teach.js"></script>
+</body>
 </html>
