@@ -1,0 +1,973 @@
+{
+ "id": "2027-01-11-bubble-tea",
+ "class": "mon-beginner",
+ "date": "2027-01-11",
+ "title": "The Best Bubble Tea in Town",
+ "level": "A1–A2",
+ "exam": "tcte",
+ "focus": "comparatives and superlatives",
+ "topic": "珍珠奶茶",
+ "goal": "Compare drinks and shops, then order the one you like best.",
+ "words": [
+  {
+   "w": "flavor",
+   "pos": "n",
+   "zh": "口味",
+   "pic": "🥭🍓🍫",
+   "def": "the special taste of a food or drink, such as mango or chocolate",
+   "ex": "Mango is my favorite flavor."
+  },
+  {
+   "w": "topping",
+   "pos": "n",
+   "zh": "配料",
+   "pic": "🍮➕",
+   "def": "something extra that you add to a drink, a pizza or ice cream",
+   "ex": "I want pearls as my topping."
+  },
+  {
+   "w": "chewy",
+   "pos": "adj",
+   "zh": "有嚼勁的；Q彈的",
+   "pic": "😬⚫",
+   "def": "used for soft food that you need to bite many times",
+   "ex": "The pearls are soft and chewy."
+  },
+  {
+   "w": "popular",
+   "pos": "adj",
+   "zh": "受歡迎的",
+   "pic": "👍👍👍",
+   "def": "liked by many people",
+   "ex": "Bubble tea is popular in many countries."
+  },
+  {
+   "w": "healthy",
+   "pos": "adj",
+   "zh": "健康的",
+   "pic": "🥗💪",
+   "def": "good for your body",
+   "ex": "Water is a healthy drink."
+  },
+  {
+   "w": "fresh",
+   "pos": "adj",
+   "zh": "新鮮的",
+   "pic": "🍋✨",
+   "def": "made or picked a short time ago; not old",
+   "ex": "This shop uses fresh fruit in its tea."
+  },
+  {
+   "w": "bitter",
+   "pos": "adj",
+   "zh": "苦的",
+   "pic": "☕😖",
+   "def": "having a strong taste like black coffee, not sweet",
+   "ex": "This black tea is too bitter for me."
+  },
+  {
+   "w": "straw",
+   "pos": "n",
+   "zh": "吸管",
+   "pic": "🥤",
+   "def": "a long, thin tube that you use to drink",
+   "ex": "You need a big straw for bubble tea."
+  },
+  {
+   "w": "menu",
+   "pos": "n",
+   "zh": "菜單",
+   "pic": "📋",
+   "def": "a list of the food and drinks that a shop sells",
+   "ex": "There are fifty drinks on the menu."
+  },
+  {
+   "w": "shake",
+   "pos": "v",
+   "zh": "搖；搖晃",
+   "pic": "🫨🥤",
+   "def": "to move something quickly up and down or from side to side",
+   "ex": "Shake the cup before you drink it."
+  },
+  {
+   "w": "pour",
+   "pos": "v",
+   "zh": "倒（液體）",
+   "pic": "🫖☕",
+   "def": "to make a drink or water run out of one thing into another",
+   "ex": "She poured some milk into the tea."
+  },
+  {
+   "w": "invent",
+   "pos": "v",
+   "zh": "發明",
+   "pic": "💡",
+   "def": "to make or think of something that nobody made before",
+   "ex": "Who invented bubble tea?"
+  }
+ ],
+ "patterns": [
+  {
+   "p": "Which is sweeter, … or …? – … is sweeter.",
+   "zh": "…和…，哪一個比較甜？"
+  },
+  {
+   "p": "… is (much) healthier than …",
+   "zh": "…比…健康（得多）。"
+  },
+  {
+   "p": "What’s the most popular …? – … is the most popular.",
+   "zh": "最受歡迎的…是什麼？"
+  }
+ ],
+ "steps": [
+  {
+   "key": "warm",
+   "min": 5,
+   "acts": [
+    {
+     "type": "flip",
+     "title": "Say it, then flip",
+     "ask": "Say the -er / more form and the -est / most form!",
+     "items": [
+      {
+       "front": "cheap",
+       "back": "cheaper – the cheapest",
+       "zh": "便宜的"
+      },
+      {
+       "front": "spicy",
+       "back": "spicier – the spiciest",
+       "zh": "辣的"
+      },
+      {
+       "front": "crowded",
+       "back": "more crowded – the most crowded",
+       "zh": "擁擠的"
+      },
+      {
+       "front": "thirsty",
+       "back": "thirstier – the thirstiest",
+       "zh": "口渴的"
+      },
+      {
+       "front": "big",
+       "back": "bigger – the biggest",
+       "zh": "大的"
+      },
+      {
+       "front": "expensive",
+       "back": "more expensive – the most expensive",
+       "zh": "貴的"
+      },
+      {
+       "front": "good",
+       "back": "better – the best",
+       "zh": "好的"
+      },
+      {
+       "front": "bad",
+       "back": "worse – the worst",
+       "zh": "壞的；糟的"
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "title": "Fix it",
+     "swap": true,
+     "items": [
+      {
+       "bad": "This tea is more sweeter than that one.",
+       "good": "This tea is sweeter than that one.",
+       "why": "Use -er or more, not both.",
+       "k": "sweeter than"
+      },
+      {
+       "bad": "My cup is big than yours.",
+       "good": "My cup is bigger than yours.",
+       "why": "Before than, use the -er form: big – bigger.",
+       "k": "bigger than"
+      },
+      {
+       "bad": "This is the most cheap drink here.",
+       "good": "This is the cheapest drink here.",
+       "why": "cheap is a short word: use -est.",
+       "k": "the cheapest"
+      },
+      {
+       "bad": "Mango is most popular flavor here.",
+       "good": "Mango is the most popular flavor here.",
+       "why": "Put the before most.",
+       "k": "the most popular"
+      },
+      {
+       "bad": "The new shop is gooder than the old one.",
+       "good": "The new shop is better than the old one.",
+       "why": "good is irregular: good – better – the best.",
+       "k": "better than"
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Point to the word. Students say both forms before you flip it. Then go again, faster. The first four words are from earlier lessons.",
+    "say": [
+     "Cheap, cheaper, …?",
+     "One more time, faster!",
+     "Now use it: “The night market is … than the convenience store.”"
+    ],
+    "watch": "Students often say “more cheaper”. Short words take -er. Long words take more. Never use both.",
+    "exam": "The cloze part can test these forms. Tell students to look for than, or for the before the blank."
+   }
+  },
+  {
+   "key": "words",
+   "min": 10,
+   "acts": [
+    {
+     "type": "words",
+     "title": "Word cards"
+    },
+    {
+     "type": "match",
+     "title": "Matching",
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Show the picture and read the meaning aloud. Students guess the word, then flip. Everyone repeats the word and the example twice.",
+    "say": [
+     "What is this in English?",
+     "Repeat after me.",
+     "What is your favorite flavor?",
+     "Which is healthier, milk tea or water?"
+    ],
+    "watch": "Flavor is the taste, like mango. Topping is the extra thing you add, like pearls. Also, pour sounds like “four” with a p.",
+    "exam": "Vocabulary is part of the multiple-choice questions. Train students to read to the end of the sentence, because the clue is often there."
+   }
+  },
+  {
+   "key": "say",
+   "min": 20,
+   "acts": [
+    {
+     "type": "role",
+     "title": "Role-play",
+     "scenes": [
+      {
+       "title": "At the tea shop",
+       "a": "Customer",
+       "b": "Clerk",
+       "lines": [
+        [
+         "b",
+         "Hi! What can I get you?"
+        ],
+        [
+         "a",
+         "What’s the most popular [[drink]] on the menu?"
+        ],
+        [
+         "b",
+         "The [[pearl milk tea]]. Our pearls are really [[chewy]]."
+        ],
+        [
+         "a",
+         "Is it sweeter than the [[green tea]]?"
+        ],
+        [
+         "b",
+         "Yes, it is. The [[green tea]] is healthier."
+        ],
+        [
+         "a",
+         "OK. I’ll have a [[large]] green tea with [[less ice]], please."
+        ],
+        [
+         "b",
+         "Sure. That’s [[forty]] dollars."
+        ]
+       ],
+       "ideas": [
+        "flavor",
+        "mango milk tea",
+        "fresh",
+        "black tea",
+        "lemon tea",
+        "medium",
+        "no ice",
+        "half sugar"
+       ]
+      },
+      {
+       "title": "Twenty cups, please!",
+       "a": "Customer",
+       "b": "Clerk (on the phone)",
+       "lines": [
+        [
+         "b",
+         "Hello, Happy Leaf Tea Shop. Can I help you?"
+        ],
+        [
+         "a",
+         "Hi! I’d like to order twenty drinks for [[my class]], please."
+        ],
+        [
+         "b",
+         "Twenty? Great! What would you like?"
+        ],
+        [
+         "a",
+         "What’s the most popular [[flavor]]?"
+        ],
+        [
+         "b",
+         "[[Mango]]. It’s [[fresher]] and [[sweeter]] than the others."
+        ],
+        [
+         "a",
+         "OK. Ten [[mango teas]] and ten [[milk teas]] with [[pearls]], please."
+        ],
+        [
+         "b",
+         "Sure. Your twenty drinks will be ready at [[three o’clock]]."
+        ]
+       ],
+       "ideas": [
+        "topping",
+        "healthier",
+        "cheaper",
+        "more popular",
+        "lemon teas",
+        "green teas",
+        "my office",
+        "four thirty"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "keep",
+     "title": "Keep it going",
+     "swap": true,
+     "items": [
+      {
+       "line": "I found the best tea shop in town.",
+       "react": "Really?",
+       "ask": "What’s the most popular drink there?"
+      },
+      {
+       "line": "I made bubble tea at home yesterday.",
+       "react": "Wow!",
+       "ask": "Was it better than the shop’s?"
+      },
+      {
+       "line": "My tea is too bitter.",
+       "react": "Oh no!",
+       "ask": "Do you want some sugar?"
+      },
+      {
+       "line": "My brother tried five flavors last week.",
+       "react": "Wow!",
+       "ask": "Which one was the sweetest?"
+      },
+      {
+       "line": "I drink water now, not soda.",
+       "react": "Good for you!",
+       "ask": "Do you feel healthier?"
+      }
+     ]
+    },
+    {
+     "type": "chain",
+     "title": "Story chain",
+     "swap": true,
+     "items": [
+      {
+       "pic": "👧👦🧋",
+       "verb": "go",
+       "model": "Yesterday, Amy and Ben went to a new tea shop."
+      },
+      {
+       "pic": "👥👥👥",
+       "verb": "be",
+       "model": "It was more crowded than the old one."
+      },
+      {
+       "pic": "📋🥤",
+       "verb": "order",
+       "model": "Amy ordered the biggest drink on the menu."
+      },
+      {
+       "pic": "🍮⚫",
+       "verb": "have",
+       "model": "Ben’s cup was smaller, but it had more toppings."
+      },
+      {
+       "pic": "🫨🥤",
+       "verb": "shake",
+       "model": "Amy shook her cup harder than Ben."
+      },
+      {
+       "pic": "💦👟",
+       "verb": "open",
+       "model": "The cup opened, and she had the wettest shoes in the shop!"
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Read the dialogue together once, then act it with one student. The next slide hides the key words. In pairs, students change the red words. Swap roles and partners.",
+    "say": [
+     "Who wants to be the clerk?",
+     "Change the red words. Use your own ideas.",
+     "Which shop do you like better? Why?",
+     "Now without looking!"
+    ],
+    "watch": "Listen for than. Many students drop it or say “more better”. Do not stop them. Write down two mistakes and fix them at the end.",
+    "exam": "There is no speaking in this exam, but these lines help with the dialogue questions. Students learn which answer fits which question."
+   }
+  },
+  {
+   "key": "exam",
+   "min": 15,
+   "acts": [
+    {
+     "type": "mc",
+     "title": "Dialogue",
+     "items": [
+      {
+       "q": "A: Which is sweeter, the milk tea or the green tea?\nB: ___",
+       "ans": "The milk tea, I think.",
+       "wrong": [
+        "Yes, it is very sweet.",
+        "I had one yesterday.",
+        "They are over there."
+       ],
+       "why": "Which …, A or B? needs you to choose one, not say yes or no.",
+       "k": "Which is sweeter, … or …?"
+      },
+      {
+       "q": "A: What’s the most popular flavor here?\nB: ___\nA: Great! I love fruit.",
+       "ans": "Mango. Everyone orders it.",
+       "wrong": [
+        "Chocolate. It’s very sweet.",
+        "It’s sixty dollars a cup.",
+        "We open at ten every day."
+       ],
+       "why": "The next line says “I love fruit”, so the flavor must be a fruit.",
+       "k": "the most popular"
+      },
+      {
+       "q": "A: This black tea is too bitter for me.\nB: ___\nA: Thanks. It’s much better now.",
+       "ans": "Here, put some sugar in it.",
+       "wrong": [
+        "You can drink it with a straw.",
+        "Sorry, I can’t find the menu.",
+        "Yes, this is the oldest shop."
+       ],
+       "why": "Sugar makes bitter tea better. A straw does not change the taste.",
+       "k": "bitter"
+      },
+      {
+       "q": "A: That tea shop is so far away. Why do you always go there?\nB: ___",
+       "ans": "Its fruit is the freshest in town.",
+       "wrong": [
+        "I usually go there by bus.",
+        "It is farther than the park.",
+        "I will go there tomorrow."
+       ],
+       "why": "Why needs a reason. “By bus” answers How, and “tomorrow” answers When.",
+       "k": "fresh"
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "chunks": [
+        "This drink",
+        "is much healthier",
+        "than",
+        "that one"
+       ],
+       "ans": "This drink is much healthier than that one.",
+       "k": "healthy"
+      },
+      {
+       "chunks": [
+        "Mango is",
+        "the most popular",
+        "flavor",
+        "on the menu"
+       ],
+       "ans": "Mango is the most popular flavor on the menu.",
+       "k": "the most popular"
+      },
+      {
+       "chunks": [
+        "Which drink",
+        "is sweeter,",
+        "the milk tea",
+        "or the fruit tea"
+       ],
+       "ans": "Which drink is sweeter, the milk tea or the fruit tea?",
+       "k": "Which is sweeter, … or …?"
+      }
+     ]
+    },
+    {
+     "type": "trans",
+     "title": "Write it in English",
+     "items": [
+      {
+       "zh": "這杯綠茶比那杯奶茶健康。",
+       "hint": "healthy, than",
+       "en": "This green tea is healthier than that milk tea.",
+       "alt": [
+        "This cup of green tea is healthier than that cup of milk tea."
+       ],
+       "k": "healthy"
+      },
+      {
+       "zh": "芒果是這家店最受歡迎的口味。",
+       "hint": "popular, flavor",
+       "en": "Mango is the most popular flavor in this shop.",
+       "alt": [
+        "Mango is the most popular flavor at this shop.",
+        "The most popular flavor in this shop is mango.",
+        "Mango is this shop’s most popular flavor."
+       ],
+       "k": "the most popular"
+      }
+     ]
+    },
+    {
+     "type": "cloze",
+     "title": "Cloze",
+     "swap": true,
+     "text": "Bubble tea comes from Taiwan. Two tea shops, one in Taichung and one in Tainan, both say that they (1) it in the 1980s. Today, many shops let you choose your ice, your sugar and your (2), such as pearls or jelly. Pearls are the (3) popular choice of all. They are soft and (4), so people enjoy biting them. They are also big, so bubble tea needs a (5) straw than other cold drinks.",
+     "items": [
+      {
+       "ans": "invented",
+       "wrong": [
+        "inventing",
+        "invents",
+        "will invent"
+       ],
+       "why": "In the 1980s = past.",
+       "k": "invent"
+      },
+      {
+       "ans": "toppings",
+       "wrong": [
+        "straws",
+        "menus",
+        "shelves"
+       ],
+       "why": "Pearls and jelly are things you add to a drink.",
+       "k": "topping"
+      },
+      {
+       "ans": "most",
+       "wrong": [
+        "more",
+        "much",
+        "best"
+       ],
+       "why": "the … of all = the most popular",
+       "k": "the most popular"
+      },
+      {
+       "ans": "chewy",
+       "wrong": [
+        "bitter",
+        "thirsty",
+        "crowded"
+       ],
+       "why": "People enjoy biting them.",
+       "k": "chewy"
+      },
+      {
+       "ans": "bigger",
+       "wrong": [
+        "big",
+        "biggest",
+        "more big"
+       ],
+       "why": "Look at than after the blank: big – bigger.",
+       "k": "bigger than"
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Students choose silently first, then show 1–4 fingers. Tap the answer most of them chose. For word order and translation, they write on Handout Part 3 before you show the answer.",
+    "say": [
+     "Read the line after the blank first.",
+     "Do you see than? Do you see the?",
+     "How do you know?"
+    ],
+    "watch": "In the translation, students may follow the Chinese order and write “This green tea than that milk tea healthy”. Teach the order: A + is + -er + than + B.",
+    "exam": "Word order is 6 points and the Chinese-to-English translation is 6 points. Check three small things: is, the and than."
+   }
+  },
+  {
+   "key": "duel",
+   "min": 10,
+   "acts": [
+    {
+     "type": "duel",
+     "title": "Two teams",
+     "mode": "teams",
+     "n": 12
+    },
+    {
+     "type": "duel",
+     "title": "Beat the boss",
+     "mode": "boss",
+     "n": 12,
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Two teams take turns. If a team is wrong, the answer is shown and the other team goes next. Mix stronger and quieter students in each team.",
+    "say": [
+     "Team Red, your turn!",
+     "Talk to your partner first. Five seconds!",
+     "Which team is faster?"
+    ],
+    "watch": "One student may answer everything. Ask a different student to tap each time.",
+    "exam": "Ask students to say the clue word, such as than or of all. This is a good habit for the multiple-choice questions."
+   }
+  }
+ ],
+ "duel": {
+  "cloze": [
+   {
+    "q": "Please ___ the bottle before you drink it. All the fruit is at the bottom.",
+    "ans": "shake",
+    "wrong": [
+     "invent",
+     "forget",
+     "wait"
+    ]
+   },
+   {
+    "q": "This coffee is so ___! Can I have some sugar, please?",
+    "ans": "bitter",
+    "wrong": [
+     "popular",
+     "healthy",
+     "chewy"
+    ]
+   },
+   {
+    "q": "Can I see the ___? I want to know what drinks you have.",
+    "ans": "menu",
+    "wrong": [
+     "straw",
+     "receipt",
+     "topping"
+    ]
+   },
+   {
+    "q": "The pearls are at the bottom of my cup. I need a big ___ to drink them.",
+    "ans": "straw",
+    "wrong": [
+     "menu",
+     "flavor",
+     "shelf"
+    ]
+   },
+   {
+    "q": "Who ___ the first telephone in the world?",
+    "ans": "invented",
+    "wrong": [
+     "poured",
+     "waited",
+     "shook"
+    ]
+   },
+   {
+    "q": "What ___ of ice cream do you want, mango or chocolate?",
+    "ans": "flavor",
+    "wrong": [
+     "straw",
+     "menu",
+     "discount"
+    ]
+   },
+   {
+    "q": "These vegetables are really ___. The farmer picked them this morning.",
+    "ans": "fresh",
+    "wrong": [
+     "thirsty",
+     "crowded",
+     "angry"
+    ]
+   },
+   {
+    "q": "Everyone in my class loves this song. It’s very ___.",
+    "ans": "popular",
+    "wrong": [
+     "chewy",
+     "bitter",
+     "thirsty"
+    ]
+   }
+  ],
+  "form": [
+   {
+    "q": "This cup is ___ than that one. (big)",
+    "ans": "bigger",
+    "wrong": [
+     "big",
+     "biggest",
+     "more big"
+    ],
+    "note": "big → bigger → biggest"
+   },
+   {
+    "q": "Green tea is ___ than soda. (healthy)",
+    "ans": "healthier",
+    "wrong": [
+     "healthy",
+     "healthiest",
+     "healthyer"
+    ],
+    "note": "去 y 加 ier"
+   },
+   {
+    "q": "This is the ___ of all the drinks on the menu. (cheap)",
+    "ans": "cheapest",
+    "wrong": [
+     "cheap",
+     "cheaper",
+     "most cheap"
+    ],
+    "note": "短的形容詞加 est"
+   },
+   {
+    "q": "My drink is good, but yours is ___ than mine. (good)",
+    "ans": "better",
+    "wrong": [
+     "gooder",
+     "best",
+     "well"
+    ],
+    "note": "good → better → best"
+   },
+   {
+    "q": "Mango is the ___ flavor of all. (popular)",
+    "ans": "most popular",
+    "wrong": [
+     "more popular",
+     "popular",
+     "popularest"
+    ],
+    "note": "長的形容詞用 the most"
+   }
+  ],
+  "modal": [
+   {
+    "q": "A: ___ is sweeter, the milk tea or the lemon tea?  B: The milk tea.",
+    "ans": "Which",
+    "wrong": [
+     "Who",
+     "How",
+     "Where"
+    ],
+    "note": "兩個選一個，用 Which",
+    "k": "Which is sweeter, … or …?"
+   },
+   {
+    "q": "This tea shop is more popular ___ that one.",
+    "ans": "than",
+    "wrong": [
+     "as",
+     "of",
+     "to"
+    ],
+    "note": "比較級 ＋ than",
+    "k": "more popular than"
+   },
+   {
+    "q": "This cup is ___ bigger than that one.",
+    "ans": "much",
+    "wrong": [
+     "very",
+     "more",
+     "most"
+    ],
+    "note": "much ＋ 比較級，表示「…得多」",
+    "k": "much + -er"
+   },
+   {
+    "q": "Ben is the tallest ___ the three boys.",
+    "ans": "of",
+    "wrong": [
+     "in",
+     "than",
+     "at"
+    ],
+    "note": "the ＋ 最高級 ＋ of ＋ 一群人或物",
+    "k": "the -est of …"
+   }
+  ]
+ },
+ "sheet": {
+  "bank": {
+   "words": [
+    "bitter",
+    "chewiest",
+    "flavor",
+    "fresher",
+    "healthier",
+    "invented",
+    "menu",
+    "most popular",
+    "poured",
+    "straw"
+   ],
+   "items": [
+    {
+     "q": "Grandpa’s black coffee was so ___ that I had to put three spoons of sugar in it.",
+     "ans": "bitter"
+    },
+    {
+     "q": "Walking to school every day is ___ than sitting in a car, and it helps you stay strong.",
+     "ans": "healthier"
+    },
+    {
+     "q": "The bread here is ___ in the morning than at night because the baker makes it at six a.m.",
+     "ans": "fresher"
+    },
+    {
+     "q": "Baseball is the ___ sport in my class. Twenty-five of the thirty students play it every weekend.",
+     "ans": "most popular"
+    },
+    {
+     "q": "Long ago, someone ___ the umbrella, and now people all over the world use it on rainy days.",
+     "ans": "invented"
+    },
+    {
+     "q": "Mom ___ some milk into my glass, but it was too full and the milk went everywhere.",
+     "ans": "poured"
+    },
+    {
+     "q": "It is hard to drink from this bottle. Can I have a ___, please? A paper one is fine.",
+     "ans": "straw"
+    },
+    {
+     "q": "My favorite ice cream ___ is strawberry, but my little sister always chooses chocolate or mango.",
+     "ans": "flavor"
+    }
+   ]
+  },
+  "verbs": {
+   "text": "Last Saturday, Emma and her brother (1) {make} bubble tea at home. It was much cheaper than going to a shop. First, Emma (2) {cook} the pearls. Then her brother (3) {pour} the tea into two big cups and (4) {shake} them with ice. He (5) {not, close} one cup well, so the tea (6) {go} all over the kitchen! They (7) {clean} the floor and (8) {try} again. The second cup was better than the first one, and their mom (9) {say} it was the best drink of the week.",
+   "ans": [
+    "made",
+    "cooked",
+    "poured",
+    "shook",
+    "didn’t close",
+    "went",
+    "cleaned",
+    "tried",
+    "said"
+   ]
+  },
+  "reading": {
+   "title": "Three Shops, One Winner",
+   "paras": [
+    "Last month, an English class in Yunlin had to find the best bubble tea near their school. Amy, Ben and Kevin chose three shops.",
+    "On Monday, they went to Sunny Tea. It was the cheapest of the three, but the tea was a little bitter, and the pearls were too hard. Ben did not finish his drink.",
+    "On Wednesday, they tried Green Cup. Its fruit tea was the healthiest drink because the shop used fresh fruit and very little sugar. Amy loved it, but it was also the most expensive one. On Friday, they visited Happy Pearl. It was more crowded than the other two shops, so they waited for twenty minutes. The owner cooked new pearls every three hours, and they were always soft and chewy.",
+    "The next week, Amy still liked the fruit tea better, but Ben and Kevin chose Happy Pearl, so it was the winner. Their teacher smiled and asked, “But which shop is the closest to our school?” It was Sunny Tea. The next day, she bought everyone a drink there, and this time the pearls were perfect!"
+   ],
+   "items": [
+    {
+     "q": "Why didn’t Ben finish his drink at Sunny Tea?",
+     "ans": "The pearls were too hard.",
+     "wrong": [
+      "The drink was too expensive.",
+      "He waited in line too long.",
+      "The tea was too sweet."
+     ],
+     "why": "Paragraph 2: the pearls were too hard"
+    },
+    {
+     "q": "“…but it was also the most expensive one.” What does “it” mean?",
+     "ans": "The fruit tea at Green Cup.",
+     "wrong": [
+      "The milk tea at Happy Pearl.",
+      "The large cup at Sunny Tea.",
+      "The sugar at Green Cup."
+     ],
+     "why": "Paragraph 3: the sentence before"
+    },
+    {
+     "q": "What do we know about Happy Pearl?",
+     "ans": "The owner often cooked new pearls.",
+     "wrong": [
+      "It was the cheapest of the three.",
+      "It sold the healthiest fruit tea.",
+      "It had fewer people than Green Cup."
+     ],
+     "why": "Paragraph 3: new pearls every three hours"
+    },
+    {
+     "q": "Why did the teacher probably buy drinks from Sunny Tea?",
+     "ans": "It was the closest to the school.",
+     "wrong": [
+      "It was the winner in the class.",
+      "It was Amy’s favorite shop.",
+      "It had the freshest fruit."
+     ],
+     "why": "Paragraph 4: the teacher’s question and the sentence after it"
+    }
+   ]
+  },
+  "notice": {
+   "title": "HAPPY LEAF TEA SHOP",
+   "lines": [
+    "Open every day, 10:00 a.m. – 9:00 p.m.",
+    "Any drink: Medium NT$45 / Large NT$60 (each topping: NT$10 more)",
+    "Monday special: buy two large drinks and get one medium drink free",
+    "Bring your own cup and get NT$5 off each drink"
+   ],
+   "items": [
+    {
+     "q": "Ben orders one large drink with one topping. He brings his own cup. How much does he pay?",
+     "ans": "NT$65.",
+     "wrong": [
+      "NT$60.",
+      "NT$70.",
+      "NT$75."
+     ],
+     "why": "60 + 10 – 5 = 65"
+    },
+    {
+     "q": "How can people get a free drink?",
+     "ans": "Buy two large drinks on Monday.",
+     "wrong": [
+      "Buy two medium drinks on Monday.",
+      "Bring their own cups on Sunday.",
+      "Come to the shop before 10:00 a.m."
+     ],
+     "why": "Monday special: two large drinks, one medium drink free"
+    }
+   ]
+  }
+ },
+ "source": {
+  "title": "Bubble tea - Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bubble_tea",
+  "kind": "article"
+ }
+}

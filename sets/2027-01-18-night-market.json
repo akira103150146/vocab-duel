@@ -1,0 +1,254 @@
+{
+ "title": "At the Night Market",
+ "subtitle": "past tense",
+ "labels": {
+  "form": "動詞變化"
+ },
+ "words": [
+  {
+   "w": "night market",
+   "pos": "n",
+   "zh": "夜市",
+   "def": "a street market that opens in the evening"
+  },
+  {
+   "w": "stall",
+   "pos": "n",
+   "zh": "攤位",
+   "def": "a small shop with an open front, often in a market"
+  },
+  {
+   "w": "order",
+   "pos": "v",
+   "zh": "點（餐）",
+   "def": "to ask for food or drinks in a restaurant or at a stall"
+  },
+  {
+   "w": "try",
+   "pos": "v",
+   "zh": "嘗試；試吃",
+   "def": "to eat or do something to see if you like it"
+  },
+  {
+   "w": "spicy",
+   "pos": "adj",
+   "zh": "辣的",
+   "def": "having a strong, hot taste"
+  },
+  {
+   "w": "crowded",
+   "pos": "adj",
+   "zh": "擁擠的",
+   "def": "full of people"
+  },
+  {
+   "w": "cheap",
+   "pos": "adj",
+   "zh": "便宜的",
+   "def": "not costing much money"
+  },
+  {
+   "w": "share",
+   "pos": "v",
+   "zh": "分享；共用",
+   "def": "to have or use something together with another person"
+  },
+  {
+   "w": "pay",
+   "pos": "v",
+   "zh": "付錢",
+   "def": "to give money for something"
+  },
+  {
+   "w": "wait in line",
+   "pos": "v",
+   "zh": "排隊",
+   "def": "to stand behind other people until it is your turn"
+  },
+  {
+   "w": "snack",
+   "pos": "n",
+   "zh": "點心；小吃",
+   "def": "a small amount of food between meals"
+  },
+  {
+   "w": "full",
+   "pos": "adj",
+   "zh": "吃飽的",
+   "def": "having eaten enough; not hungry"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "The soup was too ___ for me, so I drank a lot of water.",
+   "ans": "spicy",
+   "wrong": [
+    "cheap",
+    "full",
+    "crowded"
+   ]
+  },
+  {
+   "q": "We ___ in line for half an hour to buy the tickets.",
+   "ans": "waited",
+   "wrong": [
+    "paid",
+    "shared",
+    "ordered"
+   ]
+  },
+  {
+   "q": "No more cake for me, thanks. I'm ___.",
+   "ans": "full",
+   "wrong": [
+    "cheap",
+    "spicy",
+    "crowded"
+   ]
+  },
+  {
+   "q": "Dad ___ for our dinner last night. It was his birthday!",
+   "ans": "paid",
+   "wrong": [
+    "bought",
+    "spent",
+    "cost"
+   ]
+  },
+  {
+   "q": "This pizza is too big for me. Let's ___ it.",
+   "ans": "share",
+   "wrong": [
+    "wait",
+    "pay",
+    "go"
+   ]
+  },
+  {
+   "q": "There were so many people! The street was ___.",
+   "ans": "crowded",
+   "wrong": [
+    "spicy",
+    "cheap",
+    "empty"
+   ]
+  },
+  {
+   "q": "This shirt was really ___. I paid only one hundred dollars.",
+   "ans": "cheap",
+   "wrong": [
+    "full",
+    "spicy",
+    "crowded"
+   ]
+  },
+  {
+   "q": "I ___ stinky tofu for the first time yesterday. It was great!",
+   "ans": "tried",
+   "wrong": [
+    "paid",
+    "waited",
+    "went"
+   ]
+  }
+ ],
+ "form": [
+  {
+   "q": "Last night, I ___ a big bowl of noodles. (eat)",
+   "ans": "ate",
+   "wrong": [
+    "eat",
+    "eaten",
+    "eats"
+   ],
+   "note": "eat → ate → eaten"
+  },
+  {
+   "q": "We ___ our friends at the market yesterday. (meet)",
+   "ans": "met",
+   "wrong": [
+    "meet",
+    "meets",
+    "meeting"
+   ],
+   "note": "meet → met → met"
+  },
+  {
+   "q": "Did you ___ anything last night? (buy)",
+   "ans": "buy",
+   "wrong": [
+    "bought",
+    "buys",
+    "buying"
+   ],
+   "note": "did 後面用原形"
+  },
+  {
+   "q": "He ___ for the snacks last night. (pay)",
+   "ans": "paid",
+   "wrong": [
+    "pays",
+    "payed",
+    "paying"
+   ],
+   "note": "pay → paid → paid"
+  },
+  {
+   "q": "I didn't ___ the soup. (try)",
+   "ans": "try",
+   "wrong": [
+    "tried",
+    "tries",
+    "trying"
+   ],
+   "note": "didn't 後面用原形"
+  }
+ ],
+ "poly": [],
+ "modal": [
+  {
+   "q": "A: ___ did you have at the night market?  B: I had some noodles.",
+   "ans": "What",
+   "wrong": [
+    "Where",
+    "Who",
+    "When"
+   ],
+   "note": "問吃了什麼，用 What",
+   "k": "What did you have …?"
+  },
+  {
+   "q": "A: How ___ the soup?  B: It was great.",
+   "ans": "was",
+   "wrong": [
+    "did",
+    "were",
+    "does"
+   ],
+   "note": "How was …? 問感覺如何",
+   "k": "How was …?"
+  },
+  {
+   "q": "I was late ___ I waited in line for an hour.",
+   "ans": "because",
+   "wrong": [
+    "so",
+    "but",
+    "or"
+   ],
+   "note": "because ＋ 原因",
+   "k": "because + reason"
+  },
+  {
+   "q": "The food was cheap, ___ the stall was crowded.",
+   "ans": "so",
+   "wrong": [
+    "because",
+    "or",
+    "if"
+   ],
+   "note": "so ＋ 結果",
+   "k": "so + result"
+  }
+ ]
+}

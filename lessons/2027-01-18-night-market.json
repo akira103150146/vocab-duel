@@ -1,0 +1,957 @@
+{
+ "id": "2027-01-18-night-market",
+ "class": "mon-beginner",
+ "date": "2027-01-18",
+ "title": "At the Night Market",
+ "level": "A1–A2",
+ "exam": "tcte",
+ "focus": "past tense",
+ "goal": "Order food at a stall, then tell a friend what you ate and how it was.",
+ "words": [
+  {
+   "w": "night market",
+   "pos": "n",
+   "zh": "夜市",
+   "pic": "🏮",
+   "def": "a street market that opens in the evening",
+   "ex": "We went to the night market last Saturday."
+  },
+  {
+   "w": "stall",
+   "pos": "n",
+   "zh": "攤位",
+   "pic": "🏪",
+   "def": "a small shop with an open front, often in a market",
+   "ex": "I bought a drink at that stall."
+  },
+  {
+   "w": "order",
+   "pos": "v",
+   "zh": "點（餐）",
+   "pic": "📝",
+   "def": "to ask for food or drinks in a restaurant or at a stall",
+   "ex": "She ordered two bowls of noodles."
+  },
+  {
+   "w": "try",
+   "pos": "v",
+   "zh": "嘗試；試吃",
+   "pic": "😋",
+   "def": "to eat or do something to see if you like it",
+   "ex": "I tried stinky tofu for the first time."
+  },
+  {
+   "w": "spicy",
+   "pos": "adj",
+   "zh": "辣的",
+   "pic": "🌶️",
+   "def": "having a strong, hot taste",
+   "ex": "The soup was too spicy for me."
+  },
+  {
+   "w": "crowded",
+   "pos": "adj",
+   "zh": "擁擠的",
+   "pic": "👥👥👥",
+   "def": "full of people",
+   "ex": "The night market was very crowded."
+  },
+  {
+   "w": "cheap",
+   "pos": "adj",
+   "zh": "便宜的",
+   "pic": "🪙",
+   "def": "not costing much money",
+   "ex": "The snacks there are cheap."
+  },
+  {
+   "w": "share",
+   "pos": "v",
+   "zh": "分享；共用",
+   "pic": "🍕🤝",
+   "def": "to have or use something together with another person",
+   "ex": "My sister and I shared a big pizza."
+  },
+  {
+   "w": "pay",
+   "pos": "v",
+   "zh": "付錢",
+   "pic": "💵",
+   "def": "to give money for something",
+   "ex": "My dad paid for our dinner."
+  },
+  {
+   "w": "wait in line",
+   "pos": "v",
+   "zh": "排隊",
+   "pic": "🧍🧍🧍",
+   "def": "to stand behind other people until it is your turn",
+   "ex": "We waited in line for twenty minutes."
+  },
+  {
+   "w": "snack",
+   "pos": "n",
+   "zh": "點心；小吃",
+   "pic": "🍢",
+   "def": "a small amount of food between meals",
+   "ex": "Fried chicken is my favorite snack."
+  },
+  {
+   "w": "full",
+   "pos": "adj",
+   "zh": "吃飽的",
+   "pic": "😌",
+   "def": "having eaten enough; not hungry",
+   "ex": "I was so full after dinner."
+  }
+ ],
+ "patterns": [
+  {
+   "p": "What did you have …? – I had …",
+   "zh": "你吃了什麼？"
+  },
+  {
+   "p": "How was it? – It was …",
+   "zh": "味道／感覺如何？"
+  },
+  {
+   "p": "We waited in line for … minutes.",
+   "zh": "我們排隊排了…分鐘。"
+  }
+ ],
+ "steps": [
+  {
+   "key": "warm",
+   "min": 5,
+   "acts": [
+    {
+     "type": "flip",
+     "title": "Say it, then flip",
+     "ask": "Say the past form!",
+     "items": [
+      {
+       "front": "buy",
+       "back": "bought",
+       "zh": "買"
+      },
+      {
+       "front": "eat",
+       "back": "ate",
+       "zh": "吃"
+      },
+      {
+       "front": "have",
+       "back": "had",
+       "zh": "有；吃"
+      },
+      {
+       "front": "meet",
+       "back": "met",
+       "zh": "遇見"
+      },
+      {
+       "front": "take",
+       "back": "took",
+       "zh": "拿；搭乘"
+      },
+      {
+       "front": "leave",
+       "back": "left",
+       "zh": "離開"
+      },
+      {
+       "front": "bring",
+       "back": "brought",
+       "zh": "帶來"
+      },
+      {
+       "front": "catch",
+       "back": "caught",
+       "zh": "接住；趕上"
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "title": "Fix it",
+     "swap": true,
+     "items": [
+      {
+       "bad": "I buyed a drink last night.",
+       "good": "I bought a drink last night.",
+       "why": "buy is irregular: buy – bought.",
+       "k": "bought"
+      },
+      {
+       "bad": "Did you ate dinner?",
+       "good": "Did you eat dinner?",
+       "why": "After did, use the base verb.",
+       "k": "Did you eat …?"
+      },
+      {
+       "bad": "We didn’t went home early.",
+       "good": "We didn’t go home early.",
+       "why": "After didn’t, use the base verb.",
+       "k": "didn’t go"
+      },
+      {
+       "bad": "She take a bus yesterday.",
+       "good": "She took a bus yesterday.",
+       "why": "yesterday = past: take – took.",
+       "k": "took"
+      },
+      {
+       "bad": "What you had for dinner?",
+       "good": "What did you have for dinner?",
+       "why": "Question word + did + you + base verb.",
+       "k": "What did you have …?"
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Point to the verb. Students say the past form before you flip it. Go faster in the second round.",
+    "say": [
+     "Say the past form.",
+     "One more time, faster!",
+     "Now use it: “Yesterday, I …”"
+    ],
+    "watch": "bring – brought and buy – bought sound almost the same. Listen for the r.",
+    "exam": "Verb forms are tested in the cloze part, and every wrong tense costs points in the translation."
+   }
+  },
+  {
+   "key": "words",
+   "min": 10,
+   "acts": [
+    {
+     "type": "words",
+     "title": "Word cards"
+    },
+    {
+     "type": "match",
+     "title": "Matching",
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Show the picture and read the meaning aloud. Students guess the word, then flip. Everyone repeats the word and the example twice.",
+    "say": [
+     "What is this in English?",
+     "Repeat after me.",
+     "When did you last eat something spicy?"
+    ],
+    "watch": "“wait in line” is three words: students often say “wait line”. Also: pay for the food, not pay the food.",
+    "exam": "The vocabulary part has 10 questions (20 points). The clue is usually in the second half of the sentence, so train students to read to the end."
+   }
+  },
+  {
+   "key": "say",
+   "min": 20,
+   "acts": [
+    {
+     "type": "role",
+     "title": "Role-play",
+     "scenes": [
+      {
+       "title": "At the stall",
+       "a": "Customer",
+       "b": "Stall owner",
+       "lines": [
+        [
+         "b",
+         "Hi! What would you like?"
+        ],
+        [
+         "a",
+         "I’d like [[some fried chicken]], please."
+        ],
+        [
+         "b",
+         "Do you want it [[spicy]]?"
+        ],
+        [
+         "a",
+         "[[A little]], please. How much is it?"
+        ],
+        [
+         "b",
+         "[[Eighty]] dollars."
+        ],
+        [
+         "a",
+         "Here you are. Thank you!"
+        ]
+       ],
+       "ideas": [
+        "bubble tea",
+        "stinky tofu",
+        "grilled corn",
+        "a sausage",
+        "sweet",
+        "cold",
+        "sixty",
+        "one hundred"
+       ]
+      },
+      {
+       "title": "Tell a friend the next day",
+       "a": "You",
+       "b": "Your friend",
+       "lines": [
+        [
+         "b",
+         "Where did you go last night?"
+        ],
+        [
+         "a",
+         "I went to the [[night market]]."
+        ],
+        [
+         "b",
+         "What did you have?"
+        ],
+        [
+         "a",
+         "I had [[some fried chicken]]."
+        ],
+        [
+         "b",
+         "How was it?"
+        ],
+        [
+         "a",
+         "It was [[great]], but we waited in line for [[twenty]] minutes."
+        ],
+        [
+         "b",
+         "Did you [[try the stinky tofu]]?"
+        ]
+       ],
+       "ideas": [
+        "too spicy",
+        "cheap",
+        "crowded",
+        "bubble tea",
+        "ten",
+        "thirty",
+        "share it with a friend",
+        "pay for it"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "keep",
+     "title": "Keep it going",
+     "swap": true,
+     "items": [
+      {
+       "line": "I went to the night market on Friday.",
+       "react": "Cool!",
+       "ask": "Who did you go with?"
+      },
+      {
+       "line": "I ate three bowls of noodles.",
+       "react": "Wow!",
+       "ask": "Were you full?"
+      },
+      {
+       "line": "I lost my wallet at the night market.",
+       "react": "Oh no!",
+       "ask": "What did you do?"
+      },
+      {
+       "line": "I tried snake soup last night.",
+       "react": "Really?",
+       "ask": "How was it?"
+      },
+      {
+       "line": "We waited in line for an hour.",
+       "react": "Oh no!",
+       "ask": "What did you buy?"
+      }
+     ]
+    },
+    {
+     "type": "chain",
+     "title": "Story chain",
+     "swap": true,
+     "items": [
+      {
+       "pic": "🌙🏮",
+       "verb": "go",
+       "model": "Last Saturday, Ben went to the night market."
+      },
+      {
+       "pic": "👥👥👥",
+       "verb": "be",
+       "model": "It was very crowded."
+      },
+      {
+       "pic": "🧍🧍🧍",
+       "verb": "wait",
+       "model": "He waited in line for a long time."
+      },
+      {
+       "pic": "🌶️🍜",
+       "verb": "order",
+       "model": "He ordered spicy noodles."
+      },
+      {
+       "pic": "💵❓",
+       "verb": "find",
+       "model": "But he couldn’t find his money!"
+      },
+      {
+       "pic": "👧💵",
+       "verb": "pay",
+       "model": "A kind girl paid for him."
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Read the dialogue together once, then act it with one student. Next slide hides the key words. In pairs, students change the red words. Swap roles and partners.",
+    "say": [
+     "Who wants to be the stall owner?",
+     "Change the red words. Use your own ideas.",
+     "Now without looking!"
+    ],
+    "watch": "Do not stop them for small mistakes. Write down two and fix them at the end. If a student is quiet, let them be the stall owner first; the lines are shorter.",
+    "exam": "The dialogue part has 10 questions (20 points). Students who can say these lines find the answers much faster."
+   }
+  },
+  {
+   "key": "exam",
+   "min": 15,
+   "acts": [
+    {
+     "type": "mc",
+     "title": "Dialogue",
+     "items": [
+      {
+       "q": "A: What did you have at the night market?\nB: ___",
+       "ans": "I had some fried chicken.",
+       "wrong": [
+        "I will have a drink.",
+        "Yes, I did.",
+        "It was near my school."
+       ],
+       "why": "What did you have …? asks about food, in the past.",
+       "k": "What did you have …?"
+      },
+      {
+       "q": "A: The beef noodles were really spicy.\nB: ___\nA: Yes, I finished two bottles.",
+       "ans": "Did you drink a lot of water?",
+       "wrong": [
+        "How much did you pay?",
+        "Where did you buy them?",
+        "Was the stall crowded?"
+       ],
+       "why": "Read the next line first: “Yes … two bottles” answers a question about drinking.",
+       "k": "spicy"
+      },
+      {
+       "q": "A: Why did you come home so late last night?\nB: ___",
+       "ans": "I waited in line for an hour.",
+       "wrong": [
+        "I will wait for you.",
+        "It was very cheap.",
+        "I came home at ten."
+       ],
+       "why": "Why needs a reason, not a time.",
+       "k": "wait in line"
+      },
+      {
+       "q": "A: These snacks look great. How much are they?\nB: ___\nA: OK. I’ll take two.",
+       "ans": "Fifty dollars each.",
+       "wrong": [
+        "They are over there.",
+        "About ten minutes.",
+        "Yes, they are great."
+       ],
+       "why": "How much …? asks about the price.",
+       "k": "snack"
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "chunks": [
+        "We",
+        "waited in line",
+        "for twenty minutes"
+       ],
+       "ans": "We waited in line for twenty minutes.",
+       "k": "wait in line"
+      },
+      {
+       "chunks": [
+        "My sister",
+        "shared",
+        "her snack",
+        "with me"
+       ],
+       "ans": "My sister shared her snack with me.",
+       "k": "share"
+      },
+      {
+       "chunks": [
+        "Did you",
+        "order",
+        "anything spicy",
+        "last night"
+       ],
+       "ans": "Did you order anything spicy last night?",
+       "k": "order"
+      }
+     ]
+    },
+    {
+     "type": "trans",
+     "title": "Write it in English",
+     "items": [
+      {
+       "zh": "我們昨晚在夜市排隊排了二十分鐘。",
+       "hint": "wait in line",
+       "en": "We waited in line at the night market for twenty minutes last night.",
+       "alt": [
+        "Last night, we waited in line for twenty minutes at the night market."
+       ],
+       "k": "wait in line"
+      },
+      {
+       "zh": "昨天那個攤位很擁擠，因為食物很便宜。",
+       "hint": "crowded, because",
+       "en": "That stall was crowded yesterday because the food was cheap.",
+       "alt": [
+        "The food was cheap, so that stall was crowded yesterday."
+       ],
+       "k": "crowded"
+      }
+     ]
+    },
+    {
+     "type": "cloze",
+     "title": "Cloze",
+     "swap": true,
+     "text": "Last Friday, Kevin and his sister went to the night market near their home. It was so (1) that they could not walk fast. First, they waited in (2) for fried chicken. Kevin (3) the spicy one, but his sister did not like hot food. Then they bought a big bowl of ice and (4) it with their mother. Their father (5) for everything. They all went home happy.",
+     "items": [
+      {
+       "ans": "crowded",
+       "wrong": [
+        "cheap",
+        "spicy",
+        "empty"
+       ],
+       "why": "They could not walk fast because there were too many people.",
+       "k": "crowded"
+      },
+      {
+       "ans": "line",
+       "wrong": [
+        "time",
+        "stall",
+        "front"
+       ],
+       "why": "wait in line",
+       "k": "wait in line"
+      },
+      {
+       "ans": "ordered",
+       "wrong": [
+        "orders",
+        "will order",
+        "ordering"
+       ],
+       "why": "Last Friday = past.",
+       "k": "order"
+      },
+      {
+       "ans": "shared",
+       "wrong": [
+        "waited",
+        "paid",
+        "went"
+       ],
+       "why": "share something with someone",
+       "k": "share"
+      },
+      {
+       "ans": "paid",
+       "wrong": [
+        "bought",
+        "cost",
+        "spent"
+       ],
+       "why": "A person pays for something.",
+       "k": "pay"
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Students choose silently first, then show 1–4 fingers. Tap the answer most of them chose. For word order and translation, they write on Handout Part 3 before you show the answer.",
+    "say": [
+     "Read the line after the blank first.",
+     "How do you know?",
+     "What time word do you see?"
+    ],
+    "watch": "If a student chooses “I will have a drink”, point to did in the question. The tense in the question tells you the tense in the answer.",
+    "exam": "Written part of the exam: word order (6 points) and Chinese-to-English translation (6 points). One missing word or wrong tense loses points, so students must write whole sentences."
+   }
+  },
+  {
+   "key": "duel",
+   "min": 10,
+   "acts": [
+    {
+     "type": "duel",
+     "title": "Two teams",
+     "mode": "teams",
+     "n": 12
+    },
+    {
+     "type": "duel",
+     "title": "Beat the boss",
+     "mode": "boss",
+     "n": 12,
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Two teams take turns. If a team is wrong, the answer is shown and the other team goes next. Mix stronger and quieter students in each team.",
+    "say": [
+     "Team Red, your turn!",
+     "Talk to your partner first. Five seconds!"
+    ],
+    "watch": "One student may answer everything. Ask a different student to tap each time.",
+    "exam": "Words that were wrong today come back in the next warm-up."
+   }
+  }
+ ],
+ "duel": {
+  "cloze": [
+   {
+    "q": "The soup was too ___ for me, so I drank a lot of water.",
+    "ans": "spicy",
+    "wrong": [
+     "cheap",
+     "full",
+     "crowded"
+    ]
+   },
+   {
+    "q": "We ___ in line for half an hour to buy the tickets.",
+    "ans": "waited",
+    "wrong": [
+     "paid",
+     "shared",
+     "ordered"
+    ]
+   },
+   {
+    "q": "No more cake for me, thanks. I’m ___.",
+    "ans": "full",
+    "wrong": [
+     "cheap",
+     "spicy",
+     "crowded"
+    ]
+   },
+   {
+    "q": "Dad ___ for our dinner last night. It was his birthday!",
+    "ans": "paid",
+    "wrong": [
+     "bought",
+     "spent",
+     "cost"
+    ]
+   },
+   {
+    "q": "This pizza is too big for me. Let’s ___ it.",
+    "ans": "share",
+    "wrong": [
+     "wait",
+     "pay",
+     "go"
+    ]
+   },
+   {
+    "q": "There were so many people! The street was ___.",
+    "ans": "crowded",
+    "wrong": [
+     "spicy",
+     "cheap",
+     "empty"
+    ]
+   },
+   {
+    "q": "This shirt was really ___. I paid only one hundred dollars.",
+    "ans": "cheap",
+    "wrong": [
+     "full",
+     "spicy",
+     "crowded"
+    ]
+   },
+   {
+    "q": "I ___ stinky tofu for the first time yesterday. It was great!",
+    "ans": "tried",
+    "wrong": [
+     "paid",
+     "waited",
+     "went"
+    ]
+   }
+  ],
+  "form": [
+   {
+    "q": "Last night, I ___ a big bowl of noodles. (eat)",
+    "ans": "ate",
+    "wrong": [
+     "eat",
+     "eaten",
+     "eats"
+    ],
+    "note": "eat → ate → eaten"
+   },
+   {
+    "q": "We ___ our friends at the market yesterday. (meet)",
+    "ans": "met",
+    "wrong": [
+     "meet",
+     "meets",
+     "meeting"
+    ],
+    "note": "meet → met → met"
+   },
+   {
+    "q": "Did you ___ anything last night? (buy)",
+    "ans": "buy",
+    "wrong": [
+     "bought",
+     "buys",
+     "buying"
+    ],
+    "note": "did 後面用原形"
+   },
+   {
+    "q": "He ___ for the snacks last night. (pay)",
+    "ans": "paid",
+    "wrong": [
+     "pays",
+     "payed",
+     "paying"
+    ],
+    "note": "pay → paid → paid"
+   },
+   {
+    "q": "I didn’t ___ the soup. (try)",
+    "ans": "try",
+    "wrong": [
+     "tried",
+     "tries",
+     "trying"
+    ],
+    "note": "didn’t 後面用原形"
+   }
+  ],
+  "modal": [
+   {
+    "q": "A: ___ did you have at the night market?  B: I had some noodles.",
+    "ans": "What",
+    "wrong": [
+     "Where",
+     "Who",
+     "When"
+    ],
+    "note": "問吃了什麼，用 What",
+    "k": "What did you have …?"
+   },
+   {
+    "q": "A: How ___ the soup?  B: It was great.",
+    "ans": "was",
+    "wrong": [
+     "did",
+     "were",
+     "does"
+    ],
+    "note": "How was …? 問感覺如何",
+    "k": "How was …?"
+   },
+   {
+    "q": "I was late ___ I waited in line for an hour.",
+    "ans": "because",
+    "wrong": [
+     "so",
+     "but",
+     "or"
+    ],
+    "note": "because ＋ 原因",
+    "k": "because + reason"
+   },
+   {
+    "q": "The food was cheap, ___ the stall was crowded.",
+    "ans": "so",
+    "wrong": [
+     "because",
+     "or",
+     "if"
+    ],
+    "note": "so ＋ 結果",
+    "k": "so + result"
+   }
+  ]
+ },
+ "sheet": {
+  "bank": {
+   "words": [
+    "cheap",
+    "crowded",
+    "full",
+    "paid",
+    "shared",
+    "snack",
+    "spicy",
+    "stalls",
+    "tried",
+    "waited in line"
+   ],
+   "items": [
+    {
+     "q": "My brother ate two bowls of rice and a whole fish, so he was too ___ to eat any cake.",
+     "ans": "full"
+    },
+    {
+     "q": "The bus was so ___ this morning that I had to stand all the way to school.",
+     "ans": "crowded"
+    },
+    {
+     "q": "I put too much pepper in the soup. It was really ___, and everyone needed water.",
+     "ans": "spicy"
+    },
+    {
+     "q": "The new phone was very popular, so people ___ outside the shop for three hours.",
+     "ans": "waited in line"
+    },
+    {
+     "q": "Grandma left her bag at home, so I ___ for our breakfast.",
+     "ans": "paid"
+    },
+    {
+     "q": "Amy forgot to bring her lunch yesterday, so I ___ my sandwich with her.",
+     "ans": "shared"
+    },
+    {
+     "q": "These shoes were only two hundred dollars. They were really ___.",
+     "ans": "cheap"
+    },
+    {
+     "q": "There are more than fifty ___ in this market, and most of them sell food.",
+     "ans": "stalls"
+    }
+   ]
+  },
+  "verbs": {
+   "text": "Last Sunday, my family (1) {go} to the night market in Douliu. We (2) {not, eat} dinner at home because we (3) {want} to try the food there. My dad (4) {buy} grilled corn, and my mom (5) {drink} papaya milk. I (6) {see} my math teacher at a game stall! He (7) {win} a big toy bear and (8) {give} it to his little girl. We got home at ten, and I was so tired that I (9) {fall} asleep right away.",
+   "ans": [
+    "went",
+    "didn’t eat",
+    "wanted",
+    "bought",
+    "drank",
+    "saw",
+    "won",
+    "gave",
+    "fell"
+   ]
+  },
+  "reading": {
+   "title": "Kevin’s Night at the Market",
+   "paras": [
+    "Kevin goes to a small high school in Yunlin. Last Friday, his English teacher asked everyone in the class to talk to a visitor in English, so Kevin took Emma, a student from Canada, to the night market near the train station.",
+    "When they arrived at seven, the place was so crowded that they had to walk very slowly. Emma wanted to try something new, and Kevin ordered stinky tofu for her. She closed her eyes, took a small bite, and smiled. “It smells terrible, but it tastes great!” she said.",
+    "After that, they waited in line for thirty minutes to buy fried chicken, which was the most popular snack there. It was too big for one person, so they shared it. Kevin wanted to pay, but the owner of the stall did not take his money. “Your friend came from so far away,” the old man said. “This one is a gift from me.”",
+    "On the way home, Emma told Kevin that she would always remember that night. Kevin was happy too, because he spoke English for three hours and was not afraid at all."
+   ],
+   "items": [
+    {
+     "q": "Why did Kevin take Emma to the night market?",
+     "ans": "His teacher asked the class to talk to a visitor in English.",
+     "wrong": [
+      "Emma wanted to buy a gift for her family.",
+      "He wanted to sell snacks there.",
+      "Emma lived near the train station."
+     ],
+     "why": "Paragraph 1"
+    },
+    {
+     "q": "What did Emma think of the stinky tofu?",
+     "ans": "It tasted better than it smelled.",
+     "wrong": [
+      "It was too spicy for her.",
+      "It was too big for one person.",
+      "It was cheaper than fried chicken."
+     ],
+     "why": "Paragraph 2: It smells terrible, but it tastes great!"
+    },
+    {
+     "q": "“…so they shared it.” What does “it” mean?",
+     "ans": "The fried chicken.",
+     "wrong": [
+      "The stinky tofu.",
+      "The stall.",
+      "The money."
+     ],
+     "why": "Paragraph 3: the sentence before"
+    },
+    {
+     "q": "What do we know about the stall owner?",
+     "ans": "He gave them the fried chicken for free.",
+     "wrong": [
+      "He came from Canada.",
+      "He asked Kevin to pay later.",
+      "He was Kevin’s teacher."
+     ],
+     "why": "Paragraph 3: did not take his money"
+    }
+   ]
+  },
+  "notice": {
+   "title": "SUNNY NIGHT MARKET",
+   "lines": [
+    "Open: Friday to Sunday, 5:00 p.m. – 11:30 p.m. (closed on rainy days)",
+    "Free parking before 6:00 p.m.",
+    "Bring your own bag and get NT$5 off at every stall",
+    "No pets in the food area"
+   ],
+   "items": [
+    {
+     "q": "Lily wants to park her car for free. When should she get there?",
+     "ans": "At 5:30 p.m. on Saturday.",
+     "wrong": [
+      "At 7:00 p.m. on Friday.",
+      "At 5:30 p.m. on Monday.",
+      "At 11:00 p.m. on Sunday."
+     ],
+     "why": "Free before 6:00; not open on Monday"
+    },
+    {
+     "q": "What can people do to save money at the stalls?",
+     "ans": "Bring their own bags.",
+     "wrong": [
+      "Come on rainy days.",
+      "Bring their pets.",
+      "Come after 11:30 p.m."
+     ],
+     "why": "NT$5 off at every stall"
+    }
+   ]
+  }
+ }
+}

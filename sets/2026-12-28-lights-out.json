@@ -1,0 +1,258 @@
+{
+ "title": "When the Lights Went Out",
+ "subtitle": "past continuous + present perfect",
+ "labels": {
+  "form": "動詞變化"
+ },
+ "words": [
+  {
+   "w": "happen",
+   "pos": "v",
+   "zh": "發生",
+   "def": "to take place, often when no one planned it"
+  },
+  {
+   "w": "break",
+   "pos": "v",
+   "zh": "打破；弄斷",
+   "def": "to make something go into pieces or stop working"
+  },
+  {
+   "w": "lose",
+   "pos": "v",
+   "zh": "遺失；弄丟",
+   "def": "to not be able to find something"
+  },
+  {
+   "w": "fall",
+   "pos": "v",
+   "zh": "掉落；跌倒",
+   "def": "to go down to the ground by accident"
+  },
+  {
+   "w": "see",
+   "pos": "v",
+   "zh": "看見",
+   "def": "to notice something with your eyes"
+  },
+  {
+   "w": "eat",
+   "pos": "v",
+   "zh": "吃",
+   "def": "to have food"
+  },
+  {
+   "w": "ride",
+   "pos": "v",
+   "zh": "騎",
+   "def": "to sit on a bike or a horse and make it move"
+  },
+  {
+   "w": "take a shower",
+   "pos": "v",
+   "zh": "洗澡（淋浴）",
+   "def": "to wash your body under running water"
+  },
+  {
+   "w": "storm",
+   "pos": "n",
+   "zh": "暴風雨",
+   "def": "very bad weather with strong wind and heavy rain"
+  },
+  {
+   "w": "candle",
+   "pos": "n",
+   "zh": "蠟燭",
+   "def": "a thing that gives a small light when you burn it"
+  },
+  {
+   "w": "flashlight",
+   "pos": "n",
+   "zh": "手電筒",
+   "def": "a small light that you hold in your hand"
+  },
+  {
+   "w": "dark",
+   "pos": "adj",
+   "zh": "黑暗的",
+   "def": "with little or no light"
+  },
+  {
+   "w": "scared",
+   "pos": "adj",
+   "zh": "害怕的",
+   "def": "afraid of something"
+  },
+  {
+   "w": "suddenly",
+   "pos": "n",
+   "zh": "突然",
+   "def": "very quickly, when you do not expect it"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "It was so ___ in the room that I couldn't find the door.",
+   "ans": "dark",
+   "wrong": [
+    "scared",
+    "full",
+    "cheap"
+   ]
+  },
+  {
+   "q": "Please turn on your ___. I can't see the stairs.",
+   "ans": "flashlight",
+   "wrong": [
+    "candle",
+    "storm",
+    "shower"
+   ]
+  },
+  {
+   "q": "My dog is ___ of thunder. It always hides under the bed.",
+   "ans": "scared",
+   "wrong": [
+    "dark",
+    "full",
+    "cheap"
+   ]
+  },
+  {
+   "q": "There was a big ___ last night, and many trees fell down.",
+   "ans": "storm",
+   "wrong": [
+    "candle",
+    "flashlight",
+    "shower"
+   ]
+  },
+  {
+   "q": "I was reading a book. ___, someone knocked on the door.",
+   "ans": "Suddenly",
+   "wrong": [
+    "Never",
+    "Ever",
+    "Before"
+   ]
+  },
+  {
+   "q": "What ___ at school today? Why is everyone so quiet?",
+   "ans": "happened",
+   "wrong": [
+    "lost",
+    "took",
+    "rode"
+   ]
+  }
+ ],
+ "form": [
+  {
+   "q": "I have never ___ a horse. (ride)",
+   "ans": "ridden",
+   "wrong": [
+    "rode",
+    "ride",
+    "riding"
+   ],
+   "note": "ride → rode → ridden；have 後面用 V3"
+  },
+  {
+   "q": "Have you ever ___ your phone? (lose)",
+   "ans": "lost",
+   "wrong": [
+    "lose",
+    "losed",
+    "losing"
+   ],
+   "note": "lose → lost → lost"
+  },
+  {
+   "q": "At ten last night, I ___ TV. (watch)",
+   "ans": "was watching",
+   "wrong": [
+    "watch",
+    "have watched",
+    "am watching"
+   ],
+   "note": "過去某個時間點正在做 → was／were + V-ing"
+  },
+  {
+   "q": "We ___ dinner when the lights went out. (eat)",
+   "ans": "were eating",
+   "wrong": [
+    "was eating",
+    "have eaten",
+    "eat"
+   ],
+   "note": "We → were + V-ing"
+  },
+  {
+   "q": "Tom ___ his leg last year. (break)",
+   "ans": "broke",
+   "wrong": [
+    "has broken",
+    "breaks",
+    "broken"
+   ],
+   "note": "last year → 過去式，不用 have + V3"
+  },
+  {
+   "q": "She has ___ that movie three times. (see)",
+   "ans": "seen",
+   "wrong": [
+    "saw",
+    "see",
+    "seeing"
+   ],
+   "note": "see → saw → seen；has 後面用 V3"
+  }
+ ],
+ "poly": [],
+ "modal": [
+  {
+   "q": "A: Have you ever eaten snake?  B: No, I ___.",
+   "ans": "haven't",
+   "wrong": [
+    "don't",
+    "didn't",
+    "wasn't"
+   ],
+   "note": "Have you …? → Yes, I have.／No, I haven't.",
+   "k": "Have you ever …?"
+  },
+  {
+   "q": "A: ___ were you doing at seven?  B: I was cooking.",
+   "ans": "What",
+   "wrong": [
+    "Where",
+    "Who",
+    "When"
+   ],
+   "note": "問正在做什麼 → What",
+   "k": "What were you doing …?"
+  },
+  {
+   "q": "A: ___ did you see the movie?  B: Last Sunday.",
+   "ans": "When",
+   "wrong": [
+    "What",
+    "Who",
+    "Why"
+   ],
+   "note": "回答是時間 → When",
+   "k": "When did …?"
+  },
+  {
+   "q": "I was sleeping ___ the earthquake happened.",
+   "ans": "when",
+   "wrong": [
+    "so",
+    "but",
+    "because"
+   ],
+   "note": "正在做某事 ＋ when ＋ 突然發生的事",
+   "k": "was …ing when …"
+  }
+ ]
+}

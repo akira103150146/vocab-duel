@@ -1,0 +1,855 @@
+{
+ "id": "2026-12-21-yesterday",
+ "class": "mon-beginner",
+ "date": "2026-12-21",
+ "title": "What Did You Do Yesterday?",
+ "level": "A1–A2",
+ "exam": "tcte",
+ "focus": "past tense",
+ "goal": "Say the past form of 24 verbs without thinking, and talk about yesterday in full sentences.",
+ "paper": [
+  "Verb table (24 verbs)",
+  "Quiz A and Quiz B",
+  "Ten sentences to translate"
+ ],
+ "words": [
+  {
+   "w": "put",
+   "pos": "v",
+   "zh": "放",
+   "pic": "🧥",
+   "def": "to move something to a place and leave it there",
+   "ex": "I put my phone in my bag.",
+   "forms": "put – put – put"
+  },
+  {
+   "w": "cut",
+   "pos": "v",
+   "zh": "切；剪",
+   "pic": "✂️",
+   "def": "to use a knife or scissors on something",
+   "ex": "My dad cut the apple in half.",
+   "forms": "cut – cut – cut"
+  },
+  {
+   "w": "hit",
+   "pos": "v",
+   "zh": "打；撞",
+   "pic": "🏏",
+   "def": "to touch something hard and fast, for example with a bat",
+   "ex": "I hit my head on the door.",
+   "forms": "hit – hit – hit"
+  },
+  {
+   "w": "read",
+   "pos": "v",
+   "zh": "讀",
+   "pic": "📖",
+   "def": "to look at words and understand them",
+   "ex": "I read a good book last week.",
+   "forms": "read – read – read"
+  },
+  {
+   "w": "buy",
+   "pos": "v",
+   "zh": "買",
+   "pic": "🛍️",
+   "def": "to get something by paying money",
+   "ex": "She bought a drink after school.",
+   "forms": "buy – bought – bought"
+  },
+  {
+   "w": "bring",
+   "pos": "v",
+   "zh": "帶來",
+   "pic": "🍱",
+   "def": "to come to a place with something",
+   "ex": "He brought an umbrella to class.",
+   "forms": "bring – brought – brought"
+  },
+  {
+   "w": "catch",
+   "pos": "v",
+   "zh": "接住；趕上",
+   "pic": "🧤",
+   "def": "to stop a ball in the air with your hands",
+   "ex": "Amy caught the ball with one hand.",
+   "forms": "catch – caught – caught"
+  },
+  {
+   "w": "sleep",
+   "pos": "v",
+   "zh": "睡覺",
+   "pic": "😴",
+   "def": "to close your eyes and rest at night",
+   "ex": "I slept for ten hours last Sunday.",
+   "forms": "sleep – slept – slept"
+  },
+  {
+   "w": "leave",
+   "pos": "v",
+   "zh": "離開",
+   "pic": "🚪",
+   "def": "to get out of a place and not stay there",
+   "ex": "We left home at seven this morning.",
+   "forms": "leave – left – left"
+  },
+  {
+   "w": "meet",
+   "pos": "v",
+   "zh": "遇見",
+   "pic": "🤝",
+   "def": "to see and talk to someone for the first time",
+   "ex": "I met my best friend in junior high school.",
+   "forms": "meet – met – met"
+  },
+  {
+   "w": "tell",
+   "pos": "v",
+   "zh": "告訴",
+   "pic": "🗣️👂",
+   "def": "to give someone a story, a joke or some news in words",
+   "ex": "Grandma told me a funny joke.",
+   "forms": "tell – told – told"
+  },
+  {
+   "w": "make",
+   "pos": "v",
+   "zh": "做；製作",
+   "pic": "🎂",
+   "def": "to create something new, such as a cake or a card",
+   "ex": "My mother made dinner last night.",
+   "forms": "make – made – made"
+  },
+  {
+   "w": "have",
+   "pos": "v",
+   "zh": "有；吃",
+   "pic": "🐶🏠",
+   "def": "to own something",
+   "ex": "We had a dog when I was small.",
+   "forms": "have – had – had"
+  },
+  {
+   "w": "find",
+   "pos": "v",
+   "zh": "找到",
+   "pic": "🔍🔑",
+   "def": "to see something again after you lost it",
+   "ex": "I found my key under the bed.",
+   "forms": "find – found – found"
+  },
+  {
+   "w": "go",
+   "pos": "v",
+   "zh": "去",
+   "pic": "🚶➡️",
+   "def": "to travel to a place, such as a park",
+   "ex": "We went to the park yesterday.",
+   "forms": "go – went – gone"
+  },
+  {
+   "w": "eat",
+   "pos": "v",
+   "zh": "吃",
+   "pic": "🍜",
+   "def": "to put food in your mouth and swallow it",
+   "ex": "He ate two eggs this morning.",
+   "forms": "eat – ate – eaten"
+  },
+  {
+   "w": "see",
+   "pos": "v",
+   "zh": "看見",
+   "pic": "👀",
+   "def": "to notice someone or something with your eyes",
+   "ex": "I saw a movie two days ago.",
+   "forms": "see – saw – seen"
+  },
+  {
+   "w": "take",
+   "pos": "v",
+   "zh": "拿；搭乘",
+   "pic": "🚌",
+   "def": "to use a bus, a train or a taxi",
+   "ex": "She took a bus to school this morning.",
+   "forms": "take – took – taken"
+  },
+  {
+   "w": "give",
+   "pos": "v",
+   "zh": "給",
+   "pic": "🎁",
+   "def": "to hand something to someone, such as a present",
+   "ex": "Grandma gave me a new watch.",
+   "forms": "give – gave – given"
+  },
+  {
+   "w": "write",
+   "pos": "v",
+   "zh": "寫",
+   "pic": "✍️",
+   "def": "to put words on paper with a pen",
+   "ex": "I wrote a letter to my aunt.",
+   "forms": "write – wrote – written"
+  },
+  {
+   "w": "drive",
+   "pos": "v",
+   "zh": "開車",
+   "pic": "🚗",
+   "def": "to sit in a car and control it",
+   "ex": "My father drove to Tainan last weekend.",
+   "forms": "drive – drove – driven"
+  },
+  {
+   "w": "speak",
+   "pos": "v",
+   "zh": "說（語言）",
+   "pic": "💬",
+   "def": "to use a language, such as English",
+   "ex": "We spoke English for an hour.",
+   "forms": "speak – spoke – spoken"
+  },
+  {
+   "w": "know",
+   "pos": "v",
+   "zh": "知道；認識",
+   "pic": "💡",
+   "def": "to have the answer in your mind",
+   "ex": "Ben knew all the answers.",
+   "forms": "know – knew – known"
+  },
+  {
+   "w": "come",
+   "pos": "v",
+   "zh": "來",
+   "pic": "👋",
+   "def": "to move toward the person who is talking",
+   "ex": "My cousin came to our house last night.",
+   "forms": "come – came – come"
+  }
+ ],
+ "patterns": [
+  {
+   "p": "I … yesterday.",
+   "zh": "我昨天…"
+  },
+  {
+   "p": "I didn’t … yesterday.",
+   "zh": "我昨天沒有…"
+  },
+  {
+   "p": "Did you … yesterday? – Yes, I did. / No, I didn’t.",
+   "zh": "你昨天有…嗎？"
+  },
+  {
+   "p": "Where did you go yesterday?",
+   "zh": "你昨天去哪裡？"
+  }
+ ],
+ "steps": [
+  {
+   "key": "warm",
+   "min": 7,
+   "acts": [
+    {
+     "type": "flip",
+     "title": "From last time",
+     "ask": "Say the past form!",
+     "items": []
+    },
+    {
+     "type": "drill",
+     "title": "Lightning cards",
+     "t": "flash",
+     "p": "w1",
+     "how": "Students shout the past form. Tap Flip to check, then ✓ or ✗. Try the 30-second speed round too."
+    },
+    {
+     "type": "drill",
+     "title": "Commands",
+     "t": "cmd",
+     "p": "w1",
+     "how": "Say the command. Students do it, then answer “What did I do?” in the past.",
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Say the base verb; students shout the past form. Go faster each round, then try the 30-second speed round. Every student answers at least five times.",
+    "say": [
+     "Say the past!",
+     "Faster!",
+     "Good try. One more time."
+    ],
+    "watch": "Wait three or four seconds before you help. If a student says “goed”, just say “Oh, you went!” and go on. Verbs you mark ✗ come back in the next warm-up.",
+    "exam": "Verb forms are tested in the cloze part, and a wrong tense loses points in the translation."
+   }
+  },
+  {
+   "key": "words",
+   "min": 10,
+   "acts": [
+    {
+     "type": "forms",
+     "title": "Chant the three forms",
+     "groups": [
+      {
+       "name": "All the same. “read” sounds like “red” in the past",
+       "words": [
+        "put",
+        "cut",
+        "hit",
+        "read"
+       ],
+       "say": "put, put, put. cut, cut, cut. hit, hit, hit. reed, red, red."
+      },
+      {
+       "name": "They all end with the same sound",
+       "words": [
+        "buy",
+        "bring",
+        "catch"
+       ]
+      },
+      {
+       "name": "Short vowel in the past",
+       "words": [
+        "sleep",
+        "leave",
+        "meet"
+       ]
+      },
+      {
+       "name": "The last two are the same",
+       "words": [
+        "tell",
+        "make",
+        "have",
+        "find"
+       ]
+      },
+      {
+       "name": "Three different forms",
+       "words": [
+        "go",
+        "eat",
+        "see",
+        "take",
+        "give"
+       ]
+      },
+      {
+       "name": "Three different forms (come goes back to come)",
+       "words": [
+        "write",
+        "drive",
+        "speak",
+        "know",
+        "come"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "words",
+     "title": "Word cards",
+     "swap": true
+    },
+    {
+     "type": "drill",
+     "title": "-ed sounds",
+     "t": "ed",
+     "p": "w1",
+     "how": "Listen, then choose the ending sound: /d/, /t/ or /id/.",
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Clap the rhythm. Read one group together, then the next slide hides the past forms and students say them from memory. Tap Show answer to check.",
+    "say": [
+     "Listen and repeat.",
+     "Now from memory!",
+     "Louder! Clap with me."
+    ],
+    "watch": "“read” is spelled the same in the past but sounds like “red”. bought, brought and caught end with the same sound, so listen for the r in brought.",
+    "exam": "The third form is needed later for “have done” and passive sentences. Students only need to hear it today."
+   }
+  },
+  {
+   "key": "say",
+   "min": 18,
+   "acts": [
+    {
+     "type": "drill",
+     "title": "Say-it cards",
+     "t": "say",
+     "p": "w1",
+     "how": "Students say a full sentence with the verb and the time word. Tap Flip to check, then ask one more question."
+    },
+    {
+     "type": "role",
+     "title": "Ask and answer",
+     "scenes": [
+      {
+       "title": "Last night",
+       "a": "You",
+       "b": "Your friend",
+       "lines": [
+        [
+         "b",
+         "What did you do last night?"
+        ],
+        [
+         "a",
+         "I [[ate noodles]] and [[saw a movie]]."
+        ],
+        [
+         "b",
+         "Did you [[sleep well]]?"
+        ],
+        [
+         "a",
+         "No, I didn’t. I [[slept for five hours]]."
+        ],
+        [
+         "b",
+         "Oh no! What time did you [[leave home]] this morning?"
+        ],
+        [
+         "a",
+         "I [[left home]] at [[seven]]."
+        ]
+       ],
+       "ideas": [
+        "made a cake",
+        "read a book",
+        "wrote a letter",
+        "met a friend",
+        "get up / got up",
+        "come to school / came to school",
+        "six thirty",
+        "eight"
+       ]
+      },
+      {
+       "title": "Last weekend",
+       "a": "You",
+       "b": "Your friend",
+       "lines": [
+        [
+         "b",
+         "Where did you go last weekend?"
+        ],
+        [
+         "a",
+         "I went to [[the park]] with [[my cousin]]."
+        ],
+        [
+         "b",
+         "How did you go there?"
+        ],
+        [
+         "a",
+         "We [[took a bus]]."
+        ],
+        [
+         "b",
+         "What did you do there?"
+        ],
+        [
+         "a",
+         "We [[ate ice cream]], and I [[found a coin]]!"
+        ]
+       ],
+       "ideas": [
+        "the beach",
+        "the night market",
+        "my sister",
+        "took a train",
+        "went by car",
+        "bought a drink",
+        "caught a ball",
+        "met our teacher"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "drill",
+     "title": "Time machine",
+     "t": "triple",
+     "p": "w1",
+     "how": "Same verb, three sentences: past, now, future. Students speak first, then tap to check.",
+     "swap": true
+    },
+    {
+     "type": "drill",
+     "title": "Weekend questions",
+     "t": "ask",
+     "p": "w1",
+     "how": "Draw a card and read the question. Students answer in a full sentence, then ask a friend.",
+     "swap": true
+    },
+    {
+     "type": "drill",
+     "title": "Keep it going",
+     "t": "keep",
+     "p": "w1",
+     "how": "Tell a short true story. Students react first, then ask a question.",
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Do the cards with the whole class for about eight minutes. Then use the two dialogues in pairs: read, hide the key words, swap roles with their own ideas. Aim for eight full sentences from every student.",
+    "say": [
+     "Yesterday, I …",
+     "Ask your partner the same question.",
+     "Tell me more!"
+    ],
+    "watch": "The cards mix past, now and future, so students must read the time word. Do not stop them for small mistakes; say the correct sentence back to them.",
+    "exam": "The dialogue part has 10 questions (20 points). “What did you …?”, “Where did you …?” and “Did you …?” are very common there."
+   }
+  },
+  {
+   "key": "exam",
+   "min": 15,
+   "acts": [
+    {
+     "type": "mc",
+     "title": "Dialogue",
+     "items": [
+      {
+       "q": "A: Where did you go last Sunday?\nB: ___",
+       "ans": "I went to the beach.",
+       "wrong": [
+        "I will go to the beach.",
+        "I went there by bus.",
+        "Yes, I did."
+       ],
+       "why": "Where asks about a place, and did tells you it is past.",
+       "k": "Where did you go?"
+      },
+      {
+       "q": "A: Did you see my phone?\nB: ___ It’s under your book.",
+       "ans": "Yes, I did.",
+       "wrong": [
+        "No, I didn’t.",
+        "Yes, it is.",
+        "I bought it."
+       ],
+       "why": "Read the next sentence: B knows where the phone is. Did you …? – Yes, I did.",
+       "k": "Did you see …?"
+      },
+      {
+       "q": "A: You look tired. ___\nB: Only four hours.",
+       "ans": "How long did you sleep last night?",
+       "wrong": [
+        "When did you sleep last night?",
+        "Where did you sleep last night?",
+        "Why did you sleep last night?"
+       ],
+       "why": "“Four hours” answers How long.",
+       "k": "How long did you sleep?"
+      }
+     ]
+    },
+    {
+     "type": "trans",
+     "title": "Ten sentences",
+     "items": [
+      {
+       "zh": "我昨天看了一部很好看的電影。",
+       "hint": "movie, good",
+       "en": "I saw a very good movie yesterday.",
+       "k": "see – saw",
+       "alt": [
+        "I watched a very good movie yesterday."
+       ]
+      },
+      {
+       "zh": "他上星期買了一個新書包。",
+       "hint": "bag",
+       "en": "He bought a new bag last week.",
+       "k": "buy – bought",
+       "alt": [
+        "He bought a new school bag last week."
+       ]
+      },
+      {
+       "zh": "我們昨天晚上沒有吃晚餐。",
+       "hint": "dinner",
+       "en": "We didn’t eat dinner last night.",
+       "k": "didn’t eat",
+       "alt": [
+        "We didn’t have dinner last night."
+       ]
+      },
+      {
+       "zh": "她沒有搭公車去學校，她走路去。",
+       "hint": "take a bus, walk",
+       "en": "She didn’t take a bus to school. She walked.",
+       "k": "didn’t take",
+       "alt": [
+        "She walked to school. She didn’t take a bus."
+       ]
+      },
+      {
+       "zh": "你昨天去哪裡了？",
+       "hint": "where",
+       "en": "Where did you go yesterday?",
+       "k": "Where did you go?"
+      },
+      {
+       "zh": "你昨晚睡得好嗎？",
+       "hint": "well",
+       "en": "Did you sleep well last night?",
+       "k": "Did you sleep …?"
+      },
+      {
+       "zh": "老師給了我們很多作業。",
+       "hint": "homework",
+       "en": "The teacher gave us a lot of homework.",
+       "k": "give – gave",
+       "alt": [
+        "Our teacher gave us a lot of homework."
+       ]
+      },
+      {
+       "zh": "我媽媽做了一個蛋糕，我吃了一大塊。",
+       "hint": "piece",
+       "en": "My mother made a cake, and I ate a big piece.",
+       "k": "make – made"
+      },
+      {
+       "zh": "誰寫了這封信？",
+       "hint": "letter, who",
+       "en": "Who wrote this letter?",
+       "k": "Who wrote …?"
+      },
+      {
+       "zh": "我們昨天在公園遇到我們的老師。",
+       "hint": "park",
+       "en": "We met our teacher in the park yesterday.",
+       "k": "meet – met",
+       "alt": [
+        "Yesterday, we met our teacher in the park."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "drill",
+     "title": "Mini quiz",
+     "t": "quiz",
+     "p": "w1",
+     "how": "Five mixed questions. Students show 1 to 4 fingers before you tap.",
+     "swap": true
+    },
+    {
+     "type": "drill",
+     "title": "Fix it",
+     "t": "fix",
+     "p": "w1",
+     "how": "Students find the mistake and say why. Then tap Flip.",
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Three quick dialogue questions first. Then students write the ten sentences on paper for eight minutes. Stop on time, show the answers one by one, and let students correct with another colour.",
+    "say": [
+     "Pens down!",
+     "What is the past form?",
+     "Fix your own mistakes."
+    ],
+    "watch": "After did and didn’t, use the base verb: students often write “didn’t ate” and “Did you went”. “Who wrote …?” does not need did.",
+    "exam": "The written part of the exam has one Chinese-to-English sentence (6 points). A wrong verb form loses points, so students must check every verb."
+   }
+  },
+  {
+   "key": "duel",
+   "min": 10,
+   "acts": [
+    {
+     "type": "drill",
+     "title": "Two teams",
+     "t": "duel",
+     "p": "w1",
+     "how": "Read the time card first, then choose the verb. Teams take turns.",
+     "m": "team"
+    },
+    {
+     "type": "drill",
+     "title": "Beat the boss",
+     "t": "duel",
+     "p": "w1",
+     "how": "The whole class plays together. Every right answer takes one heart.",
+     "m": "boss",
+     "swap": true
+    },
+    {
+     "type": "duel",
+     "title": "Word and sentence duel",
+     "mode": "teams",
+     "n": 12,
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Two teams take turns. They read the time card before they look at the verb. For one extra point, the team makes its own sentence with the verb.",
+    "say": [
+     "Team Red, your turn!",
+     "Look at the time card.",
+     "Make a sentence for one more point!"
+    ],
+    "watch": "One student may answer everything. Ask a different student to tap each time.",
+    "exam": "Choosing the right tense from a time word is a common question type. Wrong answers come back in the next warm-up."
+   }
+  }
+ ],
+ "duel": {
+  "cloze": [
+   {
+    "q": "I was so tired that I ___ for ten hours last night.",
+    "ans": "slept",
+    "wrong": [
+     "left",
+     "met",
+     "told"
+    ]
+   },
+   {
+    "q": "My grandpa ___ me a red envelope last New Year.",
+    "ans": "gave",
+    "wrong": [
+     "knew",
+     "came",
+     "slept"
+    ]
+   },
+   {
+    "q": "The movie started at six, but we ___ home at seven, so we were late.",
+    "ans": "left",
+    "wrong": [
+     "read",
+     "told",
+     "wrote"
+    ]
+   },
+   {
+    "q": "Jenny ___ a long letter to her friend in Japan yesterday.",
+    "ans": "wrote",
+    "wrong": [
+     "drove",
+     "ate",
+     "met"
+    ]
+   },
+   {
+    "q": "I looked for my keys for an hour. Finally, I ___ them in my coat.",
+    "ans": "found",
+    "wrong": [
+     "spoke",
+     "drove",
+     "slept"
+    ]
+   },
+   {
+    "q": "Mr. Wu ___ us to the airport in his new car.",
+    "ans": "drove",
+    "wrong": [
+     "cut",
+     "read",
+     "knew"
+    ]
+   }
+  ],
+  "form": [
+   {
+    "q": "We ___ to the zoo last Saturday. (go)",
+    "ans": "went",
+    "wrong": [
+     "go",
+     "gone",
+     "goes"
+    ],
+    "note": "go → went → gone"
+   },
+   {
+    "q": "Did you ___ your lunch today? (bring)",
+    "ans": "bring",
+    "wrong": [
+     "brought",
+     "brings",
+     "bringing"
+    ],
+    "note": "did 後面用原形"
+   },
+   {
+    "q": "He didn’t ___ the bus this morning. (catch)",
+    "ans": "catch",
+    "wrong": [
+     "caught",
+     "catches",
+     "catching"
+    ],
+    "note": "didn’t 後面用原形"
+   },
+   {
+    "q": "She ___ a cake for her mother two days ago. (make)",
+    "ans": "made",
+    "wrong": [
+     "make",
+     "makes",
+     "making"
+    ],
+    "note": "make → made → made"
+   },
+   {
+    "q": "They ___ their teacher in the park yesterday. (see)",
+    "ans": "saw",
+    "wrong": [
+     "see",
+     "seen",
+     "sees"
+    ],
+    "note": "see → saw → seen"
+   }
+  ],
+  "modal": [
+   {
+    "q": "A: ___ did you go last weekend?  B: I went to Tainan.",
+    "ans": "Where",
+    "wrong": [
+     "What",
+     "Who",
+     "Why"
+    ],
+    "note": "回答是地點，用 Where",
+    "k": "Where did you go?"
+   },
+   {
+    "q": "A: ___ you eat breakfast this morning?  B: Yes, I did.",
+    "ans": "Did",
+    "wrong": [
+     "Do",
+     "Were",
+     "Will"
+    ],
+    "note": "回答是 did，問句用 Did",
+    "k": "Did you …?"
+   },
+   {
+    "q": "Who ___ this letter? There is no name on it.",
+    "ans": "wrote",
+    "wrong": [
+     "write",
+     "did write",
+     "writing"
+    ],
+    "note": "Who 當主詞，不加 did",
+    "k": "Who wrote …?"
+   }
+  ]
+ }
+}

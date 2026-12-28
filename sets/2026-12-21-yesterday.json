@@ -1,0 +1,297 @@
+{
+ "title": "What Did You Do Yesterday?",
+ "subtitle": "past tense",
+ "labels": {
+  "form": "動詞變化"
+ },
+ "words": [
+  {
+   "w": "put",
+   "pos": "v",
+   "zh": "放",
+   "def": "to move something to a place and leave it there"
+  },
+  {
+   "w": "cut",
+   "pos": "v",
+   "zh": "切；剪",
+   "def": "to use a knife or scissors on something"
+  },
+  {
+   "w": "hit",
+   "pos": "v",
+   "zh": "打；撞",
+   "def": "to touch something hard and fast, for example with a bat"
+  },
+  {
+   "w": "read",
+   "pos": "v",
+   "zh": "讀",
+   "def": "to look at words and understand them"
+  },
+  {
+   "w": "buy",
+   "pos": "v",
+   "zh": "買",
+   "def": "to get something by paying money"
+  },
+  {
+   "w": "bring",
+   "pos": "v",
+   "zh": "帶來",
+   "def": "to come to a place with something"
+  },
+  {
+   "w": "catch",
+   "pos": "v",
+   "zh": "接住；趕上",
+   "def": "to stop a ball in the air with your hands"
+  },
+  {
+   "w": "sleep",
+   "pos": "v",
+   "zh": "睡覺",
+   "def": "to close your eyes and rest at night"
+  },
+  {
+   "w": "leave",
+   "pos": "v",
+   "zh": "離開",
+   "def": "to get out of a place and not stay there"
+  },
+  {
+   "w": "meet",
+   "pos": "v",
+   "zh": "遇見",
+   "def": "to see and talk to someone for the first time"
+  },
+  {
+   "w": "tell",
+   "pos": "v",
+   "zh": "告訴",
+   "def": "to give someone a story, a joke or some news in words"
+  },
+  {
+   "w": "make",
+   "pos": "v",
+   "zh": "做；製作",
+   "def": "to create something new, such as a cake or a card"
+  },
+  {
+   "w": "have",
+   "pos": "v",
+   "zh": "有；吃",
+   "def": "to own something"
+  },
+  {
+   "w": "find",
+   "pos": "v",
+   "zh": "找到",
+   "def": "to see something again after you lost it"
+  },
+  {
+   "w": "go",
+   "pos": "v",
+   "zh": "去",
+   "def": "to travel to a place, such as a park"
+  },
+  {
+   "w": "eat",
+   "pos": "v",
+   "zh": "吃",
+   "def": "to put food in your mouth and swallow it"
+  },
+  {
+   "w": "see",
+   "pos": "v",
+   "zh": "看見",
+   "def": "to notice someone or something with your eyes"
+  },
+  {
+   "w": "take",
+   "pos": "v",
+   "zh": "拿；搭乘",
+   "def": "to use a bus, a train or a taxi"
+  },
+  {
+   "w": "give",
+   "pos": "v",
+   "zh": "給",
+   "def": "to hand something to someone, such as a present"
+  },
+  {
+   "w": "write",
+   "pos": "v",
+   "zh": "寫",
+   "def": "to put words on paper with a pen"
+  },
+  {
+   "w": "drive",
+   "pos": "v",
+   "zh": "開車",
+   "def": "to sit in a car and control it"
+  },
+  {
+   "w": "speak",
+   "pos": "v",
+   "zh": "說（語言）",
+   "def": "to use a language, such as English"
+  },
+  {
+   "w": "know",
+   "pos": "v",
+   "zh": "知道；認識",
+   "def": "to have the answer in your mind"
+  },
+  {
+   "w": "come",
+   "pos": "v",
+   "zh": "來",
+   "def": "to move toward the person who is talking"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "I was so tired that I ___ for ten hours last night.",
+   "ans": "slept",
+   "wrong": [
+    "left",
+    "met",
+    "told"
+   ]
+  },
+  {
+   "q": "My grandpa ___ me a red envelope last New Year.",
+   "ans": "gave",
+   "wrong": [
+    "knew",
+    "came",
+    "slept"
+   ]
+  },
+  {
+   "q": "The movie started at six, but we ___ home at seven, so we were late.",
+   "ans": "left",
+   "wrong": [
+    "read",
+    "told",
+    "wrote"
+   ]
+  },
+  {
+   "q": "Jenny ___ a long letter to her friend in Japan yesterday.",
+   "ans": "wrote",
+   "wrong": [
+    "drove",
+    "ate",
+    "met"
+   ]
+  },
+  {
+   "q": "I looked for my keys for an hour. Finally, I ___ them in my coat.",
+   "ans": "found",
+   "wrong": [
+    "spoke",
+    "drove",
+    "slept"
+   ]
+  },
+  {
+   "q": "Mr. Wu ___ us to the airport in his new car.",
+   "ans": "drove",
+   "wrong": [
+    "cut",
+    "read",
+    "knew"
+   ]
+  }
+ ],
+ "form": [
+  {
+   "q": "We ___ to the zoo last Saturday. (go)",
+   "ans": "went",
+   "wrong": [
+    "go",
+    "gone",
+    "goes"
+   ],
+   "note": "go → went → gone"
+  },
+  {
+   "q": "Did you ___ your lunch today? (bring)",
+   "ans": "bring",
+   "wrong": [
+    "brought",
+    "brings",
+    "bringing"
+   ],
+   "note": "did 後面用原形"
+  },
+  {
+   "q": "He didn't ___ the bus this morning. (catch)",
+   "ans": "catch",
+   "wrong": [
+    "caught",
+    "catches",
+    "catching"
+   ],
+   "note": "didn't 後面用原形"
+  },
+  {
+   "q": "She ___ a cake for her mother two days ago. (make)",
+   "ans": "made",
+   "wrong": [
+    "make",
+    "makes",
+    "making"
+   ],
+   "note": "make → made → made"
+  },
+  {
+   "q": "They ___ their teacher in the park yesterday. (see)",
+   "ans": "saw",
+   "wrong": [
+    "see",
+    "seen",
+    "sees"
+   ],
+   "note": "see → saw → seen"
+  }
+ ],
+ "poly": [],
+ "modal": [
+  {
+   "q": "A: ___ did you go last weekend?  B: I went to Tainan.",
+   "ans": "Where",
+   "wrong": [
+    "What",
+    "Who",
+    "Why"
+   ],
+   "note": "回答是地點，用 Where",
+   "k": "Where did you go?"
+  },
+  {
+   "q": "A: ___ you eat breakfast this morning?  B: Yes, I did.",
+   "ans": "Did",
+   "wrong": [
+    "Do",
+    "Were",
+    "Will"
+   ],
+   "note": "回答是 did，問句用 Did",
+   "k": "Did you …?"
+  },
+  {
+   "q": "Who ___ this letter? There is no name on it.",
+   "ans": "wrote",
+   "wrong": [
+    "write",
+    "did write",
+    "writing"
+   ],
+   "note": "Who 當主詞，不加 did",
+   "k": "Who wrote …?"
+  }
+ ]
+}

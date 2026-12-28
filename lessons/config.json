@@ -1,0 +1,156 @@
+{
+ "classes": [
+  {
+   "id": "mon-beginner",
+   "name": "Monday beginners",
+   "exam": "tcte"
+  }
+ ],
+ "exams": {
+  "tcte": {
+   "name": "TCTE",
+   "zh": "統測",
+   "about": "University entrance exam for vocational high school students. Reading and writing only: no listening, no speaking.",
+   "parts": [
+    [
+     "Vocabulary, dialogue, cloze, reading (42 multiple-choice questions)",
+     84
+    ],
+    [
+     "Fill in two words (first letters given)",
+     4
+    ],
+    [
+     "Put the words in order",
+     6
+    ],
+    [
+     "Translate one sentence from Chinese to English",
+     6
+    ]
+   ]
+  },
+  "cap": {
+   "name": "CAP",
+   "zh": "會考",
+   "about": "National exam at the end of junior high school. The English test is reading and listening, all multiple choice: no writing, no speaking.",
+   "parts": [
+    [
+     "Reading: single sentences, then passages, charts and notices",
+     "43 questions"
+    ],
+    [
+     "Listening: sentences, short answers, short talks",
+     "21 questions"
+    ]
+   ]
+  },
+  "gsat": {
+   "name": "GSAT",
+   "zh": "學測",
+   "about": "University entrance exam for high school students. Mostly reading, plus translation and an essay.",
+   "parts": [
+    [
+     "Vocabulary",
+     10
+    ],
+    [
+     "Cloze",
+     10
+    ],
+    [
+     "Fill in from a word box",
+     10
+    ],
+    [
+     "Put sentences back into a passage",
+     8
+    ],
+    [
+     "Reading",
+     24
+    ],
+    [
+     "Mixed questions (short written answers)",
+     10
+    ],
+    [
+     "Translate two sentences from Chinese to English",
+     8
+    ],
+    [
+     "Essay",
+     20
+    ]
+   ]
+  },
+  "gept1": {
+   "name": "GEPT Elementary",
+   "zh": "英檢初級",
+   "about": "Taiwan’s English test, level 1. Four skills: listening and reading are multiple choice; speaking and writing are separate tests.",
+   "parts": [
+    [
+     "Listening: pictures, answering questions, short conversations, short talks",
+     "30 questions"
+    ],
+    [
+     "Reading: vocabulary, cloze, reading",
+     "30 questions"
+    ],
+    [
+     "Speaking: repeat, read aloud, answer questions",
+     "18 questions"
+    ],
+    [
+     "Writing: single sentences and a short paragraph",
+     "16 questions"
+    ]
+   ]
+  },
+  "gept2": {
+   "name": "GEPT Intermediate",
+   "zh": "英檢中級",
+   "about": "Taiwan’s English test, level 2. Four skills: listening and reading are multiple choice; speaking and writing are separate tests.",
+   "parts": [
+    [
+     "Listening: pictures, answering questions, short conversations, short talks",
+     "35 questions"
+    ],
+    [
+     "Reading: vocabulary, cloze, reading",
+     "35 questions"
+    ],
+    [
+     "Speaking: read aloud, answer questions, describe a picture",
+     "13 questions"
+    ],
+    [
+     "Writing: Chinese-to-English translation and an essay",
+     "2 questions"
+    ]
+   ]
+  }
+ },
+ "steps": {
+  "warm": {
+   "name": "Warm up",
+   "about": "Bring back what was wrong last time"
+  },
+  "words": {
+   "name": "Words",
+   "about": "Meet today’s words"
+  },
+  "say": {
+   "name": "Say it",
+   "about": "Use the words in a real conversation"
+  },
+  "exam": {
+   "name": "Exam",
+   "about": "The same words as exam questions"
+  },
+  "duel": {
+   "name": "Duel",
+   "about": "Compete, and see what stuck"
+  }
+ }
+}

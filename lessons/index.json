@@ -1,0 +1,52 @@
+[
+ {
+  "id": "2026-12-21-yesterday",
+  "class": "mon-beginner",
+  "date": "2026-12-21",
+  "title": "What Did You Do Yesterday?",
+  "exam": "tcte",
+  "focus": "past tense",
+  "words": 24,
+  "minutes": 60
+ },
+ {
+  "id": "2027-01-04-convenience-store",
+  "class": "mon-beginner",
+  "date": "2027-01-04",
+  "title": "At the Convenience Store",
+  "exam": "tcte",
+  "focus": "past tense",
+  "words": 12,
+  "minutes": 60
+ },
+ {
+  "id": "2027-01-11-bubble-tea",
+  "class": "mon-beginner",
+  "date": "2027-01-11",
+  "title": "The Best Bubble Tea in Town",
+  "exam": "tcte",
+  "focus": "comparatives and superlatives",
+  "words": 12,
+  "minutes": 60
+ },
+ {
+  "id": "2026-12-28-lights-out",
+  "class": "mon-beginner",
+  "date": "2026-12-28",
+  "title": "When the Lights Went Out",
+  "exam": "tcte",
+  "focus": "past continuous + present perfect",
+  "words": 14,
+  "minutes": 60
+ },
+ {
+  "id": "2027-01-18-night-market",
+  "class": "mon-beginner",
+  "date": "2027-01-18",
+  "title": "At the Night Market",
+  "exam": "tcte",
+  "focus": "past tense",
+  "words": 12,
+  "minutes": 60
+ }
+]

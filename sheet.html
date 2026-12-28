@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Handout</title><link rel="icon" href="icon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:11mm 13mm}*{box-sizing:border-box}
+body{font:11pt/1.45 "Times New Roman","Microsoft JhengHei",serif;color:#000;background:#fff;max-width:190mm;margin:0 auto;padding:10px}
+h1{font-size:16pt;margin:0;text-align:center}.info{display:flex;justify-content:space-between;border-bottom:1.5px solid #000;padding:2mm 0;margin-bottom:1mm}
+h2{font-size:11.5pt;background:#e9e9e9;padding:.8mm 2.5mm;margin:3.2mm 0 1.4mm;break-after:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.bank{border:1px dashed #444;padding:1.2mm 3mm;text-align:center;margin-bottom:1.5mm}.bank span{margin:0 3.2mm;white-space:nowrap}
+.q{display:flex;gap:2mm;margin:1.1mm 0;break-inside:avoid}.q>i{font-style:normal;min-width:7mm}.q>div{flex:1}
+.b{display:inline-block;border-bottom:1px solid #000;min-width:30mm;text-align:center;line-height:1.2}.o{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm}.o.one{grid-template-columns:1fr}
+.ln{display:block;border-bottom:1px solid #000;height:8.2mm}.pass{border:1px solid #000;padding:2mm 3.5mm;text-align:justify}.pass h3{text-align:center;margin:0 0 1mm;font-size:12pt}.pass p{margin:0 0 .8mm;text-indent:6mm}
+.not{border:2px solid #000;padding:2mm 4mm;margin-bottom:1.5mm;break-inside:avoid}.not h3{text-align:center;margin:0 0 1mm;font-size:12pt}
+.pb{break-before:page}.a{color:#c00;font-weight:700}.why{color:#c00;font-size:9.5pt}.bar{margin:0 0 10px}.bar button{font:inherit;padding:8px 20px;min-height:44px}@media print{.bar{display:none}body{padding:0;max-width:none}}
+</style></head><body><div class="bar"><button onclick="print()">Print</button></div><div id="g">Loading…</div>
+<script src="lesson-core.js"></script>
+<script>
+(async()=>{
+ const g=$("g");let L;try{L=await getJSON("lessons/"+param("l")+".json");if(!L.sheet)throw 0}catch(e){g.textContent="No handout for this lesson.";return}
+ const K=param("key")==="1",S=L.sheet,B=(a,w=30)=>K?`<span class="a">${esc(a)}</span>`:`<span class="b" style="min-width:${w}mm">&nbsp;</span>`,Q=(n,h)=>`<div class="q"><i>${n}.</i><div>${h}</div></div>`;
+ const mc=(items,seed,from=1)=>letterOrders(items,L.id+seed).map((o,i)=>{const x=items[i],long=Math.max(...o.opts.map(t=>t.length))>42;return Q(from+i,`${K?`<span class="a">(${o.key})</span> `:"(&nbsp;&nbsp;&nbsp;&nbsp;) "}${esc(x.q)}<div class="o${long?" one":""}">${o.opts.map((t,j)=>`<span>(${"ABCD"[j]}) ${esc(t)}</span>`).join("")}</div>${K&&x.why?`<div class="why">${esc(x.why)}</div>`:""}`)}).join("");
+ const ex=L.steps.find(s=>s.key==="exam").acts,ord=(ex.find(a=>a.type==="order")||{items:[]}).items,tr=(ex.find(a=>a.type==="trans")||{items:[]}).items;let h=`<h1>${esc(L.title)}${K?" (answer key)":""}</h1><div class="info"><span>Name: ＿＿＿＿＿＿＿＿</span><span>Date: ＿＿＿＿＿＿</span></div>`;
+ h+=`<h2>Part 1　Choose words from the box. Two words are extra.</h2><div class="bank">${S.bank.words.map(w=>`<span>${esc(w)}</span>`).join(" ")}</div>`+S.bank.items.map((x,i)=>Q(i+1,esc(x.q).replace("___",B(x.ans)))).join("");
+ h+=`<h2>Part 2　Write the correct form of each verb.</h2><div style="line-height:1.95">${esc(S.verbs.text).replace(/\((\d+)\) \{(.+?)\}/g,(m,n,v)=>`(${n}) ${B(S.verbs.ans[n-1],27)} (${v})`)}</div>`;
+ // 課堂部分：重組、翻譯，加上需要看著文章做的題型（克漏字、文意選填、短文）
+ const body=t=>`<div class="pass"><p>${esc(t).replace(/\((\d+)\)/g,(m,n)=>`<b>(${n})</b> ____`)}</p></div>`;let cn=ord.length+tr.length;
+ const inclass=ex.filter(a=>!a.swap&&["cloze","bank","read"].includes(a.type)||(!a.swap&&a.type==="mc"&&!ord.length&&!tr.length)).map((a,k)=>{const from=cn+1;cn+=a.items.length;const t=`<h2>${esc(a.title)}</h2>`;
+  if(a.type==="mc")return t+mc(a.items.map(x=>({...x,q:x.q.replace("___","______")})),"m"+k,from);
+  if(a.type==="read")return t+`<div class="not">${a.head?`<h3>${esc(a.head)}</h3>`:""}<div style="white-space:pre-line">${esc(a.text)}</div></div>`+mc(a.items,"c"+k,from);
+  if(a.type==="cloze")return t+body(a.text)+mc(a.items.map((x,i)=>({...x,q:`(${i+1})`})),"c"+k,from);
+  const B=mix(a.bank,L.id+"b"+k);return t+`<div class="bank" style="text-align:left">${B.map((o,i)=>`<span style="white-space:normal">(${"ABCDEFGHIJKL"[i]}) ${esc(o)}</span>`).join(" ")}</div>`+body(a.text)+(K?a.items.map((x,i)=>`<div><span class="a">(${i+1}) ${"ABCDEFGHIJKL"[B.indexOf(x.ans)]}　${esc(x.ans)}</span> <span class="why">${esc(x.why||"")}</span></div>`).join(""):`<div>${a.items.map((x,i)=>`(${i+1}) ______`).join("　")}</div>`);}).join("");
+ h+=(ord.length+tr.length?`<h2>Part 3　In class: write whole sentences.</h2>`:`<h2>Part 3　In class</h2>`)+ord.map((x,i)=>Q(i+1,`${mix(x.chunks,L.id+"o"+i).map(esc).join(" / ")}　( ${esc(x.ans.slice(-1))} )${K?`<div class="a">${esc(x.ans)}</div>`:'<span class="ln"></span>'}`)).join("")+tr.map((x,i)=>Q(ord.length+i+1,`${esc(x.zh)}${K?`<div class="a">${esc(x.en)}</div>${(x.alt||[]).map(t=>`<div class="why">Also right: ${esc(t)}</div>`).join("")}`:'<span class="ln"></span><span class="ln"></span>'}`)).join("")+inclass;
+ h+=`<div class="pb"></div><h2>Part 4　Read the story and choose the best answers.</h2><div class="pass"><h3>${esc(S.reading.title)}</h3>${S.reading.paras.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`+mc(S.reading.items,"r");
+ if(S.notice)h+=`<h2>Part 5　Read the notice and choose the best answers.</h2><div class="not"><h3>${esc(S.notice.title)}</h3>${S.notice.lines.map(t=>`<div>• ${esc(t)}</div>`).join("")}</div>`+mc(S.notice.items,"n",S.reading.items.length+1);
+ if(K)document.body.style.fontSize="10pt";g.innerHTML=h;document.title=L.title+(K?" - answer key":" - handout");
+})();
+</script></body></html>

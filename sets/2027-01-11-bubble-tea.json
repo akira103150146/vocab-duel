@@ -1,0 +1,254 @@
+{
+ "title": "The Best Bubble Tea in Town",
+ "subtitle": "comparatives and superlatives",
+ "labels": {
+  "form": "動詞變化"
+ },
+ "words": [
+  {
+   "w": "flavor",
+   "pos": "n",
+   "zh": "口味",
+   "def": "the special taste of a food or drink, such as mango or chocolate"
+  },
+  {
+   "w": "topping",
+   "pos": "n",
+   "zh": "配料",
+   "def": "something extra that you add to a drink, a pizza or ice cream"
+  },
+  {
+   "w": "chewy",
+   "pos": "adj",
+   "zh": "有嚼勁的；Q彈的",
+   "def": "used for soft food that you need to bite many times"
+  },
+  {
+   "w": "popular",
+   "pos": "adj",
+   "zh": "受歡迎的",
+   "def": "liked by many people"
+  },
+  {
+   "w": "healthy",
+   "pos": "adj",
+   "zh": "健康的",
+   "def": "good for your body"
+  },
+  {
+   "w": "fresh",
+   "pos": "adj",
+   "zh": "新鮮的",
+   "def": "made or picked a short time ago; not old"
+  },
+  {
+   "w": "bitter",
+   "pos": "adj",
+   "zh": "苦的",
+   "def": "having a strong taste like black coffee, not sweet"
+  },
+  {
+   "w": "straw",
+   "pos": "n",
+   "zh": "吸管",
+   "def": "a long, thin tube that you use to drink"
+  },
+  {
+   "w": "menu",
+   "pos": "n",
+   "zh": "菜單",
+   "def": "a list of the food and drinks that a shop sells"
+  },
+  {
+   "w": "shake",
+   "pos": "v",
+   "zh": "搖；搖晃",
+   "def": "to move something quickly up and down or from side to side"
+  },
+  {
+   "w": "pour",
+   "pos": "v",
+   "zh": "倒（液體）",
+   "def": "to make a drink or water run out of one thing into another"
+  },
+  {
+   "w": "invent",
+   "pos": "v",
+   "zh": "發明",
+   "def": "to make or think of something that nobody made before"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "Please ___ the bottle before you drink it. All the fruit is at the bottom.",
+   "ans": "shake",
+   "wrong": [
+    "invent",
+    "forget",
+    "wait"
+   ]
+  },
+  {
+   "q": "This coffee is so ___! Can I have some sugar, please?",
+   "ans": "bitter",
+   "wrong": [
+    "popular",
+    "healthy",
+    "chewy"
+   ]
+  },
+  {
+   "q": "Can I see the ___? I want to know what drinks you have.",
+   "ans": "menu",
+   "wrong": [
+    "straw",
+    "receipt",
+    "topping"
+   ]
+  },
+  {
+   "q": "The pearls are at the bottom of my cup. I need a big ___ to drink them.",
+   "ans": "straw",
+   "wrong": [
+    "menu",
+    "flavor",
+    "shelf"
+   ]
+  },
+  {
+   "q": "Who ___ the first telephone in the world?",
+   "ans": "invented",
+   "wrong": [
+    "poured",
+    "waited",
+    "shook"
+   ]
+  },
+  {
+   "q": "What ___ of ice cream do you want, mango or chocolate?",
+   "ans": "flavor",
+   "wrong": [
+    "straw",
+    "menu",
+    "discount"
+   ]
+  },
+  {
+   "q": "These vegetables are really ___. The farmer picked them this morning.",
+   "ans": "fresh",
+   "wrong": [
+    "thirsty",
+    "crowded",
+    "angry"
+   ]
+  },
+  {
+   "q": "Everyone in my class loves this song. It's very ___.",
+   "ans": "popular",
+   "wrong": [
+    "chewy",
+    "bitter",
+    "thirsty"
+   ]
+  }
+ ],
+ "form": [
+  {
+   "q": "This cup is ___ than that one. (big)",
+   "ans": "bigger",
+   "wrong": [
+    "big",
+    "biggest",
+    "more big"
+   ],
+   "note": "big → bigger → biggest"
+  },
+  {
+   "q": "Green tea is ___ than soda. (healthy)",
+   "ans": "healthier",
+   "wrong": [
+    "healthy",
+    "healthiest",
+    "healthyer"
+   ],
+   "note": "去 y 加 ier"
+  },
+  {
+   "q": "This is the ___ of all the drinks on the menu. (cheap)",
+   "ans": "cheapest",
+   "wrong": [
+    "cheap",
+    "cheaper",
+    "most cheap"
+   ],
+   "note": "短的形容詞加 est"
+  },
+  {
+   "q": "My drink is good, but yours is ___ than mine. (good)",
+   "ans": "better",
+   "wrong": [
+    "gooder",
+    "best",
+    "well"
+   ],
+   "note": "good → better → best"
+  },
+  {
+   "q": "Mango is the ___ flavor of all. (popular)",
+   "ans": "most popular",
+   "wrong": [
+    "more popular",
+    "popular",
+    "popularest"
+   ],
+   "note": "長的形容詞用 the most"
+  }
+ ],
+ "poly": [],
+ "modal": [
+  {
+   "q": "A: ___ is sweeter, the milk tea or the lemon tea?  B: The milk tea.",
+   "ans": "Which",
+   "wrong": [
+    "Who",
+    "How",
+    "Where"
+   ],
+   "note": "兩個選一個，用 Which",
+   "k": "Which is sweeter, … or …?"
+  },
+  {
+   "q": "This tea shop is more popular ___ that one.",
+   "ans": "than",
+   "wrong": [
+    "as",
+    "of",
+    "to"
+   ],
+   "note": "比較級 ＋ than",
+   "k": "more popular than"
+  },
+  {
+   "q": "This cup is ___ bigger than that one.",
+   "ans": "much",
+   "wrong": [
+    "very",
+    "more",
+    "most"
+   ],
+   "note": "much ＋ 比較級，表示「…得多」",
+   "k": "much + -er"
+  },
+  {
+   "q": "Ben is the tallest ___ the three boys.",
+   "ans": "of",
+   "wrong": [
+    "in",
+    "than",
+    "at"
+   ],
+   "note": "the ＋ 最高級 ＋ of ＋ 一群人或物",
+   "k": "the -est of …"
+  }
+ ]
+}

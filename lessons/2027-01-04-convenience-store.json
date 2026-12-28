@@ -1,0 +1,976 @@
+{
+ "id": "2027-01-04-convenience-store",
+ "class": "mon-beginner",
+ "date": "2027-01-04",
+ "title": "At the Convenience Store",
+ "level": "A1–A2",
+ "exam": "tcte",
+ "focus": "past tense",
+ "goal": "Get help at a convenience store counter, then tell a friend what you bought and what you forgot.",
+ "words": [
+  {
+   "w": "convenience store",
+   "pos": "n",
+   "zh": "便利商店",
+   "pic": "🏪",
+   "def": "a small shop that sells food and drinks and is often open day and night",
+   "ex": "I went to the convenience store after school."
+  },
+  {
+   "w": "cashier",
+   "pos": "n",
+   "zh": "收銀員；店員",
+   "pic": "🧑‍💼💵",
+   "def": "a person who takes your money in a shop",
+   "ex": "The cashier was very kind to me."
+  },
+  {
+   "w": "shelf",
+   "pos": "n",
+   "zh": "架子",
+   "pic": "📚",
+   "def": "a long flat board on a wall or in a shop where you put things",
+   "ex": "The cookies were on the top shelf."
+  },
+  {
+   "w": "receipt",
+   "pos": "n",
+   "zh": "收據；發票",
+   "pic": "🧾",
+   "def": "a piece of paper that shows what you bought and how much you paid",
+   "ex": "I kept the receipt in my bag."
+  },
+  {
+   "w": "change",
+   "pos": "n",
+   "zh": "找回的零錢",
+   "pic": "🪙👋",
+   "def": "the money you get back when you pay more than the price",
+   "ex": "She gave me thirty dollars in change."
+  },
+  {
+   "w": "package",
+   "pos": "n",
+   "zh": "包裹",
+   "pic": "📦",
+   "def": "a box or bag with things inside that someone sends to you",
+   "ex": "My package came yesterday."
+  },
+  {
+   "w": "pick up",
+   "pos": "v",
+   "zh": "領取",
+   "pic": "📦🙌",
+   "def": "to go to a place and get something that is waiting for you",
+   "ex": "I picked up my new shoes last night."
+  },
+  {
+   "w": "heat up",
+   "pos": "v",
+   "zh": "加熱",
+   "pic": "🍱🔥",
+   "def": "to make cold food hot",
+   "ex": "He heated up his lunch in the microwave."
+  },
+  {
+   "w": "choose",
+   "pos": "v",
+   "zh": "選擇",
+   "pic": "🤔👉",
+   "def": "to decide which one you want",
+   "ex": "Emma chose a chocolate ice cream."
+  },
+  {
+   "w": "forget",
+   "pos": "v",
+   "zh": "忘記",
+   "pic": "🤦",
+   "def": "to not remember something",
+   "ex": "I forgot to bring my umbrella."
+  },
+  {
+   "w": "thirsty",
+   "pos": "adj",
+   "zh": "口渴的",
+   "pic": "🥵💧",
+   "def": "needing something to drink",
+   "ex": "We were thirsty after the game."
+  },
+  {
+   "w": "discount",
+   "pos": "n",
+   "zh": "折扣",
+   "pic": "🏷️⬇️",
+   "def": "an amount of money taken off the price",
+   "ex": "Students got a discount on drinks last week."
+  }
+ ],
+ "patterns": [
+  {
+   "p": "What did you buy …? – I bought …",
+   "zh": "你買了什麼？"
+  },
+  {
+   "p": "I forgot to …, so I …",
+   "zh": "我忘了…，所以我…"
+  },
+  {
+   "p": "Did you …? – Yes, I did. / No, I didn’t.",
+   "zh": "你有沒有…？"
+  }
+ ],
+ "steps": [
+  {
+   "key": "warm",
+   "min": 5,
+   "acts": [
+    {
+     "type": "flip",
+     "title": "Say it, then flip",
+     "ask": "Say the past form!",
+     "items": [
+      {
+       "front": "go",
+       "back": "went",
+       "zh": "去"
+      },
+      {
+       "front": "buy",
+       "back": "bought",
+       "zh": "買"
+      },
+      {
+       "front": "pay",
+       "back": "paid",
+       "zh": "付錢"
+      },
+      {
+       "front": "find",
+       "back": "found",
+       "zh": "找到"
+      },
+      {
+       "front": "give",
+       "back": "gave",
+       "zh": "給"
+      },
+      {
+       "front": "choose",
+       "back": "chose",
+       "zh": "選擇"
+      },
+      {
+       "front": "forget",
+       "back": "forgot",
+       "zh": "忘記"
+      },
+      {
+       "front": "keep",
+       "back": "kept",
+       "zh": "保留"
+      }
+     ]
+    },
+    {
+     "type": "fix",
+     "title": "Fix it",
+     "swap": true,
+     "items": [
+      {
+       "bad": "I forgetted my umbrella yesterday.",
+       "good": "I forgot my umbrella yesterday.",
+       "why": "forget is irregular: forget – forgot.",
+       "k": "forgot"
+      },
+      {
+       "bad": "What did you bought at the store?",
+       "good": "What did you buy at the store?",
+       "why": "After did, use the base verb.",
+       "k": "What did you buy …?"
+      },
+      {
+       "bad": "She didn’t kept the receipt.",
+       "good": "She didn’t keep the receipt.",
+       "why": "After didn’t, use the base verb.",
+       "k": "didn’t keep"
+      },
+      {
+       "bad": "He choosed a cold drink.",
+       "good": "He chose a cold drink.",
+       "why": "choose is irregular: choose – chose.",
+       "k": "chose"
+      },
+      {
+       "bad": "Did you went there last night?",
+       "good": "Did you go there last night?",
+       "why": "After did, use the base verb.",
+       "k": "Did you …?"
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Point to the verb. Students say the past form before you flip it. The first five are old words, so go fast. Slow down for choose, forget and keep.",
+    "say": [
+     "Say the past form.",
+     "Again, but faster!",
+     "Now use it: “Last night, I …”"
+    ],
+    "watch": "choose and chose sound different. choose has a long “oo” sound, like food. chose sounds like nose.",
+    "exam": "Past forms help students in the cloze part and in the translation. A wrong tense can lose points."
+   }
+  },
+  {
+   "key": "words",
+   "min": 10,
+   "acts": [
+    {
+     "type": "video",
+     "title": "Watch",
+     "yt": "kiOknI4zvxg",
+     "how": "Look for three things you can buy in the store, and remember their English names."
+    },
+    {
+     "type": "words",
+     "title": "Word cards"
+    },
+    {
+     "type": "match",
+     "title": "Matching",
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Show the picture and read the meaning aloud. Students guess the word, then flip. Everyone says the word and the example twice.",
+    "say": [
+     "What is this in English?",
+     "Repeat after me.",
+     "What did you forget last week?"
+    ],
+    "watch": "Do not say the p in receipt. Also, change here means money, not 改變. One shelf, two shelves.",
+    "exam": "The exam has a vocabulary part. Tell students to read the whole sentence and find the clue before they choose."
+   }
+  },
+  {
+   "key": "say",
+   "min": 20,
+   "acts": [
+    {
+     "type": "role",
+     "title": "Role-play",
+     "scenes": [
+      {
+       "title": "At the counter",
+       "a": "Customer",
+       "b": "Cashier",
+       "lines": [
+        [
+         "b",
+         "Hi! Do you want me to heat up your [[lunch box]]?"
+        ],
+        [
+         "a",
+         "Yes, please. I also want to pick up [[a package]]."
+        ],
+        [
+         "b",
+         "Sure. What are the last three numbers of your phone number?"
+        ],
+        [
+         "a",
+         "[[Five, two, eight]]."
+        ],
+        [
+         "b",
+         "Here it is. That’s [[ninety]] dollars, please."
+        ],
+        [
+         "a",
+         "Here’s [[one hundred]]."
+        ],
+        [
+         "b",
+         "Thank you. Here’s your change and your receipt."
+        ]
+       ],
+       "ideas": [
+        "sandwich",
+        "noodles",
+        "some books",
+        "my new shoes",
+        "six, zero, nine",
+        "fifty-five",
+        "eighty",
+        "five hundred"
+       ]
+      },
+      {
+       "title": "Tell a friend the next day",
+       "a": "You",
+       "b": "Your friend",
+       "lines": [
+        [
+         "b",
+         "Where did you go after school yesterday?"
+        ],
+        [
+         "a",
+         "I went to the convenience store. I was [[thirsty]]."
+        ],
+        [
+         "b",
+         "What did you buy?"
+        ],
+        [
+         "a",
+         "I bought [[a cold tea]], but I forgot to [[take my change]]."
+        ],
+        [
+         "b",
+         "Oh no! What did you do?"
+        ],
+        [
+         "a",
+         "I [[ran back]], and the cashier [[helped me]]."
+        ],
+        [
+         "b",
+         "You were lucky! Did you [[say thank you]]?"
+        ]
+       ],
+       "ideas": [
+        "hungry",
+        "bored",
+        "a sandwich",
+        "two rice balls",
+        "take my receipt",
+        "pick up my package",
+        "went back",
+        "keep the receipt"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "keep",
+     "title": "Keep it going",
+     "swap": true,
+     "items": [
+      {
+       "line": "I went to the convenience store at midnight.",
+       "react": "Really?",
+       "ask": "What did you buy?"
+      },
+      {
+       "line": "I forgot to take my change.",
+       "react": "Oh no!",
+       "ask": "Did you go back?"
+      },
+      {
+       "line": "I picked up a big package yesterday.",
+       "react": "Cool!",
+       "ask": "What was in it?"
+      },
+      {
+       "line": "I got a big discount on my new shoes.",
+       "react": "Lucky you!",
+       "ask": "How much did you pay?"
+      },
+      {
+       "line": "I heated up my lunch, but it was still cold.",
+       "react": "Oh no!",
+       "ask": "Did you eat it?"
+      }
+     ]
+    },
+    {
+     "type": "chain",
+     "title": "Story chain",
+     "swap": true,
+     "items": [
+      {
+       "pic": "🥵💧",
+       "verb": "be",
+       "model": "Yesterday, Amy was very thirsty."
+      },
+      {
+       "pic": "🚶‍♀️🏪",
+       "verb": "go",
+       "model": "She went to the convenience store."
+      },
+      {
+       "pic": "🤔🧃",
+       "verb": "choose",
+       "model": "She chose a cold apple juice."
+      },
+      {
+       "pic": "👛❓",
+       "verb": "forget",
+       "model": "But she forgot to bring her money!"
+      },
+      {
+       "pic": "👦💵",
+       "verb": "pay",
+       "model": "Her classmate Ben paid for her."
+      },
+      {
+       "pic": "🧃🤝",
+       "verb": "share",
+       "model": "They shared the juice and went home."
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Read the dialogue together once, then act it with one student. Next slide hides the key words. In pairs, students change the red words. Swap roles and partners.",
+    "say": [
+     "Who wants to be the cashier?",
+     "Change the red words. Use your own ideas.",
+     "Now try it without looking!"
+    ],
+    "watch": "Students may say “I forgot take my change”. They need to: “I forgot to take my change”. Write down two mistakes and fix them at the end.",
+    "exam": "The exam has no speaking, but it has dialogue questions. Students who know these lines can find the answers faster."
+   }
+  },
+  {
+   "key": "exam",
+   "min": 15,
+   "acts": [
+    {
+     "type": "mc",
+     "title": "Dialogue",
+     "items": [
+      {
+       "q": "A: What did you buy at the convenience store?\nB: ___",
+       "ans": "I bought a sandwich and milk.",
+       "wrong": [
+        "I will buy some tea later.",
+        "Yes, I bought it there.",
+        "I went there by bike."
+       ],
+       "why": "What did you buy …? asks about things, in the past.",
+       "k": "What did you buy …?"
+      },
+      {
+       "q": "A: I forgot to take my change this morning.\nB: ___\nA: Yes, and the cashier gave it to me.",
+       "ans": "Did you go back to the store?",
+       "wrong": [
+        "What did you buy at the store?",
+        "How much money was it?",
+        "Who was the cashier?"
+       ],
+       "why": "Read the next line first: “Yes” answers a Did you …? question.",
+       "k": "Did you …?"
+      },
+      {
+       "q": "A: Do you want me to heat up your sandwich?\nB: ___\nA: OK. Then I’ll just put it in a bag.",
+       "ans": "No, thanks. I like it cold.",
+       "wrong": [
+        "Yes, please. I like it hot.",
+        "No, I didn’t eat it.",
+        "Yes, I bought it yesterday."
+       ],
+       "why": "The cashier just puts it in a bag, so the answer is no.",
+       "k": "heat up"
+      },
+      {
+       "q": "A: Why did you go to the convenience store so late last night?\nB: ___",
+       "ans": "I had to pick up a package.",
+       "wrong": [
+        "I went there at eleven.",
+        "I will go there again.",
+        "I walked there with Ben."
+       ],
+       "why": "Why needs a reason, not a time or a person.",
+       "k": "pick up"
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "chunks": [
+        "She",
+        "forgot to",
+        "pick up",
+        "her package"
+       ],
+       "ans": "She forgot to pick up her package.",
+       "k": "forgot to …"
+      },
+      {
+       "chunks": [
+        "The cashier",
+        "heated up",
+        "my lunch",
+        "for me"
+       ],
+       "ans": "The cashier heated up my lunch for me.",
+       "k": "heat up"
+      },
+      {
+       "chunks": [
+        "What",
+        "did you",
+        "buy",
+        "at the convenience store"
+       ],
+       "ans": "What did you buy at the convenience store?",
+       "k": "What did you buy …?"
+      }
+     ]
+    },
+    {
+     "type": "trans",
+     "title": "Write it in English",
+     "items": [
+      {
+       "zh": "我昨天忘了拿收據，所以我回到便利商店。",
+       "hint": "forget to, receipt, so",
+       "en": "I forgot to take my receipt yesterday, so I went back to the convenience store.",
+       "alt": [
+        "Yesterday, I forgot to take the receipt, so I went back to the convenience store.",
+        "I forgot to take the receipt yesterday, so I returned to the convenience store."
+       ],
+       "k": "I forgot to …, so I …"
+      },
+      {
+       "zh": "店員昨晚幫我加熱了三明治。",
+       "hint": "cashier, heat up",
+       "en": "The cashier heated up the sandwich for me last night.",
+       "alt": [
+        "Last night, the cashier heated up my sandwich for me.",
+        "The cashier heated the sandwich up for me last night."
+       ],
+       "k": "heat up"
+      }
+     ]
+    },
+    {
+     "type": "cloze",
+     "title": "Cloze",
+     "swap": true,
+     "text": "Yesterday, Amy got home late, and there was no food in the kitchen. She went to the (1) store near her house. She looked at every shelf and finally (2) a box of noodles. The cashier (3) it up for her in the microwave. Amy paid with a hundred-dollar bill, but she was in a hurry and forgot to take her (4). The cashier ran after her and (5) her the money. Amy said thank you three times.",
+     "items": [
+      {
+       "ans": "convenience",
+       "wrong": [
+        "thirsty",
+        "receipt",
+        "change"
+       ],
+       "why": "convenience store = 便利商店",
+       "k": "convenience store"
+      },
+      {
+       "ans": "chose",
+       "wrong": [
+        "chooses",
+        "choosing",
+        "will choose"
+       ],
+       "why": "Yesterday = past: choose – chose.",
+       "k": "choose"
+      },
+      {
+       "ans": "heated",
+       "wrong": [
+        "paid",
+        "forgot",
+        "shared"
+       ],
+       "why": "heat up food in the microwave",
+       "k": "heat up"
+      },
+      {
+       "ans": "change",
+       "wrong": [
+        "shelf",
+        "stall",
+        "line"
+       ],
+       "why": "The next sentence says “the money”.",
+       "k": "change"
+      },
+      {
+       "ans": "gave",
+       "wrong": [
+        "gives",
+        "give",
+        "giving"
+       ],
+       "why": "ran and gave: both verbs are in the past.",
+       "k": "gave"
+      }
+     ]
+    }
+   ],
+   "guide": {
+    "do": "Students choose silently first, then show 1–4 fingers. Tap the answer most of them chose. For word order and translation, they write on the handout before you show the answer.",
+    "say": [
+     "Read the line after the blank first.",
+     "How do you know?",
+     "Is it past or present?"
+    ],
+    "watch": "If a student chooses “I will buy some tea later”, point to did in the question. The question is about the past, so the answer is too.",
+    "exam": "Word order is 6 points and translation is 6 points. Students must write whole sentences and check every verb."
+   }
+  },
+  {
+   "key": "duel",
+   "min": 10,
+   "acts": [
+    {
+     "type": "duel",
+     "title": "Two teams",
+     "mode": "teams",
+     "n": 12
+    },
+    {
+     "type": "duel",
+     "title": "Beat the boss",
+     "mode": "boss",
+     "n": 12,
+     "swap": true
+    }
+   ],
+   "guide": {
+    "do": "Two teams take turns. If a team is wrong, the answer is shown and the other team goes next. Mix stronger and quieter students in each team.",
+    "say": [
+     "Team Blue, your turn!",
+     "Talk to your team first. Five seconds!"
+    ],
+    "watch": "One student may answer everything. Ask a different student to tap each time.",
+    "exam": "Write down the words they got wrong. Use them again in the next warm-up."
+   }
+  }
+ ],
+ "duel": {
+  "cloze": [
+   {
+    "q": "I was so ___ after the race that I drank two bottles of water.",
+    "ans": "thirsty",
+    "wrong": [
+     "full",
+     "cheap",
+     "crowded"
+    ]
+   },
+   {
+    "q": "The milk is on the top ___. I’m not tall enough to get it.",
+    "ans": "shelf",
+    "wrong": [
+     "receipt",
+     "change",
+     "cashier"
+    ]
+   },
+   {
+    "q": "The soup was cold, so Mom ___ it up in the microwave.",
+    "ans": "heated",
+    "wrong": [
+     "shared",
+     "paid",
+     "forgot"
+    ]
+   },
+   {
+    "q": "I ___ to bring my umbrella yesterday, so I got wet.",
+    "ans": "forgot",
+    "wrong": [
+     "found",
+     "heated",
+     "shared"
+    ]
+   },
+   {
+    "q": "I paid one hundred dollars for a thirty-dollar drink and got seventy dollars in ___.",
+    "ans": "change",
+    "wrong": [
+     "receipt",
+     "discount",
+     "package"
+    ]
+   },
+   {
+    "q": "These cookies had a 20% ___, so I paid less.",
+    "ans": "discount",
+    "wrong": [
+     "receipt",
+     "shelf",
+     "cashier"
+    ]
+   },
+   {
+    "q": "My new shoes came in a big ___ yesterday. I opened it right away.",
+    "ans": "package",
+    "wrong": [
+     "receipt",
+     "shelf",
+     "discount"
+    ]
+   },
+   {
+    "q": "Keep the ___. It shows what you bought and how much you paid.",
+    "ans": "receipt",
+    "wrong": [
+     "shelf",
+     "change",
+     "cashier"
+    ]
+   }
+  ],
+  "form": [
+   {
+    "q": "She ___ a cold drink yesterday. (choose)",
+    "ans": "chose",
+    "wrong": [
+     "choosed",
+     "chosen",
+     "chooses"
+    ],
+    "note": "choose → chose → chosen"
+   },
+   {
+    "q": "I ___ my wallet this morning, so I went home to get it. (forget)",
+    "ans": "forgot",
+    "wrong": [
+     "forget",
+     "forgets",
+     "forgotten"
+    ],
+    "note": "forget → forgot → forgotten"
+   },
+   {
+    "q": "Did he ___ the receipt? (keep)",
+    "ans": "keep",
+    "wrong": [
+     "kept",
+     "keeps",
+     "keeping"
+    ],
+    "note": "did 後面用原形"
+   },
+   {
+    "q": "We didn’t ___ any snacks last night. (buy)",
+    "ans": "buy",
+    "wrong": [
+     "bought",
+     "buys",
+     "buying"
+    ],
+    "note": "didn’t 後面用原形"
+   },
+   {
+    "q": "The cashier ___ me my change a minute ago. (give)",
+    "ans": "gave",
+    "wrong": [
+     "give",
+     "given",
+     "gives"
+    ],
+    "note": "give → gave → given"
+   }
+  ],
+  "modal": [
+   {
+    "q": "A: What ___ you buy at the store yesterday?  B: I bought some tea.",
+    "ans": "did",
+    "wrong": [
+     "do",
+     "were",
+     "are"
+    ],
+    "note": "yesterday 是過去，問句用 did",
+    "k": "What did you buy …?"
+   },
+   {
+    "q": "I forgot ___ take my change, so I went back.",
+    "ans": "to",
+    "wrong": [
+     "for",
+     "at",
+     "of"
+    ],
+    "note": "forget to ＋ 原形動詞",
+    "k": "forgot to …"
+   },
+   {
+    "q": "I forgot to bring my money, ___ my friend paid for me.",
+    "ans": "so",
+    "wrong": [
+     "because",
+     "or",
+     "if"
+    ],
+    "note": "so ＋ 結果",
+    "k": "I forgot to …, so …"
+   },
+   {
+    "q": "A: Did you pick up the package?  B: No, I ___.",
+    "ans": "didn’t",
+    "wrong": [
+     "don’t",
+     "wasn’t",
+     "am not"
+    ],
+    "note": "Did you …? 用 did／didn’t 回答",
+    "k": "Did you …?"
+   }
+  ]
+ },
+ "sheet": {
+  "bank": {
+   "words": [
+    "cashier",
+    "change",
+    "chose",
+    "discount",
+    "forgot",
+    "heated up",
+    "package",
+    "receipt",
+    "shelf",
+    "thirsty"
+   ],
+   "items": [
+    {
+     "q": "It was very hot and I had no water with me, so I was really ___ after the game.",
+     "ans": "thirsty"
+    },
+    {
+     "q": "The cookies were on the top ___, so I asked my tall brother to get them for me.",
+     "ans": "shelf"
+    },
+    {
+     "q": "Dinner was cold when Dad got home, so he ___ the soup in the microwave.",
+     "ans": "heated up"
+    },
+    {
+     "q": "Ben ___ to bring his English book yesterday, so he had to share one with Amy.",
+     "ans": "forgot"
+    },
+    {
+     "q": "There were ten kinds of ice cream, and Emma ___ the chocolate one because she loves chocolate.",
+     "ans": "chose"
+    },
+    {
+     "q": "The drink was forty dollars. I paid with a hundred-dollar bill and got sixty dollars in ___.",
+     "ans": "change"
+    },
+    {
+     "q": "The store gave students a ten percent ___ last week, so my lunch was a little cheaper.",
+     "ans": "discount"
+    },
+    {
+     "q": "I looked at the ___ again because I wanted to check how much I paid for each thing.",
+     "ans": "receipt"
+    }
+   ]
+  },
+  "verbs": {
+   "text": "Last Friday, it (1) {rain} all evening. My brother and I (2) {be} hungry, so we (3) {run} to the convenience store near our house. I (4) {choose} a rice ball, and he (5) {get} some hot noodles. We (6) {sit} by the window and (7) {eat} slowly. We (8) {not, have} an umbrella, so a kind cashier (9) {lend} us one. We took it back the next day.",
+   "ans": [
+    "rained",
+    "were",
+    "ran",
+    "chose",
+    "got",
+    "sat",
+    "ate",
+    "didn’t have",
+    "lent"
+   ]
+  },
+  "reading": {
+   "title": "Ben and the Wrong Package",
+   "paras": [
+    "Ben is a student at a vocational high school in Yunlin. Last month, he bought a pair of running shoes online because his old ones were too small. On Wednesday, he got a message on his phone: his package was at the convenience store next to his school.",
+    "After class, Ben went there with his friend Kevin. The store was full of students, and the cashier was very busy. Ben told her his name, paid, and picked up a box. He was so excited that he did not look at the name on it. He also forgot to take his receipt.",
+    "When Ben got home, he opened the box quickly. There were no shoes inside! He found three children’s books and a small card. The card said, “Happy birthday, Lily!” Ben felt terrible. He put everything back in the box and looked at the name on it. It was almost the same as his, but the last name was different.",
+    "Ben ran back to the store before dinner. The cashier said sorry and gave him the right package. Just then, a man came in to ask about some books for his daughter. Ben gave him the box and told him the story. The man laughed and bought Ben a hot chocolate. “Thank you for coming back so fast,” he said. “Her birthday is tomorrow!”"
+   ],
+   "items": [
+    {
+     "q": "Why did Ben buy new running shoes?",
+     "ans": "His old ones were too small.",
+     "wrong": [
+      "He lost his old ones at school.",
+      "It was his birthday.",
+      "The store gave him a discount."
+     ],
+     "why": "Paragraph 1: because his old ones were too small"
+    },
+    {
+     "q": "What mistake did Ben make at the store?",
+     "ans": "He did not check the name on the box.",
+     "wrong": [
+      "He forgot to pay for the package.",
+      "He told the cashier the wrong name.",
+      "He left his phone on a shelf."
+     ],
+     "why": "Paragraph 2: he did not look at the name on it"
+    },
+    {
+     "q": "“It was almost the same as his …” What does “It” mean?",
+     "ans": "The name on the box.",
+     "wrong": [
+      "The birthday card.",
+      "The pair of shoes.",
+      "The convenience store."
+     ],
+     "why": "Paragraph 3: the sentence before"
+    },
+    {
+     "q": "What do we know about Lily?",
+     "ans": "The man in the store is her father.",
+     "wrong": [
+      "She works at the store.",
+      "She is in Ben’s class.",
+      "She went to the store with Kevin."
+     ],
+     "why": "Paragraphs 3 and 4: the card is for Lily, and the books are for the man’s daughter"
+    }
+   ]
+  },
+  "notice": {
+   "title": "GOOD DAY CONVENIENCE STORE",
+   "lines": [
+    "Open 24 hours, every day",
+    "Morning deal (6:00 a.m. – 10:00 a.m.): any sandwich + hot coffee = NT$59",
+    "Saturday and Sunday only: buy two rice balls and get one free",
+    "Picking up a package? Please show your ID card."
+   ],
+   "items": [
+    {
+     "q": "Amy wants a sandwich and a hot coffee for NT$59. When should she go?",
+     "ans": "At 8:30 a.m.",
+     "wrong": [
+      "At 5:30 a.m.",
+      "At 10:30 a.m.",
+      "At 8:30 p.m."
+     ],
+     "why": "Morning deal: 6:00 a.m. to 10:00 a.m."
+    },
+    {
+     "q": "What do people need to show when they pick up a package?",
+     "ans": "Their ID card.",
+     "wrong": [
+      "Their receipt.",
+      "Their phone.",
+      "Their bank card."
+     ],
+     "why": "The last line: Please show your ID card."
+    }
+   ]
+  }
+ },
+ "topic": "便利商店",
+ "source": {
+  "title": "Life in Taiwan - Convenience Store",
+  "url": "https://www.youtube.com/watch?v=kiOknI4zvxg",
+  "kind": "video"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "title": "At the Convenience Store",
+ "subtitle": "past tense",
+ "labels": {
+  "form": "動詞變化"
+ },
+ "words": [
+  {
+   "w": "convenience store",
+   "pos": "n",
+   "zh": "便利商店",
+   "def": "a small shop that sells food and drinks and is often open day and night"
+  },
+  {
+   "w": "cashier",
+   "pos": "n",
+   "zh": "收銀員；店員",
+   "def": "a person who takes your money in a shop"
+  },
+  {
+   "w": "shelf",
+   "pos": "n",
+   "zh": "架子",
+   "def": "a long flat board on a wall or in a shop where you put things"
+  },
+  {
+   "w": "receipt",
+   "pos": "n",
+   "zh": "收據；發票",
+   "def": "a piece of paper that shows what you bought and how much you paid"
+  },
+  {
+   "w": "change",
+   "pos": "n",
+   "zh": "找回的零錢",
+   "def": "the money you get back when you pay more than the price"
+  },
+  {
+   "w": "package",
+   "pos": "n",
+   "zh": "包裹",
+   "def": "a box or bag with things inside that someone sends to you"
+  },
+  {
+   "w": "pick up",
+   "pos": "v",
+   "zh": "領取",
+   "def": "to go to a place and get something that is waiting for you"
+  },
+  {
+   "w": "heat up",
+   "pos": "v",
+   "zh": "加熱",
+   "def": "to make cold food hot"
+  },
+  {
+   "w": "choose",
+   "pos": "v",
+   "zh": "選擇",
+   "def": "to decide which one you want"
+  },
+  {
+   "w": "forget",
+   "pos": "v",
+   "zh": "忘記",
+   "def": "to not remember something"
+  },
+  {
+   "w": "thirsty",
+   "pos": "adj",
+   "zh": "口渴的",
+   "def": "needing something to drink"
+  },
+  {
+   "w": "discount",
+   "pos": "n",
+   "zh": "折扣",
+   "def": "an amount of money taken off the price"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "I was so ___ after the race that I drank two bottles of water.",
+   "ans": "thirsty",
+   "wrong": [
+    "full",
+    "cheap",
+    "crowded"
+   ]
+  },
+  {
+   "q": "The milk is on the top ___. I'm not tall enough to get it.",
+   "ans": "shelf",
+   "wrong": [
+    "receipt",
+    "change",
+    "cashier"
+   ]
+  },
+  {
+   "q": "The soup was cold, so Mom ___ it up in the microwave.",
+   "ans": "heated",
+   "wrong": [
+    "shared",
+    "paid",
+    "forgot"
+   ]
+  },
+  {
+   "q": "I ___ to bring my umbrella yesterday, so I got wet.",
+   "ans": "forgot",
+   "wrong": [
+    "found",
+    "heated",
+    "shared"
+   ]
+  },
+  {
+   "q": "I paid one hundred dollars for a thirty-dollar drink and got seventy dollars in ___.",
+   "ans": "change",
+   "wrong": [
+    "receipt",
+    "discount",
+    "package"
+   ]
+  },
+  {
+   "q": "These cookies had a 20% ___, so I paid less.",
+   "ans": "discount",
+   "wrong": [
+    "receipt",
+    "shelf",
+    "cashier"
+   ]
+  },
+  {
+   "q": "My new shoes came in a big ___ yesterday. I opened it right away.",
+   "ans": "package",
+   "wrong": [
+    "receipt",
+    "shelf",
+    "discount"
+   ]
+  },
+  {
+   "q": "Keep the ___. It shows what you bought and how much you paid.",
+   "ans": "receipt",
+   "wrong": [
+    "shelf",
+    "change",
+    "cashier"
+   ]
+  }
+ ],
+ "form": [
+  {
+   "q": "She ___ a cold drink yesterday. (choose)",
+   "ans": "chose",
+   "wrong": [
+    "choosed",
+    "chosen",
+    "chooses"
+   ],
+   "note": "choose → chose → chosen"
+  },
+  {
+   "q": "I ___ my wallet this morning, so I went home to get it. (forget)",
+   "ans": "forgot",
+   "wrong": [
+    "forget",
+    "forgets",
+    "forgotten"
+   ],
+   "note": "forget → forgot → forgotten"
+  },
+  {
+   "q": "Did he ___ the receipt? (keep)",
+   "ans": "keep",
+   "wrong": [
+    "kept",
+    "keeps",
+    "keeping"
+   ],
+   "note": "did 後面用原形"
+  },
+  {
+   "q": "We didn't ___ any snacks last night. (buy)",
+   "ans": "buy",
+   "wrong": [
+    "bought",
+    "buys",
+    "buying"
+   ],
+   "note": "didn't 後面用原形"
+  },
+  {
+   "q": "The cashier ___ me my change a minute ago. (give)",
+   "ans": "gave",
+   "wrong": [
+    "give",
+    "given",
+    "gives"
+   ],
+   "note": "give → gave → given"
+  }
+ ],
+ "poly": [],
+ "modal": [
+  {
+   "q": "A: What ___ you buy at the store yesterday?  B: I bought some tea.",
+   "ans": "did",
+   "wrong": [
+    "do",
+    "were",
+    "are"
+   ],
+   "note": "yesterday 是過去，問句用 did",
+   "k": "What did you buy …?"
+  },
+  {
+   "q": "I forgot ___ take my change, so I went back.",
+   "ans": "to",
+   "wrong": [
+    "for",
+    "at",
+    "of"
+   ],
+   "note": "forget to ＋ 原形動詞",
+   "k": "forgot to …"
+  },
+  {
+   "q": "I forgot to bring my money, ___ my friend paid for me.",
+   "ans": "so",
+   "wrong": [
+    "because",
+    "or",
+    "if"
+   ],
+   "note": "so ＋ 結果",
+   "k": "I forgot to …, so …"
+  },
+  {
+   "q": "A: Did you pick up the package?  B: No, I ___.",
+   "ans": "didn't",
+   "wrong": [
+    "don't",
+    "wasn't",
+    "am not"
+   ],
+   "note": "Did you …? 用 did／didn't 回答",
+   "k": "Did you …?"
+  }
+ ]
+}
